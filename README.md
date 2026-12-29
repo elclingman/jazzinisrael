@@ -47,3 +47,9 @@ from its 8-hour Instagram scan, commits, and Cloudflare auto-deploys in ~1 minut
 4. Cloudflare Pages auto-deploys `main`. Rollback = revert the commit.
 
 Local preview: `python3 -m http.server 8000` in this folder → http://localhost:8000
+
+## Second version (/second-version)
+
+An alternative design, live beside the homepage so people can compare. It reads the same `data/events.json`.
+Row pictures are set in `second-version/pictures.json`: add an artist photo by putting the file in
+`second-version/assets/photos/` and listing it under `photos` with the artist's name as in `events.json`.
