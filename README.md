@@ -56,7 +56,10 @@ add one when the automatic name reads badly. Keep it to the artist or show name,
 
 ## About lines and notes
 
+`events[].about` (from the scan) is shown on the open card, and `events[].image` as its poster. Instagram image links
+expire after a few days, so refresh them on every scan; a link that fails is simply hidden. Hand-written lines override `about`:
+
 Each open card can show an `About` line: one or two plain sentences on the act or the night (who they are, what it
 sounds like). They live in `data/about.json`, under `artists` (key = `musician`) or `shows` (key = full `title`).
-When adding a new act, add its line too, using only facts from the post, the venue page or the artist's own site.
+For new acts just fill `events[].about`, in full sentences that are not cut off, using only facts from the post, the venue page or the artist's own site.
 `notes` is shown to visitors, so keep it to useful info (line-up, set times, age limit). Never put sources there.
