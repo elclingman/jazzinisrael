@@ -18,7 +18,11 @@ for (const e of data.events ?? []) {
   if (e.date < today) continue;                       // drop past
   if (!e.title || !e.musician) { errors.push(`missing title/musician: ${JSON.stringify(e)}`); continue; }
   if (!['jazz', 'sacred'].includes(e.category)) errors.push(`bad category ${e.category}: ${e.title}`);
-  httpsOnly(e.postUrl, e.title); httpsOnly(e.ticketUrl, e.title);
+  httpsOnly(e.postUrl, e.title); httpsOnly(e.ticketUrl, e.title); httpsOnly(e.image, e.title);
+  // about: 1-2 plain sentences for visitors, no source notes. image: verified direct https poster/artist photo, else "".
+  e.about = typeof e.about === 'string' ? e.about.trim() : '';
+  e.image = typeof e.image === 'string' ? e.image.trim() : '';
+  if (e.about.length > 400) errors.push(`about too long (${e.about.length}): ${e.title}`);
   e.id = createHash('sha1').update(`${e.date}|${e.time}|${e.title}|${e.venue}`).digest('hex').slice(0, 12);
   const key = `${e.date}|${e.time}|${e.title.toLowerCase()}|${(e.venue || '').toLowerCase()}`;
   if (seen.has(key)) continue;                        // dedupe
