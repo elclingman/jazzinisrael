@@ -10,12 +10,18 @@ function listenBtn(m){
   if(m.youtube)return`<a class="btn youtube" target="_blank" rel="noopener" href="${esc(m.youtube)}">▶ YouTube</a>`;
   return'';
 }
+function cityClass(city){
+  if(city==='Jerusalem')return'jerusalem';
+  if(city==='Tel Aviv')return'tel-aviv';
+  return'rest';
+}
 function card(e){
   const m=musByName()[e.musician];
+  const cc=cityClass(e.city);
   const links=[listenBtn(m),
     e.postUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.postUrl)}">See the post</a>`:'',
     e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.ticketUrl)}">Tickets &amp; details</a>`:''].join('');
-  return`<article class="card"><span class="tag">${e.category==='sacred'?'Sacred & Jewish':'Jazz'}</span>
+  return`<article class="card card-${cc}"><span class="tag">${e.category==='sacred'?'Sacred & Jewish':'Jazz'}</span>${e.city?` <span class="tag city-tag city-${cc}">${esc(e.city)}</span>`:''}
   <h3>${esc(e.title)}</h3>
   <p class="meta">${esc(e.time||'Time TBC')} · ${esc(e.venue||'Venue TBC')}${e.city?', '+esc(e.city):''}${e.price?' · '+esc(e.price):''}</p>
   ${e.notes?`<p class="meta">${esc(e.notes)}</p>`:''}<div class="links">${links}</div></article>`;
