@@ -63,3 +63,6 @@ Each open card can show an `About` line: one or two plain sentences on the act o
 sounds like). They live in `data/about.json`, under `artists` (key = `musician`) or `shows` (key = full `title`).
 For new acts just fill `events[].about`, in full sentences that are not cut off, using only facts from the post, the venue page or the artist's own site.
 `notes` is shown to visitors, so keep it to useful info (line-up, set times, age limit). Never put sources there.
+
+Posters must belong to that exact show. For an Instagram carousel take the slide of that show, not the first one; if no
+slide clearly matches, leave `image` empty. `noPoster` in `data/about.json` lists shows whose image is wrong and stays hidden.
