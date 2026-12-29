@@ -3,7 +3,7 @@ let DATA={events:[],musicians:[]},loc='all',browseTab='venue',active=null; // ac
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const musByName=()=>Object.fromEntries(DATA.musicians.map(m=>[m.name,m]));
 // Scan notes meant for us, not visitors: reworded or dropped on screen, kept in events.json
-const pub=s=>{s=String(s??'');return/aggregator/i.test(s)?'':s.replace(/\s*\[verify\]/gi,'').replace(/\s*— source:.*$/i,'').replace(/ in bio$/i,'').replace(/^venue TBC$/i,'Venue TBC').replace(/\bverify (weekly|time)\b/gi,'check before you go').trim()};
+const pub=s=>{s=String(s??'');return/aggregator/i.test(s)?'':s.replace(/\s*\[verify\]/gi,'').replace(/\s*— source:.*$/i,'').replace(/ TBC in listing\)/i,' TBC)').replace(/ in bio$/i,'').replace(/^venue TBC$/i,'Venue TBC').replace(/\bverify (weekly|time)\b/gi,'check before you go').trim()};
 const today=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Jerusalem'}); // YYYY-MM-DD, Israel time
 const addDays=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
 let when=null; // date filter: {key,label,from,to}
@@ -33,6 +33,16 @@ function cityClass(city){
   if(city==='Tel Aviv')return'tel-aviv';
   return'rest';
 }
+// Notes from the scan mix useful info with where it was found; visitors only get the useful part
+function publicNote(n){
+  n=String(n??'');
+  if(/check door time/i.test(n))return'Start time to be confirmed, check before you go';
+  return n.split(/\s*;\s*/).filter(p=>!/makore|bandsintown|goshow|bonire|kartisim|bravo|\bogo\b|radar|aggregator|listing|facebook|venue site|venue post|\[verify\]|source:/i.test(p)).join('; ')
+    .replace(/^Recurring (Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)days?( jam)?\s*(— verify.*)?$/i,(m,d,j,v)=>`Every ${d}day`+(v?', check the time before you go':''));
+}
+// data/about.json: one line on the act or the night. "shows" (by full title) wins over "artists" (by musician).
+let ABOUT={artists:{},shows:{}};
+const aboutOf=e=>e.about||ABOUT.shows?.[e.title]||ABOUT.artists?.[e.musician]||'';
 // Short name for the card. data/short-titles.json has the hand-written ones; new shows are trimmed by rule. The full title is inside the card.
 let SHORT={};
 function shortTitle(e){
@@ -44,14 +54,14 @@ function card(e){
   const m=musByName()[e.musician],name=shortTitle(e);
   const cc=cityClass(e.city);
   const go=[e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.ticketUrl)}">Tickets &amp; details</a>`:'',
-    e.postUrl&&e.postUrl!==e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.postUrl)}">See the post</a>`:''].join('');
-  const venue=pub(e.venue)||'Venue TBC',price=pub(e.price),notes=pub(e.notes);
+    e.postUrl&&e.postUrl!==e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.postUrl)}">${/instagram\.com/.test(e.postUrl)?'See the post on Instagram':'Event page'}</a>`:''].join('');
+  const venue=pub(e.venue)||'Venue TBC',price=pub(e.price).replace(/\s*\([^)]*(known|verify)[^)]*\)/i,'').replace(/^free$/i,'Free'),notes=publicNote(e.notes),about=aboutOf(e);
   const place=e.city&&!venue.toLowerCase().includes(e.city.toLowerCase())?`${venue}, ${e.city}`:venue;
   const info=[notes,e.category==='sacred'?'Sacred & Jewish music':''].filter(Boolean).map(t=>`<p dir="auto">${esc(t)}</p>`).join('');
   const row=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
   return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||'TBC')}</span>
   <span class="what"><h3 dir="auto">${esc(name)}${cc==='rest'&&e.city&&!name.includes(e.city)?` <span class="place">${esc(e.city)}</span>`:''}</h3></span><span class="more"><span class="more-label">More info</span><span class="plus" aria-hidden="true"></span></span></summary>
-  <dl class="info">${name!==e.title?row('Show',`<span dir="auto">${esc(e.title)}</span>`):''}${row('Venue',esc(place))}${row('Info',info)}${row('Cost',esc(price)||'Not listed')}${row('Listen',listenBtn(m))}${row('Links',go||'No link yet, check with the venue')}</dl></details>`;
+  <dl class="info">${about?`<div class="about"><dt>About</dt><dd dir="auto">${esc(about)}</dd></div>`:''}${name!==e.title?row('Show',`<span dir="auto">${esc(e.title.replace(/;?[^;()]*per listings/i,''))}</span>`):''}${row('Venue',esc(place))}${row('Info',info)}${row('Cost',esc(price)||'Not listed')}${row('Listen',listenBtn(m))}${row('Links',go||'No link yet, check with the venue')}</dl></details>`;
 }
 function renderActive(){
   const el=document.getElementById('activeFilter');
@@ -117,5 +127,5 @@ document.getElementById('datePick').addEventListener('change',e=>{
 document.getElementById('tabVenue').onclick=()=>setTab('venue');
 document.getElementById('tabMusician').onclick=()=>setTab('musician');
 document.getElementById('browseFilter').addEventListener('input',renderBrowse);
-Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-titles.json').then(r=>r.json()).catch(()=>({}))]).then(([d,st])=>{DATA=d;SHORT=st;const dp=document.getElementById('datePick');dp.min=today();dp.max=d.events.at(-1)?.date||'';document.getElementById('updated').textContent=d.updated||'';renderCalendar()})
+Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-titles.json').then(r=>r.json()).catch(()=>({})),fetch('data/about.json').then(r=>r.json()).catch(()=>ABOUT)]).then(([d,st,ab])=>{DATA=d;SHORT=st;ABOUT=ab;const dp=document.getElementById('datePick');dp.min=today();dp.max=d.events.at(-1)?.date||'';document.getElementById('updated').textContent=d.updated||'';renderCalendar()})
 .catch(()=>{app.innerHTML='<p class="empty">Could not load shows. Please refresh.</p>'});

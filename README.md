@@ -53,3 +53,10 @@ Local preview: `python3 -m http.server 8000` in this folder → http://localhost
 Cards show a short name; the full `title` appears inside the card. Short names live in `data/short-titles.json`
 (`full title -> short name`). A show without an entry is trimmed automatically, so entries are optional:
 add one when the automatic name reads badly. Keep it to the artist or show name, with no dates, guests or venue.
+
+## About lines and notes
+
+Each open card can show an `About` line: one or two plain sentences on the act or the night (who they are, what it
+sounds like). They live in `data/about.json`, under `artists` (key = `musician`) or `shows` (key = full `title`).
+When adding a new act, add its line too, using only facts from the post, the venue page or the artist's own site.
+`notes` is shown to visitors, so keep it to useful info (line-up, set times, age limit). Never put sources there.
