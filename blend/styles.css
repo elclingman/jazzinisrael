@@ -32,7 +32,6 @@ button,input{font:inherit}
 .hero-copy{position:relative;z-index:1;padding:56px var(--gutter)}
 .kicker{margin:0 0 22px;color:var(--accent);font-weight:700;font-size:16px;letter-spacing:.05em;text-transform:uppercase}
 h1{margin:0 0 24px;font:500 clamp(60px,7.6vw,116px)/.95 var(--serif);letter-spacing:-.035em}
-h1 em{display:block;color:var(--accent)}
 .lede{max-width:20em;margin:0 0 28px;font-size:clamp(18px,1.6vw,22px);line-height:1.4}
 .cta{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;border-radius:3px;background:var(--cta);color:#fff7ea;font:600 20px/1 var(--serif);text-decoration:none}
 .cta:hover{background:#b5342b}
@@ -146,7 +145,7 @@ footer a:not(.logo){color:var(--accent)}
   .credit{font-size:15px}
   .hero{align-items:flex-end;min-height:min(520px,calc(100svh - 150px))}
   .art{left:0;width:112%;object-position:0 30%}
-  .hero::after{background:linear-gradient(90deg,#161a25f2 22%,#161a25a6 48%,#161a2500 68%);-webkit-mask:linear-gradient(transparent 22%,#000 46%);mask:linear-gradient(transparent 22%,#000 46%)}
+  .hero::after{background:linear-gradient(90deg,#161a25 38%,#161a25d9 56%,#161a2500 82%);-webkit-mask:linear-gradient(transparent 12%,#000 36%);mask:linear-gradient(transparent 12%,#000 36%)}
   .hero-copy{padding:160px var(--gutter) 36px}
   .kicker{margin-bottom:12px;font-size:14px}
   h1{margin-bottom:14px;font-size:clamp(50px,14.6vw,84px)}
