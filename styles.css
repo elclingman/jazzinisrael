@@ -1,12 +1,12 @@
 /* Blend: version 1's layout with version 2's header, type and cream page. City colors: Jerusalem gold, Tel Aviv teal, rest of Israel red. */
 @font-face{font-family:Newsreader;src:url(assets/fonts/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:Newsreader;src:url(assets/fonts/newsreader-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
-@font-face{font-family:"Sofia Sans Extra Condensed";src:url(assets/fonts/sofia-sans-extra-condensed.woff2) format("woff2");font-weight:1 1000;font-display:swap}
+@font-face{font-family:"Josefin Sans";src:url(assets/fonts/josefin-sans.woff2) format("woff2");font-weight:100 700;font-display:swap}
 @font-face{font-family:Jost;src:url(assets/fonts/jost.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{
   --navy:#161a25;--gold:#d98a2b;--red:#d24a33;--teal:#2a5357;--coral:#e2644d;--paper:#faf1e0;--accent:#ecb244;--cta:#cb3f35;
   --bg:var(--paper);--text:var(--navy);--soft:#6a6356;--line:var(--navy);--field:#fffaf0;--hover:#f1e4cb;
-  --serif:Newsreader,"Frank Ruhl Libre",Georgia,serif;--card:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;--sans:Jost,system-ui,sans-serif;
+  --serif:Newsreader,"Frank Ruhl Libre",Georgia,serif;--card:"Josefin Sans",Futura,"Century Gothic",sans-serif;--sans:Jost,system-ui,sans-serif;
   --gutter:clamp(18px,5vw,72px);--bar:56px;
 }
 html{scroll-behavior:smooth}
@@ -156,12 +156,17 @@ footer a:not(.logo){color:var(--accent)}
 @media(max-width:350px){.logo{font-size:21px}.credit{font-size:13px}.loc-row .pill{font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* Cards: version 1's card exactly (time left, title, plus), in a narrow elegant sans */
-.time{font-family:var(--card);font-weight:670;font-size:29px;font-variant-numeric:normal}
-.time.tbc{font-size:23px;font-weight:500}
-.card h3{font-family:var(--card);font-weight:670;font-size:27px;line-height:1.06;letter-spacing:0}
+/* Cards: time left, title, plus, in Josefin Sans. The top padding centers it: its letters sit high in their line. */
+.time,.card h3{font-family:var(--card);font-weight:600;letter-spacing:-.02em;padding-top:.12em}
+.time{font-size:20.5px;font-variant-numeric:lining-nums}
+.time.tbc{font-size:18px;font-weight:600}
+.card h3{font-size:20.5px;line-height:1.12}
+.card summary{grid-template-columns:60px minmax(0,1fr) auto}
+.info>div{grid-template-columns:60px minmax(0,1fr)}
 .place{font-family:var(--sans);font-size:15px;font-weight:500;letter-spacing:0}
 @media(max-width:760px){
-  .time{font-size:26px}.time.tbc{font-size:21px}
-  .card h3{font-size:24.5px}
+  .time{font-size:19px}.time.tbc{font-size:17px}
+  .card h3{font-size:19px}
+  .card summary{grid-template-columns:56px minmax(0,1fr) auto}
+  .info>div{grid-template-columns:56px minmax(0,1fr)}
 }
