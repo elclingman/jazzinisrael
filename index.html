@@ -10,44 +10,50 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jazzinisrael.com/">
 <meta name="theme-color" content="#161a25">
+<link rel="alternate" hreflang="en" href="https://jazzinisrael.com/?lang=en">
+<link rel="alternate" hreflang="he" href="https://jazzinisrael.com/?lang=he">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261229t">
+<link rel="stylesheet" href="styles.css?v=20261229u">
 </head>
 <body>
+<script>/* language: ?lang=he or ?lang=en, then the last choice, then English */
+{let l=new URLSearchParams(location.search).get('lang');try{l?localStorage.setItem('lang',l):l=localStorage.getItem('lang')}catch{}
+if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rtl'}}</script>
 <header class="bar">
   <a class="logo" href="#top" aria-label="jazzinisrael, home">jazz<span>in</span>israel<span>.</span></a>
-  <p class="credit">curated by <a href="https://www.instagram.com/elclingman/" id="ig" rel="noopener" aria-label="@elclingman on Instagram">@elclingman</a></p>
+  <p class="credit"><span data-he="אוצר:">curated by</span> <a href="https://www.instagram.com/elclingman/" id="ig" rel="noopener" aria-label="@elclingman on Instagram">@elclingman</a></p>
 </header>
 <section class="hero" id="top">
   <img class="art" src="assets/jazz-art.webp" width="1179" height="1468" alt="">
   <div class="hero-copy">
-    <h1>Israel’s<br>live jazz<br>calendar</h1>
-    <p class="lede">Kissas in Tel Aviv, piyutim in Jerusalem, festivals in the desert.</p>
+    <h1 data-he="לוח הופעות&lt;br&gt;הג׳אז&lt;br&gt;של ישראל">Israel’s<br>live jazz<br>calendar</h1>
+    <p class="lede" data-he="קיסות בתל אביב, פיוטים בירושלים, פסטיבלים במדבר.">Kissas in Tel Aviv, piyutim in Jerusalem, festivals in the desert.</p>
+    <p class="lang" role="group" aria-label="Language"><a href="?lang=en" lang="en" hreflang="en">English</a><a href="?lang=he" lang="he" hreflang="he">עברית</a></p>
   </div>
 </section>
 <nav class="controls" id="shows" aria-label="Filters">
-  <div class="row loc-row" id="locRow" role="group" aria-label="Show shows in">
-    <button data-loc="all" aria-pressed="true" class="pill active">All</button>
-    <button data-loc="Jerusalem" aria-pressed="false" class="pill loc-jerusalem">Jerusalem</button>
-    <button data-loc="Tel Aviv" aria-pressed="false" class="pill loc-tel-aviv">Tel Aviv</button>
-    <button data-loc="rest" aria-pressed="false" class="pill loc-rest">Rest of Israel</button>
+  <div class="row loc-row" id="locRow" role="group" aria-label="Show shows in" data-he-label="הצגת הופעות ב">
+    <button data-loc="all" aria-pressed="true" class="pill active" data-he="הכול">All</button>
+    <button data-loc="Jerusalem" aria-pressed="false" class="pill loc-jerusalem" data-he="ירושלים">Jerusalem</button>
+    <button data-loc="Tel Aviv" aria-pressed="false" class="pill loc-tel-aviv" data-he="תל אביב">Tel Aviv</button>
+    <button data-loc="rest" aria-pressed="false" class="pill loc-rest" data-he="שאר הארץ">Rest of Israel</button>
   </div>
 </nav>
 <div class="browse" id="menus">
-  <div class="menu"><button class="menu-btn" type="button" data-menu="venue" aria-expanded="false" aria-controls="menuPanel"><span>Venue</span></button></div>
-  <div class="menu"><button class="menu-btn" type="button" data-menu="musician" aria-expanded="false" aria-controls="menuPanel"><span>Musician</span></button></div>
-  <div class="menu"><button class="menu-btn" type="button" data-menu="date" aria-expanded="false" aria-controls="menuPanel"><span>Date</span></button></div>
+  <div class="menu"><button class="menu-btn" type="button" data-menu="venue" aria-expanded="false" aria-controls="menuPanel"><span data-he="מקום">Venue</span></button></div>
+  <div class="menu"><button class="menu-btn" type="button" data-menu="musician" aria-expanded="false" aria-controls="menuPanel"><span data-he="אמנים">Musician</span></button></div>
+  <div class="menu"><button class="menu-btn" type="button" data-menu="date" aria-expanded="false" aria-controls="menuPanel"><span data-he="תאריך">Date</span></button></div>
   <div class="menu-panel" id="menuPanel" hidden></div>
 </div>
 <p id="updated" class="updated"></p>
-<main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
+<main id="app" aria-live="polite"><p class="loading" data-he="טוען הופעות…">Loading shows…</p></main>
 <footer>
   <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
-  <p>Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
+  <p data-he="הופעות ממקומות וממוזיקאים בכל הארץ. כדאי תמיד לבדוק את הפוסט או את קישור הכרטיסים לפני שיוצאים.">Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229t"></script>
+<script src="app.js?v=20261229u"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
 </body>
 </html>

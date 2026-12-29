@@ -1,3 +1,13 @@
+// ---- Language. English by default; ?lang=he shows the Hebrew site and the choice is remembered. The first line of <body> has already set <html lang>.
+const HE=document.documentElement.lang==='he',L=HE?'he-IL':'en-GB';
+const T=(en,he)=>HE?he:en;
+let HEB={names:{},venues:{},cities:{},notes:{},about:{}}; // data/he.json; anything missing stays in English
+const nm=s=>HE&&HEB.names[s]||s,vn=s=>HE&&HEB.venues[s]||s,ct=s=>HE&&HEB.cities[s]||s;
+if(HE){
+  document.title='jazzinisrael. לוח הופעות הג׳אז של ישראל';
+  document.querySelectorAll('[data-he]').forEach(e=>e.innerHTML=e.dataset.he);
+  document.querySelectorAll('[data-he-label]').forEach(e=>e.setAttribute('aria-label',e.dataset.heLabel));
+}
 const app=document.getElementById('app');
 let DATA={events:[],musicians:[]},loc='all',venue=null,musician=null,menu=null; // what is chosen; menu = the open pull-down
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -9,12 +19,12 @@ const addDays=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate
 let when=null; // date filter: {key,label,from,to}
 function whenRange(key){
   const t=today(),dow=new Date(t+'T12:00:00Z').getUTCDay(); // 0 = Sunday
-  if(key==='today')return{key,label:'Today',from:t,to:t};
-  if(key==='week')return{key,label:'Next 7 days',from:t,to:addDays(t,6)};
+  if(key==='today')return{key,label:T('Today','היום'),from:t,to:t};
+  if(key==='week')return{key,label:T('Next 7 days','7 הימים הקרובים'),from:t,to:addDays(t,6)};
   // weekend = Thursday to Saturday; once it has started, what is left of it
-  return{key,label:'This weekend',from:dow>=4?t:addDays(t,4-dow),to:addDays(t,6-dow)};
+  return{key,label:T('This weekend','סוף השבוע'),from:dow>=4?t:addDays(t,4-dow),to:addDays(t,6-dow)};
 }
-function fmtDate(d){return new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
+function fmtDate(d){return new Date(d+'T12:00:00').toLocaleDateString(L,{weekday:'long',day:'numeric',month:'long'})}
 function listenBtn(m){
   if(!m)return'';
   if(m.spotify)return`<a class="btn spotify"${tab(m.spotify)} rel="noopener" href="${link(m.spotify)}">Spotify</a>`;
@@ -60,9 +70,9 @@ function actName(e){
 // Venue line on the card: short venue name and city, each said once
 function whereLine(e){
   const city=e.city||'';
-  let v=venueName(e);
-  if(!v)return city||'Venue TBC';
-  return !city||v.toLowerCase().includes(city.toLowerCase())?v:`${v}, ${city}`;
+  const v=venueName(e);
+  if(!v)return ct(city)||T('Venue TBC','המקום יפורסם');
+  return !city||v.toLowerCase().includes(city.toLowerCase())?(HEB.cities[v]?ct(v):vn(v)):`${vn(v)}, ${ct(city)}`;
 }
 // On phones, links to apps open without a new tab, which is what lets the app take over from the browser
 const touch=matchMedia('(hover: none) and (pointer: coarse)').matches,android=/Android/i.test(navigator.userAgent);
@@ -82,18 +92,19 @@ function shortTitle(e){
   const t=e.title.replace(/^(Jazz Kissa( Hang w\/)?|Jazz at [^:]+):?\s+(?=\S)/i,'').replace(/\s*\([^)]*\)?/g,'').split(/\s[—–]\s|;|,\s*(?=guest|feat|free|w\/|")|\s+"/)[0].replace(/\s+(album (launch|release)|acoustic|solo|live)$/i,'').trim();
   return t||e.title;
 }
+const priceHe=p=>p.replace(/^free/i,'חינם').replace(/^from\s*/i,'החל מ-').replace(/^on sale soon$/i,'בקרוב במכירה').replace(/^sold out$/i,'אזלו הכרטיסים').replace(/\bNIS\b/,'₪').replace('door','בכניסה').replace('with drink','עם משקה').replace('Digitell','דיגיתל').replace(/₪\s*([\d–-]+)/,'$1 ₪').replace(/^~/,'בערך ');
 function card(e){
-  const m=musByName()[e.musician],name=shortTitle(e);
+  const m=musByName()[e.musician],en=shortTitle(e),name=HE&&e.titleHe||nm(en);
   const cc=cityClass(e.city);
-  const go=[e.ticketUrl?`<a class="btn"${tab(e.ticketUrl)} rel="noopener" href="${link(e.ticketUrl)}">Tickets &amp; details</a>`:'',
-    e.postUrl&&e.postUrl!==e.ticketUrl?`<a class="btn"${tab(e.postUrl)} rel="noopener" href="${link(e.postUrl)}">${/instagram\.com/.test(e.postUrl)?'See the post on Instagram':'Event page'}</a>`:''].join('');
-  const venue=pub(e.venue)||'Venue TBC',price=pub(e.price).replace(/\s*\([^)]*(known|verify)[^)]*\)/i,'').replace(/^free$/i,'Free'),notes=publicNote(e.notes),about=aboutOf(e);
-  const place=e.city&&!venue.toLowerCase().includes(e.city.toLowerCase())?`${venue}, ${e.city}`:venue;
-  const info=[notes,e.category==='sacred'?'Sacred & Jewish music':''].filter(Boolean).map(t=>`<p dir="auto">${esc(t)}</p>`).join('');
+  const go=[e.ticketUrl?`<a class="btn"${tab(e.ticketUrl)} rel="noopener" href="${link(e.ticketUrl)}">${T('Tickets &amp; details','כרטיסים ופרטים')}</a>`:'',
+    e.postUrl&&e.postUrl!==e.ticketUrl?`<a class="btn"${tab(e.postUrl)} rel="noopener" href="${link(e.postUrl)}">${/instagram\.com/.test(e.postUrl)?T('See the post on Instagram','לפוסט באינסטגרם'):T('Event page','לעמוד האירוע')}</a>`:''].join('');
+  const venue=pub(e.venue)||'Venue TBC',price=pub(e.price).replace(/\s*\([^)]*(known|verify)[^)]*\)/i,'').replace(/^free$/i,'Free'),note=publicNote(e.notes),notes=HE&&HEB.notes[note]||note,own=aboutOf(e),about=HE&&(HEB.about[own]||e.aboutHe)||own;
+  const place=HE&&HEB.venues[venueName(e)]?whereLine(e):!pub(e.venue)?whereLine(e):e.city&&!venue.toLowerCase().includes(e.city.toLowerCase())?`${venue}, ${ct(e.city)}`:venue;
+  const info=[notes,e.category==='sacred'?T('Sacred & Jewish music','מוזיקה יהודית ופיוט'):''].filter(Boolean).map(t=>`<p dir="auto">${esc(t)}</p>`).join('');
   const row=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
-  return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||'TBC')}</span>
-  <span class="what"><h3 dir="auto">${esc(name)}</h3><span class="place" dir="auto">${esc(whereLine(e))}</span></span><span class="more"><span class="more-label">More info</span><span class="plus" aria-hidden="true"></span></span></summary>
-  <dl class="info">${e.image&&/^https:/.test(e.image)&&!ABOUT.noPoster?.includes(e.title)?`<div class="poster"><img src="${esc(e.image)}" alt="Poster for ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}${about?`<div class="about"><dt>About</dt><dd dir="auto">${esc(about)}</dd></div>`:''}${name!==e.title?row('Show',`<span dir="auto">${esc(e.title.replace(/;?[^;()]*per listings/i,''))}</span>`):''}${row('Venue',esc(place))}${row('Info',info)}${row('Cost',esc(price)||'Not listed')}${row('Listen',listenBtn(m))}${row('Links',go||'No link yet, check with the venue')}</dl></details>`;
+  return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||T('TBC','בקרוב'))}</span>
+  <span class="what"><h3 dir="auto">${esc(name)}</h3><span class="place" dir="auto">${esc(whereLine(e))}</span></span><span class="more"><span class="more-label">${T('More info','פרטים')}</span><span class="plus" aria-hidden="true"></span></span></summary>
+  <dl class="info">${e.image&&/^https:/.test(e.image)&&!ABOUT.noPoster?.includes(e.title)?`<div class="poster"><img src="${esc(e.image)}" alt="${T('Poster for','כרזה של')} ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}${about?`<div class="about"><dt>${T('About','תיאור')}</dt><dd dir="auto">${esc(about)}</dd></div>`:''}${!HE&&name!==e.title?row('Show',`<span dir="auto">${esc(e.title.replace(/;?[^;()]*per listings/i,''))}</span>`):''}${row(T('Venue','מקום'),esc(place))}${row(T('Info','מידע'),info)}${row(T('Cost','מחיר'),esc(HE?priceHe(price):price)||T('Not listed','לא פורסם'))}${row(T('Listen','האזנה'),listenBtn(m))}${row(T('Links','קישורים'),go||T('No link yet, check with the venue','עוד אין קישור, כדאי לבדוק מול המקום'))}</dl></details>`;
 }
 const inPlace=e=>loc==='all'||(loc==='rest'?!['Jerusalem','Tel Aviv'].includes(e.city):e.city===loc);
 // Shows that match what is chosen; a menu leaves out its own choice, so it only offers names that have shows
@@ -106,7 +117,7 @@ function matching(skip){
 function renderCalendar(){
   const ev=matching();
   if(!ev.length){
-    app.innerHTML='<p class="empty">No shows match. <button type="button" class="pill">Show all shows</button></p>';
+    app.innerHTML=`<p class="empty">${T('No shows match.','לא נמצאו הופעות.')} <button type="button" class="pill">${T('Show all shows','לכל ההופעות')}</button></p>`;
     app.querySelector('button').onclick=()=>{venue=musician=when=null;setLoc('all')};
     return;
   }
@@ -119,7 +130,7 @@ const menus=document.getElementById('menus'),panel=document.getElementById('menu
 const menuBtn=k=>menus.querySelector(`[data-menu=${k}]`);
 const opt=(label,value,on)=>`<button type="button" class="opt" dir="auto" aria-pressed="${on}" data-value="${esc(value)}">${esc(label)}</button>`;
 function refresh(){
-  for(const [k,label,v] of[['venue','Venue',venue],['musician','Musician',musician],['date','Date',when?.label]]){
+  for(const [k,label,v] of[['venue',T('Venue','מקום'),venue&&vn(venue)],['musician',T('Musician','אמנים'),musician&&nm(musician)],['date',T('Date','תאריך'),when?.label]]){
     const b=menuBtn(k);b.firstElementChild.textContent=v||label;b.classList.toggle('chosen',!!v);b.setAttribute('aria-label',v?`${label}: ${v}`:label);
   }
   renderCalendar();
@@ -135,20 +146,20 @@ function closeMenu(){
 function openMenu(k){
   closeMenu();menu=k;
   const b=menuBtn(k);b.setAttribute('aria-expanded','true');
-  panel.style.setProperty('--at',b.parentNode.offsetLeft+'px');
+  panel.style.setProperty('--at',(HE?menus.clientWidth-b.parentNode.offsetLeft-b.parentNode.offsetWidth:b.parentNode.offsetLeft)+'px');
   if(k==='date'){
     const picked=when?.key==='date';
-    panel.innerHTML=opt('Any date','',!when)+['today','weekend','week'].map(x=>opt(whenRange(x).label,x,when?.key===x)).join('')
-      +`<label class="opt" aria-pressed="${picked}">${picked?esc(when.label):'Pick a date'}<input type="date" aria-label="Pick a date" min="${today()}" max="${esc(DATA.events.at(-1)?.date||'')}" value="${picked?when.from:''}"></label>`;
+    panel.innerHTML=opt(T('Any date','כל התאריכים'),'',!when)+['today','weekend','week'].map(x=>opt(whenRange(x).label,x,when?.key===x)).join('')
+      +`<label class="opt" aria-pressed="${picked}">${picked?esc(when.label):T('Pick a date','בחירת תאריך')}<input type="date" aria-label="${T('Pick a date','בחירת תאריך')}" min="${today()}" max="${esc(DATA.events.at(-1)?.date||'')}" value="${picked?when.from:''}"></label>`;
     const d=panel.querySelector('input');
     d.onclick=()=>{try{d.showPicker()}catch{}};
-    d.onchange=()=>{if(d.value)choose('date',{key:'date',label:new Date(d.value+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}),from:d.value,to:d.value})};
+    d.onchange=()=>{if(d.value)choose('date',{key:'date',label:new Date(d.value+'T12:00:00').toLocaleDateString(L,{weekday:'short',day:'numeric',month:'short'}),from:d.value,to:d.value})};
     panel.querySelectorAll('button').forEach(o=>o.onclick=()=>choose('date',o.dataset.value&&whenRange(o.dataset.value)));
   }else{
-    const now=k==='venue'?venue:musician,name=k==='venue'?venueName:actName,places=new Set(DATA.events.map(e=>e.city));
-    const names=[...new Set(matching(k).map(name))].filter(n=>n&&!places.has(n)).sort((x,y)=>x.localeCompare(y));
-    const list=q=>(q?'':opt(k==='venue'?'All venues':'All musicians','',!now))+(names.filter(n=>n.toLowerCase().includes(q)).map(n=>opt(n,n,n===now)).join('')||'<p class="opt">No match</p>');
-    panel.innerHTML=(k==='musician'?'<input class="menu-find" type="search" placeholder="Type a name" aria-label="Type a name" autocomplete="off">':'')+'<div></div>';
+    const now=k==='venue'?venue:musician,name=k==='venue'?venueName:actName,say=k==='venue'?vn:nm,places=new Set(DATA.events.map(e=>e.city));
+    const names=[...new Set(matching(k).map(name))].filter(n=>n&&!places.has(n)).sort((x,y)=>say(x).localeCompare(say(y),HE?'he':'en'));
+    const list=q=>(q?'':opt(k==='venue'?T('All venues','כל המקומות'):T('All musicians','כל האמנים'),'',!now))+(names.filter(n=>(n+' '+say(n)).toLowerCase().includes(q)).map(n=>opt(say(n),n,n===now)).join('')||`<p class="opt">${T('No match','לא נמצא')}</p>`);
+    panel.innerHTML=(k==='musician'?`<input class="menu-find" type="search" placeholder="${T('Type a name','חיפוש לפי שם')}" aria-label="${T('Type a name','חיפוש לפי שם')}" autocomplete="off">`:'')+'<div></div>';
     const box=panel.lastElementChild,fill=q=>{box.innerHTML=list(q);box.querySelectorAll('button').forEach(o=>o.onclick=()=>choose(k,o.dataset.value))};
     fill('');
     const f=panel.querySelector('.menu-find');if(f)f.oninput=()=>fill(f.value.trim().toLowerCase());
@@ -172,11 +183,11 @@ document.querySelectorAll('#locRow [data-loc]').forEach(b=>b.onclick=()=>setLoc(
 function updatedText(d){const at=d.updatedAt?new Date(d.updatedAt):null,tz={timeZone:'Asia/Jerusalem'},day=x=>x.toLocaleDateString('en-CA',tz);
   const on=at?day(at):d.updated;if(!on)return'';
   const ago=Math.round((new Date(day(new Date()))-new Date(on))/864e5);
-  const name=ago===0?'today':ago===1?'yesterday':new Date(on+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long'});
-  return 'Updated '+name+(at?', '+at.toLocaleTimeString('en-GB',{...tz,hour:'2-digit',minute:'2-digit'}):'')}
-Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-titles.json').then(r=>r.json()).catch(()=>({})),fetch('data/about.json').then(r=>r.json()).catch(()=>ABOUT),fetch('data/fixes.json').then(r=>r.json()).catch(()=>({}))]).then(([d,st,ab,fx])=>{
+  const name=ago===0?T('today','היום'):ago===1?T('yesterday','אתמול'):T('','ב-')+new Date(on+'T12:00Z').toLocaleDateString(L,{day:'numeric',month:'long'});
+  return T('Updated ','עודכן ')+name+(at?', '+at.toLocaleTimeString('en-GB',{...tz,hour:'2-digit',minute:'2-digit'}):'')}
+Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-titles.json').then(r=>r.json()).catch(()=>({})),fetch('data/about.json').then(r=>r.json()).catch(()=>ABOUT),fetch('data/fixes.json').then(r=>r.json()).catch(()=>({})),HE?fetch('data/he.json').then(r=>r.json()).catch(()=>HEB):HEB]).then(([d,st,ab,fx,he])=>{HEB=he;
   // data/fixes.json: corrections by "date|title" that a new scan can't undo
   for(const e of d.events)Object.assign(e,fx[`${e.date}|${e.title}`]);
   d.events.sort((a,b)=>(a.date+(a.time||'99')).localeCompare(b.date+(b.time||'99')));
   DATA=d;SHORT=st;ABOUT=ab;document.getElementById('updated').textContent=updatedText(d);renderCalendar()})
-.catch(()=>{app.innerHTML='<p class="empty">Could not load shows. Please refresh.</p>'});
+.catch(()=>{app.innerHTML=`<p class="empty">${T('Could not load shows. Please refresh.','ההופעות לא נטענו. נסו לרענן.')}</p>`});
