@@ -31,6 +31,20 @@
     },
     {
       "date": "2026-12-29",
+      "time": "20:00",
+      "title": "New Year in Jazz (candlelight) — Sophie Chudnovsky & band",
+      "venue": "Arik Einstein Auditorium",
+      "city": "Netanya",
+      "category": "jazz",
+      "price": "₪126–206",
+      "postUrl": "https://13067.kartisim.co.il/announce/87256",
+      "ticketUrl": "https://13067.kartisim.co.il/announce/87256",
+      "notes": "Kartisim/Bravo aggregator",
+      "musician": "Sophie Chudnovsky",
+      "id": "d6ac0d72a024"
+    },
+    {
+      "date": "2026-12-29",
       "time": "20:30",
       "title": "Chameleon 80s party",
       "venue": "Shablul",
@@ -42,6 +56,48 @@
       "notes": "",
       "id": "050889ce3071",
       "musician": "Chameleon"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "title": "Yoav Tauman – Live Trio",
+      "venue": "Amama Jazz Room",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪70",
+      "postUrl": "https://www.goshow.co.il/pages/place/1780",
+      "ticketUrl": "https://www.goshow.co.il/pages/place/1780",
+      "notes": "Aggregator/venue listing (GoShow/Bonire)",
+      "musician": "Yoav Tauman",
+      "id": "ad3036dacbc1"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "title": "Sol Monk — 360 jazz solo drums",
+      "venue": "Halutz 33",
+      "city": "Be'er Sheva",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://www.makore.co.il/event/sol-monk-360-%D7%92%D7%90%D7%96-%D7%91%D7%97%D7%9C%D7%95%D7%A5--fcdcb594",
+      "ticketUrl": "https://www.makore.co.il/event/sol-monk-360-%D7%92%D7%90%D7%96-%D7%91%D7%97%D7%9C%D7%95%D7%A5--fcdcb594",
+      "notes": "Makore/Bandsintown; Bandsintown lists 21:30, check door time",
+      "musician": "Sol Monk",
+      "id": "d8c3ad62de84"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "title": "NHAFA — Mediterranean jazz fusion",
+      "venue": "Goldmund Books, Ekron 6",
+      "city": "Haifa",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://www.makore.co.il/event/%D7%94%D7%95%D7%A4%D7%A2%D7%94-%D7%A0%D7%94%D7%A4%D7%94-nhafa--ee670c82",
+      "ticketUrl": "https://www.makore.co.il/event/%D7%94%D7%95%D7%A4%D7%A2%D7%94-%D7%A0%D7%94%D7%A4%D7%94-nhafa--ee670c82",
+      "notes": "Makore/Facebook venue post",
+      "musician": "NHAFA",
+      "id": "70dcf6c81797"
     },
     {
       "date": "2026-12-29",
@@ -70,6 +126,20 @@
       "notes": "",
       "id": "cc50907089fa",
       "musician": "Gilad Vaknin"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:30",
+      "title": "Happy New Jazz — Andrey Makarevich, Brill Brothers & guests",
+      "venue": "Gray Tel Aviv",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪330",
+      "postUrl": "https://radartlv.co.il/venues/grey-tel-aviv/",
+      "ticketUrl": "https://radartlv.co.il/venues/grey-tel-aviv/",
+      "notes": "Aggregator listing",
+      "musician": "Happy New Jazz",
+      "id": "060f31b37848"
     },
     {
       "date": "2026-12-30",
@@ -101,6 +171,20 @@
     },
     {
       "date": "2026-12-30",
+      "time": "20:00",
+      "title": "New Year in Jazz (candlelight) — Sophie Chudnovsky & band",
+      "venue": "Tel Aviv Music Center, Levin Auditorium",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪126–206",
+      "postUrl": "https://13067.kartisim.co.il/announce/87256",
+      "ticketUrl": "https://13067.kartisim.co.il/announce/87256",
+      "notes": "Kartisim/Bravo aggregator",
+      "musician": "Sophie Chudnovsky",
+      "id": "88d95d5eae22"
+    },
+    {
+      "date": "2026-12-30",
       "time": "20:30",
       "title": "Gilad Ronen hosts Omri Mor",
       "venue": "Shablul",
@@ -126,6 +210,20 @@
       "notes": "",
       "id": "0a061494c944",
       "musician": "Jerusalem Piyut Ensemble"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "title": "Omri Bar Giora Quintet",
+      "venue": "Amama Jazz Room",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪70",
+      "postUrl": "https://www.goshow.co.il/pages/place/1780",
+      "ticketUrl": "https://www.goshow.co.il/pages/place/1780",
+      "notes": "GoShow venue listing",
+      "musician": "Omri Bar Giora Quintet",
+      "id": "2532748e7c2f"
     },
     {
       "date": "2026-12-30",
@@ -409,6 +507,20 @@
     },
     {
       "date": "2027-01-02",
+      "time": "21:00",
+      "title": "Hot Jazz: New Orleans to New York — Sugar Queen, Michael Varekamp & Alexander Beets",
+      "venue": "Merkaz HaBama",
+      "city": "Ganei Tikva",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://radartlv.co.il/concerts/january/",
+      "ticketUrl": "https://radartlv.co.il/concerts/january/",
+      "notes": "Hot Jazz tour aggregator",
+      "musician": "Sugar Queen",
+      "id": "803793b9d48f"
+    },
+    {
+      "date": "2027-01-02",
       "time": "22:30",
       "title": "Dan Glickman × Idan Borovsky",
       "venue": "Amama",
@@ -451,6 +563,34 @@
     },
     {
       "date": "2027-01-03",
+      "time": "20:00",
+      "title": "Jazz Incubator hosts Yaki Levy",
+      "venue": "Nocturno Live",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "Free",
+      "postUrl": "https://nocturno.co.il/live/?lang=en",
+      "ticketUrl": "https://nocturno.co.il/live/?lang=en",
+      "notes": "Venue site/OGO",
+      "musician": "Yaki Levy",
+      "id": "9c430790455d"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "20:30",
+      "title": "Hot Jazz: New Orleans to New York — Sugar Queen",
+      "venue": "Mishkan for Performing Arts",
+      "city": "Be'er Sheva",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://radartlv.co.il/concerts/january/",
+      "ticketUrl": "https://radartlv.co.il/concerts/january/",
+      "notes": "Hot Jazz tour",
+      "musician": "Sugar Queen",
+      "id": "a8108a2e0397"
+    },
+    {
+      "date": "2027-01-03",
       "time": null,
       "title": "Israel Jazz Orchestra",
       "venue": "Shablul",
@@ -462,6 +602,20 @@
       "notes": "",
       "id": "81d9cce3fa8e",
       "musician": "Israel Jazz Orchestra"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "20:00",
+      "title": "Hot Jazz: New Orleans to New York — Sugar Queen",
+      "venue": "Einav Center",
+      "city": "Modi'in",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://radartlv.co.il/concerts/january/",
+      "ticketUrl": "https://radartlv.co.il/concerts/january/",
+      "notes": "Hot Jazz tour",
+      "musician": "Sugar Queen",
+      "id": "211cd0a3d0ab"
     },
     {
       "date": "2027-01-04",
@@ -521,6 +675,20 @@
     },
     {
       "date": "2027-01-05",
+      "time": "20:00",
+      "title": "IPO 90th: Classical-Jazz — Lahav Shani, Martha Argerich, Rom Shani & Israel Jazz Orchestra",
+      "venue": "Heichal HaTarbut",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪175–715",
+      "postUrl": "https://radartlv.co.il/concerts/january/",
+      "ticketUrl": "https://radartlv.co.il/concerts/january/",
+      "notes": "Radar/Philharmonic festival",
+      "musician": "Israel Jazz Orchestra",
+      "id": "7d10f54f3bad"
+    },
+    {
+      "date": "2027-01-05",
       "time": "20:30",
       "title": "Andalusian Orchestra + Buskila",
       "venue": "Recanati Hall (Tel Aviv Museum)",
@@ -546,6 +714,20 @@
       "notes": "",
       "id": "11d558fd649e",
       "musician": "Ben Levi & Lee Shai,"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "21:00",
+      "title": "Hot Jazz: New Orleans to New York — Sugar Queen, Michael Varekamp & Alexander Beets Band",
+      "venue": "Gray Tel Aviv",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪189",
+      "postUrl": "https://radartlv.co.il/venues/grey-tel-aviv/",
+      "ticketUrl": "https://radartlv.co.il/venues/grey-tel-aviv/",
+      "notes": "Radar/Gray listing",
+      "musician": "Sugar Queen",
+      "id": "a038dd6237b9"
     },
     {
       "date": "2027-01-05",
@@ -633,6 +815,20 @@
     },
     {
       "date": "2027-01-06",
+      "time": "20:30",
+      "title": "Hot Jazz: New Orleans to New York — Sugar Queen",
+      "venue": "Heichal HaTarbut",
+      "city": "Kfar Saba",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://radartlv.co.il/concerts/january/",
+      "ticketUrl": "https://radartlv.co.il/concerts/january/",
+      "notes": "Hot Jazz tour",
+      "musician": "Sugar Queen",
+      "id": "34cca2011d3d"
+    },
+    {
+      "date": "2027-01-06",
       "time": null,
       "title": "Hallel Project",
       "venue": "National Library",
@@ -686,6 +882,34 @@
       "notes": "Recurring Thursday jam — verify weekly",
       "id": "674e1ba5ca5d",
       "musician": "Breslev Jazz jam session"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:00",
+      "title": "Hot Jazz: New Orleans to New York — Sugar Queen",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪229–269",
+      "postUrl": "https://radartlv.co.il/concerts/january/",
+      "ticketUrl": "https://radartlv.co.il/concerts/january/",
+      "notes": "Radar listing",
+      "musician": "Sugar Queen",
+      "id": "4d4b944cb086"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:00",
+      "title": "Eldar Frige Organ Trio",
+      "venue": "Ilana Goor Museum",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://www.ilanagoormuseum.org/en/?s=English",
+      "ticketUrl": "https://www.ilanagoormuseum.org/en/?s=English",
+      "notes": "Venue site",
+      "musician": "Eldar Frige Trio",
+      "id": "b23a5ea0860e"
     },
     {
       "date": "2027-01-07",
@@ -759,6 +983,20 @@
     },
     {
       "date": "2027-01-08",
+      "time": "21:00",
+      "title": "Hot Jazz: New Orleans to New York — Sugar Queen",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://radartlv.co.il/concerts/january/",
+      "ticketUrl": "https://radartlv.co.il/concerts/january/",
+      "notes": "Hot Jazz tour",
+      "musician": "Sugar Queen",
+      "id": "36a54bd85ffd"
+    },
+    {
+      "date": "2027-01-08",
       "time": null,
       "title": "Gali Alon sings Peggy Lee, guest Omri Engel",
       "venue": "Shablul",
@@ -784,6 +1022,20 @@
       "notes": "",
       "id": "d6cecd106078",
       "musician": "Divine"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "21:00",
+      "title": "Hot Jazz: New Orleans to New York — Sugar Queen",
+      "venue": "Beit Abba Hushi",
+      "city": "Haifa",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://radartlv.co.il/concerts/january/",
+      "ticketUrl": "https://radartlv.co.il/concerts/january/",
+      "notes": "Hot Jazz tour",
+      "musician": "Sugar Queen",
+      "id": "89dda9ed0ae5"
     },
     {
       "date": "2027-01-09",
@@ -854,6 +1106,20 @@
       "notes": "",
       "id": "c00a61e85db8",
       "musician": "Jerusalem Piyut Ensemble"
+    },
+    {
+      "date": "2027-01-11",
+      "time": "20:00",
+      "title": "Jerusalem Academy Jazz Performance Department evening",
+      "venue": "Nocturno Live",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "Free",
+      "postUrl": "https://www.ogo.co.il/en/organizer/nocturno-house-caf",
+      "ticketUrl": "https://www.ogo.co.il/en/organizer/nocturno-house-caf",
+      "notes": "OGO/Nocturno",
+      "musician": "Jerusalem Academy Jazz Department",
+      "id": "7bf604d55c9d"
     },
     {
       "date": "2027-01-11",
@@ -2722,6 +2988,12 @@
       "youtube": null
     },
     {
+      "name": "Eldar Frige Trio",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Electric Zoo",
       "category": "jazz",
       "spotify": null,
@@ -2860,6 +3132,12 @@
       "youtube": null
     },
     {
+      "name": "Happy New Jazz",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Harel Tayri",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/4HHYFPAOcr0A06fNrMmqre",
@@ -2976,6 +3254,12 @@
     {
       "name": "Jazz on the Edge Festival",
       "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Jerusalem Academy Jazz Department",
+      "category": "jazz",
       "spotify": null,
       "youtube": null
     },
@@ -3118,6 +3402,12 @@
       "youtube": null
     },
     {
+      "name": "NHAFA",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Nigun Quartet",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/7F8UceVx43KLKLfsR0Pv52",
@@ -3163,6 +3453,12 @@
       "name": "Omer Chalamish",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/1r64bp2Uz6Wed4CzkSmY4R",
+      "youtube": null
+    },
+    {
+      "name": "Omri Bar Giora Quintet",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -3292,6 +3588,12 @@
       "youtube": null
     },
     {
+      "name": "Sophie Chudnovsky",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Sound of Rome",
       "category": "jazz",
       "spotify": null,
@@ -3301,6 +3603,12 @@
       "name": "Speak No Evil: Wayne Shorter tribute, Eyal Hai quintet",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/6nQAOfHn42kF8Vgzp1f8iZ",
+      "youtube": null
+    },
+    {
+      "name": "Sugar Queen",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -3352,6 +3660,12 @@
       "youtube": null
     },
     {
+      "name": "Yaki Levy",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Yehonatan Ben Arosh",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/43JP8qDTLfpWEdDaS58jHB",
@@ -3377,6 +3691,12 @@
     },
     {
       "name": "Yitzhaki Franco Quintet",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Yoav Tauman",
       "category": "jazz",
       "spotify": null,
       "youtube": null
