@@ -21,10 +21,12 @@ function card(e){
   const links=[listenBtn(m),
     e.postUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.postUrl)}">See the post</a>`:'',
     e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.ticketUrl)}">Tickets &amp; details</a>`:''].join('');
-  return`<article class="card card-${cc}"><span class="tag">${e.category==='sacred'?'Sacred & Jewish':'Jazz'}</span>${e.city?` <span class="tag city-tag city-${cc}">${esc(e.city)}</span>`:''}
-  <h3>${esc(e.title)}</h3>
-  <p class="meta">${esc(e.time||'Time TBC')} · ${esc(e.venue||'Venue TBC')}${e.city?', '+esc(e.city):''}${e.price?' · '+esc(e.price):''}</p>
-  ${e.notes?`<p class="meta">${esc(e.notes)}</p>`:''}<div class="links">${links}</div></article>`;
+  const venue=e.venue||'Venue TBC';
+  const tags=(e.city?`<span class="tag city-${cc}">${esc(e.city)}</span>`:'')+(e.category==='sacred'?'<span class="tag sacred">Sacred &amp; Jewish</span>':'');
+  return`<article class="card"><div class="time${e.time?'':' tbc'}">${esc(e.time||'Time TBC')}</div>
+  <div><h3 dir="auto">${esc(e.title)}</h3>
+  <p class="meta">${esc(venue)}${e.price?' · '+esc(e.price):''}</p>
+  ${e.notes?`<p class="notes" dir="auto">${esc(e.notes)}</p>`:''}${tags?`<div class="tags">${tags}</div>`:''}</div><div class="links">${links}</div></article>`;
 }
 function renderActive(){
   const el=document.getElementById('activeFilter');
