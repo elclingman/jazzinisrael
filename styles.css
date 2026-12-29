@@ -44,6 +44,10 @@ h1 span{color:#e39a3b}
 .filter-chip{display:inline-flex;align-items:center;gap:12px;max-width:100%;padding:4px 4px 4px 16px;border-radius:24px;background:var(--text);color:var(--bg);font-weight:700}
 .filter-chip button{min-height:40px;padding:0 14px;border:0;border-radius:20px;background:var(--red);color:var(--navy);font-weight:700;white-space:nowrap;cursor:pointer}
 .browse-panel{margin-bottom:28px;padding:14px;border:2px solid var(--text);border-radius:0 48px 0 0;background:var(--field)}
+.browse-dates{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px;padding:0 32px 14px 0;border-bottom:2px solid var(--line)}
+.date-field{display:flex;align-items:center;gap:10px;font-weight:700}
+.date-field input{min-height:44px;min-width:150px;padding:0 14px;border:2px solid var(--text);border-radius:22px;background:var(--bg);color:var(--text);color-scheme:light dark}
+.active-filter{display:flex;flex-wrap:wrap;gap:8px}
 .browse-tabs{display:flex;gap:8px;margin-bottom:10px;padding-right:32px}
 .browse-filter{display:block;width:100%;min-height:46px;margin-bottom:8px;padding:0 16px;border:2px solid var(--text);border-radius:23px;background:var(--bg);color:var(--text)}
 .browse-filter::placeholder{color:var(--soft);opacity:1}
@@ -96,6 +100,7 @@ footer a{color:inherit}
   .byline{margin-bottom:4px}.lede{font-size:18px}
   .controls{padding-top:11px;padding-bottom:11px}
   .loc-row .pill{padding:0 3px;font-size:15px}
+  .browse-dates{gap:6px;padding-right:0}.browse-dates .pill{padding:0 10px;font-size:15px}.date-field{white-space:nowrap}
   .day{grid-template-columns:minmax(0,1fr);gap:6px}
   .date{margin-top:28px}
   .card summary{grid-template-columns:52px minmax(0,1fr) auto;gap:10px;min-height:70px;padding:7px 14px 7px 12px}
@@ -105,4 +110,4 @@ footer a{color:inherit}
   .more-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .info{margin:0 12px}.info>div{grid-template-columns:52px minmax(0,1fr);gap:10px}
 }
-@media(max-width:350px){.loc-row{gap:5px}.loc-row .pill{font-size:13px}.loc-row .pill.active::after{font-size:15px;margin-left:3px}}
+@media(max-width:350px){.browse-dates .pill{padding:0 6px;font-size:13px}.date-field input{min-width:0;padding:0 10px}.loc-row{gap:5px}.loc-row .pill{font-size:13px}.loc-row .pill.active::after{font-size:15px;margin-left:3px}}

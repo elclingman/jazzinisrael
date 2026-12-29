@@ -4,7 +4,23 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const musByName=()=>Object.fromEntries(DATA.musicians.map(m=>[m.name,m]));
 // Scan notes meant for us, not visitors: reworded or dropped on screen, kept in events.json
 const pub=s=>{s=String(s??'');return/aggregator/i.test(s)?'':s.replace(/\s*\[verify\]/gi,'').replace(/\s*— source:.*$/i,'').replace(/ in bio$/i,'').replace(/^venue TBC$/i,'Venue TBC').replace(/\bverify (weekly|time)\b/gi,'check before you go').trim()};
-const today=()=>new Date().toISOString().slice(0,10);
+const today=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Jerusalem'}); // YYYY-MM-DD, Israel time
+const addDays=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+let when=null; // date filter: {key,label,from,to}
+function whenRange(key){
+  const t=today(),dow=new Date(t+'T12:00:00Z').getUTCDay(); // 0 = Sunday
+  if(key==='today')return{key,label:'Today',from:t,to:t};
+  if(key==='week')return{key,label:'Next 7 days',from:t,to:addDays(t,6)};
+  // weekend = Thursday to Saturday; once it has started, what is left of it
+  return{key,label:'This weekend',from:dow>=4?t:addDays(t,4-dow),to:addDays(t,6-dow)};
+}
+function setWhen(w){
+  when=w;
+  document.querySelectorAll('[data-when]').forEach(b=>{const on=w?.key===b.dataset.when;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
+  document.getElementById('datePick').value=w?.key==='date'?w.from:'';
+  renderActive();renderCalendar();
+}
+function showResults(){toggleBrowse(false);document.querySelector('.browse').scrollIntoView()}
 function fmtDate(d){return new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
 function listenBtn(m){
   if(!m)return'';
@@ -32,16 +48,18 @@ function card(e){
 }
 function renderActive(){
   const el=document.getElementById('activeFilter');
-  if(!active){el.hidden=true;el.innerHTML='';return}
-  el.hidden=false;
-  el.innerHTML=`<span class="filter-chip">${active.type==='venue'?'Venue':'Musician'}: ${esc(pub(active.value))} <button id="clearFilter" type="button" aria-label="Clear filter">✕ Clear</button></span>`;
-  document.getElementById('clearFilter').onclick=()=>{active=null;renderActive();renderCalendar()};
+  const chip=(type,text)=>`<span class="filter-chip">${esc(text)} <button type="button" data-clear="${type}" aria-label="Clear ${esc(text)}">✕ Clear</button></span>`;
+  el.innerHTML=(when?chip('when',when.label):'')+(active?chip('active',(active.type==='venue'?'Venue: ':'Musician: ')+pub(active.value)):'');
+  el.hidden=!when&&!active;
+  el.querySelectorAll('[data-clear]').forEach(b=>b.onclick=()=>{
+    if(b.dataset.clear==='when')setWhen(null);else{active=null;renderActive();renderCalendar()}
+  });
 }
 function renderCalendar(){
-  let ev=DATA.events.filter(e=>e.date>=today())
+  let ev=DATA.events.filter(e=>e.date>=today()&&(!when||(e.date>=when.from&&e.date<=when.to)))
     .filter(e=>loc==='all'||(loc==='rest'?!['Jerusalem','Tel Aviv'].includes(e.city):e.city===loc))
     .filter(e=>!active||(active.type==='venue'?e.venue===active.value:e.musician===active.value));
-  if(!ev.length){app.innerHTML='<p class="empty">No shows match — try another filter.</p>';return}
+  if(!ev.length){app.innerHTML='<p class="empty">No shows match. Try another date, city or venue.</p>';return}
   let html='',last='';
   for(const e of ev){if(e.date!==last){html+=`${last?'</div>':''}<h2 class="date">${fmtDate(e.date)}</h2><div class="day">`;last=e.date}html+=card(e)}
   html+='</div>';
@@ -60,8 +78,7 @@ function renderBrowse(){
     :'<p class="empty">Nothing matches.</p>';
   document.querySelectorAll('.browse-item').forEach(b=>b.onclick=()=>{
     active={type:browseTab,value:b.dataset.value};
-    toggleBrowse(false);renderActive();renderCalendar();
-    document.querySelector('.browse').scrollIntoView();
+    renderActive();renderCalendar();showResults();
   });
 }
 function setTab(tab){
@@ -84,8 +101,14 @@ document.querySelectorAll('#locRow [data-loc]').forEach(b=>b.onclick=()=>{
   renderCalendar();
 });
 document.getElementById('browseToggle').onclick=()=>toggleBrowse(document.getElementById('browsePanel').hidden);
+document.querySelectorAll('[data-when]').forEach(b=>b.onclick=()=>{setWhen(when?.key===b.dataset.when?null:whenRange(b.dataset.when));showResults()});
+document.getElementById('datePick').addEventListener('change',e=>{
+  const d=e.target.value;
+  setWhen(d?{key:'date',label:fmtDate(d),from:d,to:d}:null);
+  if(d)showResults();
+});
 document.getElementById('tabVenue').onclick=()=>setTab('venue');
 document.getElementById('tabMusician').onclick=()=>setTab('musician');
 document.getElementById('browseFilter').addEventListener('input',renderBrowse);
-fetch('data/events.json').then(r=>r.json()).then(d=>{DATA=d;document.getElementById('updated').textContent=d.updated||'';renderCalendar()})
+fetch('data/events.json').then(r=>r.json()).then(d=>{DATA=d;const dp=document.getElementById('datePick');dp.min=today();dp.max=d.events.at(-1)?.date||'';document.getElementById('updated').textContent=d.updated||'';renderCalendar()})
 .catch(()=>{app.innerHTML='<p class="empty">Could not load shows. Please refresh.</p>'});

@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%2311131f'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23f0cb8f' font-family='Arial Black'%3EJ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261229c">
+<link rel="stylesheet" href="styles.css?v=20261229d">
 </head>
 <body>
 <header class="masthead">
@@ -31,9 +31,15 @@
   </div>
 </nav>
 <div class="browse">
-  <button id="browseToggle" class="browse-toggle" type="button" aria-expanded="false" aria-controls="browsePanel">Find a venue or musician</button>
+  <button id="browseToggle" class="browse-toggle" type="button" aria-expanded="false" aria-controls="browsePanel">Find a date, venue or musician</button>
   <div id="activeFilter" class="active-filter" hidden></div>
-  <section id="browsePanel" class="browse-panel" aria-label="Browse by venue or musician" hidden>
+  <section id="browsePanel" class="browse-panel" aria-label="Browse by date, venue or musician" hidden>
+    <div class="browse-dates" id="browseDates" role="group" aria-label="Date">
+      <button class="pill small" type="button" data-when="today">Today</button>
+      <button class="pill small" type="button" data-when="weekend">This weekend</button>
+      <button class="pill small" type="button" data-when="week">Next 7 days</button>
+      <label class="date-field" for="datePick">Pick a date <input id="datePick" type="date"></label>
+    </div>
     <div class="browse-tabs" role="tablist">
       <button id="tabVenue" class="pill small active" type="button" role="tab" aria-selected="true">By venue</button>
       <button id="tabMusician" class="pill small" type="button" role="tab" aria-selected="false">By musician</button>
@@ -46,6 +52,6 @@
 <footer>
   <p>Israel Jazz Calendar · a project by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener">@elclingman</a> · Updated <span id="updated"></span> · Shows from venues &amp; musicians across Israel — always check the post/ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229c"></script>
+<script src="app.js?v=20261229d"></script>
 </body>
 </html>
