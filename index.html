@@ -39,11 +39,28 @@
     </div>
     <input id="browseFilter" class="browse-filter" type="search" placeholder="Find a venue…" aria-label="Find in list" autocomplete="off">
     <div id="browseList" class="browse-list"></div>
+    <p class="browse-signup">Not listed? <a href="#add-us">Are you a venue or musician? Add your account ↓</a></p>
   </section>
 </nav>
 <main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
+<section class="signup" id="add-us" aria-labelledby="signupTitle">
+  <h2 id="signupTitle">Are you a venue<br>or musician?</h2>
+  <p>Tell us your Instagram or Facebook account and we&rsquo;ll look it up and add your shows to the calendar.</p>
+  <form id="signupForm">
+    <label>Name<input name="name" required autocomplete="organization" placeholder="Venue or band name"></label>
+    <fieldset>
+      <legend>I am a</legend>
+      <label class="choice"><input type="radio" name="type" value="Venue" required> Venue</label>
+      <label class="choice"><input type="radio" name="type" value="Musician"> Musician</label>
+    </fieldset>
+    <label>Instagram / Facebook handle or link<input name="social" required placeholder="@youraccount or facebook.com/…"></label>
+    <label>City<input name="city" required placeholder="Jerusalem, Tel Aviv…"></label>
+    <label>Note <span>(optional)</span><textarea name="note" rows="3" placeholder="Anything we should know — regular nights, upcoming shows…"></textarea></label>
+    <button class="pill signup-submit" type="submit">Add us →</button>
+  </form>
+</section>
 <footer>
-  <p>Israel Jazz Calendar · a project by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener">@elclingman</a> · Updated <span id="updated"></span> · Shows from venues &amp; musicians across Israel — always check the post/ticket link before heading out.</p>
+  <p>Israel Jazz Calendar · a project by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener">@elclingman</a> · Updated <span id="updated"></span> · Shows from venues &amp; musicians across Israel — always check the post/ticket link before heading out. <a href="#add-us">Are you a venue or musician? Get listed →</a></p>
 </footer>
 <script src="app.js?v=20261229"></script>
 </body>

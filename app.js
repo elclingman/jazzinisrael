@@ -84,3 +84,9 @@ document.getElementById('tabMusician').onclick=()=>setTab('musician');
 document.getElementById('browseFilter').addEventListener('input',renderBrowse);
 fetch('data/events.json').then(r=>r.json()).then(d=>{DATA=d;document.getElementById('updated').textContent=d.updated||'';renderCalendar()})
 .catch(()=>{app.innerHTML='<p class="empty">Could not load shows. Please refresh.</p>'});
+document.getElementById('signupForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=new FormData(e.target);
+  const body=['Name: '+f.get('name'),'Type: '+f.get('type'),'Instagram/Facebook: '+f.get('social'),'City: '+f.get('city'),'Note: '+(f.get('note')||'')].join('\n');
+  location.href='mailto:elclingman@gmail.com?subject='+encodeURIComponent('Add us to Jazz in Israel')+'&body='+encodeURIComponent(body);
+});
