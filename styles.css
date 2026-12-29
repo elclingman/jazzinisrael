@@ -192,4 +192,4 @@ footer a:not(.logo){color:var(--accent)}
 @media(min-width:761px){.browse{width:min(1080px,calc(100% - 2*var(--gutter)));grid-template-columns:repeat(3,220px)}.menu-panel{width:330px;left:var(--at,0)}}
 @media(max-width:350px){.browse{gap:5px}.menu-btn{padding:0 8px;gap:4px;font-size:15px}}
 /* phones: a chosen name gets the spare room, the other two keep just their label */
-@media(max-width:760px){.browse{display:flex}.menu{flex:1 0 auto}.menu:has(.chosen){flex:1 1 0;min-width:0}}
+@media(max-width:760px){.browse{display:flex}.menu{flex:1 0 auto}.browse:has(.chosen) .menu{flex:0 0 auto}.browse .menu:has(.chosen){flex:1 1 0;min-width:0}}
