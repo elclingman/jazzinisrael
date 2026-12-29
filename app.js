@@ -1,5 +1,5 @@
 const app=document.getElementById('app');
-let DATA={events:[],musicians:[]},loc='all',browseTab='venue',active=null; // active={type:'venue'|'musician',value}
+let DATA={events:[],musicians:[]},loc='all',venue=null,musician=null,menu=null; // what is chosen; menu = the open pull-down
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const musByName=()=>Object.fromEntries(DATA.musicians.map(m=>[m.name,m]));
 // Scan notes meant for us, not visitors: reworded or dropped on screen, kept in events.json
@@ -14,13 +14,6 @@ function whenRange(key){
   // weekend = Thursday to Saturday; once it has started, what is left of it
   return{key,label:'This weekend',from:dow>=4?t:addDays(t,4-dow),to:addDays(t,6-dow)};
 }
-function setWhen(w){
-  when=w;
-  document.querySelectorAll('[data-when]').forEach(b=>{const on=w?.key===b.dataset.when;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
-  document.getElementById('datePick').value=w?.key==='date'?w.from:'';
-  renderActive();renderCalendar();
-}
-function showResults(){toggleBrowse(false);document.querySelector('.browse').scrollIntoView()}
 function fmtDate(d){return new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
 function listenBtn(m){
   if(!m)return'';
@@ -51,11 +44,23 @@ function aboutOf(e){
   if(/(…|\.\.\.)$/.test(t)){const i=Math.max(t.lastIndexOf('. '),t.lastIndexOf('! '));t=i>30?t.slice(0,i+1):t}
   return t;
 }
+// One short name per venue, however the scan spelled it
+function venueName(e){
+  const v=pub(e.venue).replace(/\s*—.*$/,'').replace(/\s*\(.*$/,'').replace(/^Tel Aviv (Museum|Music Center),\s*/,'').split(',')[0]
+    .replace(/^Amama Jazz Room$/,'Amama').replace(/^HaOgen Jaffa Port$/,'HaOgen').replace(/^Hoodna Bar$/,'Hoodna').replace(/^HaYesod$/,'HaYesod 4').trim();
+  return/^venue TBC/i.test(v)?'':v;
+}
+// Names for the musician menu: the act without the "sings", "tribute" or guest part. null = not a musician
+const ACT={'Amama Jazz Room':null,'Jazz on the Edge Festival':null,'Red Sea Jazz Festival — winter edition':null,'Black Florentin Silvester street party':null,'Breslev Jazz jam session':null,'Rimon Jam with Anat Cohen':'Anat Cohen','JAMAMA jam led by Yuval Drabkin':'Yuval Drabkin','Speak No Evil: Wayne Shorter tribute, Eyal Hai quintet':'Eyal Hai','HaTeimaniot: Efrat Kal tribute to Yemenite divas':'Efrat Kal','Anna Spitz Streisand tribute':'Anna Spitz','Gil Shohat Beethoven recital':'Gil Shohat','HaPolanim McCartney tribute':'HaPolanim','Ordinary Men Pink Floyd tribute':'Ordinary Men'};
+function actName(e){
+  const m=String(e.musician??'');
+  if(m in ACT)return ACT[m]||'';
+  return m.replace(/\s*\[[^\]]*\]/g,'').replace(/\s*\(.*$/,'').split(/;|\s[—–]\s|,\s*(?=guest|free)|,[^,]*tribute$|,$|\s+"/)[0].replace(/\s+(sings\b.*|solo|acoustic|full|vinyl launch|third-album preview|first band show)$/i,'').trim();
+}
 // Venue line on the card: short venue name and city, each said once
 function whereLine(e){
   const city=e.city||'';
-  let v=pub(e.venue).replace(/\s*—.*$/,'').replace(/\s*\(.*$/,'').replace(/^Tel Aviv (Museum|Music Center),\s*/,'').split(',')[0].replace(/^Amama Jazz Room$/,'Amama').trim();
-  if(/^venue TBC/i.test(v))v='';
+  let v=venueName(e);
   if(!v)return city||'Venue TBC';
   return !city||v.toLowerCase().includes(city.toLowerCase())?v:`${v}, ${city}`;
 }
@@ -90,75 +95,88 @@ function card(e){
   <span class="what"><h3 dir="auto">${esc(name)}</h3><span class="place" dir="auto">${esc(whereLine(e))}</span></span><span class="more"><span class="more-label">More info</span><span class="plus" aria-hidden="true"></span></span></summary>
   <dl class="info">${e.image&&/^https:/.test(e.image)&&!ABOUT.noPoster?.includes(e.title)?`<div class="poster"><img src="${esc(e.image)}" alt="Poster for ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}${about?`<div class="about"><dt>About</dt><dd dir="auto">${esc(about)}</dd></div>`:''}${name!==e.title?row('Show',`<span dir="auto">${esc(e.title.replace(/;?[^;()]*per listings/i,''))}</span>`):''}${row('Venue',esc(place))}${row('Info',info)}${row('Cost',esc(price)||'Not listed')}${row('Listen',listenBtn(m))}${row('Links',go||'No link yet, check with the venue')}</dl></details>`;
 }
-function renderActive(){
-  const el=document.getElementById('activeFilter');
-  const chip=(type,text)=>`<span class="filter-chip">${esc(text)} <button type="button" data-clear="${type}" aria-label="Clear ${esc(text)}">✕ Clear</button></span>`;
-  el.innerHTML=(when?chip('when',when.label):'')+(active?chip('active',(active.type==='venue'?'Venue: ':'Musician: ')+pub(active.value)):'');
-  el.hidden=!when&&!active;
-  el.querySelectorAll('[data-clear]').forEach(b=>b.onclick=()=>{
-    if(b.dataset.clear==='when')setWhen(null);else{active=null;renderActive();renderCalendar()}
-  });
+const inPlace=e=>loc==='all'||(loc==='rest'?!['Jerusalem','Tel Aviv'].includes(e.city):e.city===loc);
+// Shows that match what is chosen; a menu leaves out its own choice, so it only offers names that have shows
+function matching(skip){
+  return DATA.events.filter(e=>e.date>=today()&&inPlace(e)
+    &&(skip==='date'||!when||(e.date>=when.from&&e.date<=when.to))
+    &&(skip==='venue'||!venue||venueName(e)===venue)
+    &&(skip==='musician'||!musician||actName(e)===musician));
 }
 function renderCalendar(){
-  let ev=DATA.events.filter(e=>e.date>=today()&&(!when||(e.date>=when.from&&e.date<=when.to)))
-    .filter(e=>loc==='all'||(loc==='rest'?!['Jerusalem','Tel Aviv'].includes(e.city):e.city===loc))
-    .filter(e=>!active||(active.type==='venue'?e.venue===active.value:e.musician===active.value));
-  if(!ev.length){app.innerHTML='<p class="empty">No shows match. Try another date, city or venue.</p>';return}
+  const ev=matching();
+  if(!ev.length){
+    app.innerHTML='<p class="empty">No shows match. <button type="button" class="pill">Show all shows</button></p>';
+    app.querySelector('button').onclick=()=>{venue=musician=when=null;setLoc('all')};
+    return;
+  }
   let html='',last='';
   for(const e of ev){if(e.date!==last){html+=`${last?'</div>':''}<h2 class="date">${fmtDate(e.date)}</h2><div class="day">`;last=e.date}html+=card(e)}
-  html+='</div>';
-  app.innerHTML=html;
+  app.innerHTML=html+'</div>';
 }
-function browseItems(){
-  const counts=new Map();
-  for(const e of DATA.events){if(e.date<today())continue;const k=browseTab==='venue'?e.venue:e.musician;if(k)counts.set(k,(counts.get(k)||0)+1)}
-  return[...counts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
-}
-function renderBrowse(){
-  const q=document.getElementById('browseFilter').value.trim().toLowerCase();
-  const items=browseItems().filter(([n])=>!q||n.toLowerCase().includes(q));
-  document.getElementById('browseList').innerHTML=items.length
-    ?items.map(([n,c])=>`<button type="button" class="browse-item${active&&active.type===browseTab&&active.value===n?' selected':''}" data-value="${esc(n)}"><span>${esc(pub(n))}</span><span class="count">${c} show${c===1?'':'s'}</span></button>`).join('')
-    :'<p class="empty">Nothing matches.</p>';
-  document.querySelectorAll('.browse-item').forEach(b=>b.onclick=()=>{
-    active={type:browseTab,value:b.dataset.value};
-    renderActive();renderCalendar();showResults();
-  });
-}
-function setTab(tab){
-  browseTab=tab;
-  for(const [id,t] of[['tabVenue','venue'],['tabMusician','musician']]){
-    const el=document.getElementById(id);el.classList.toggle('active',t===tab);el.setAttribute('aria-selected',String(t===tab));
+// ---- Venue, Musician and Date menus
+const menus=document.getElementById('menus'),panel=document.getElementById('menuPanel');
+const menuBtn=k=>menus.querySelector(`[data-menu=${k}]`);
+const opt=(label,value,on)=>`<button type="button" class="opt" dir="auto" aria-pressed="${on}" data-value="${esc(value)}">${esc(label)}</button>`;
+function refresh(){
+  for(const [k,label,v] of[['venue','Venue',venue],['musician','Musician',musician],['date','Date',when?.label]]){
+    const b=menuBtn(k);b.firstElementChild.textContent=v||label;b.classList.toggle('chosen',!!v);b.setAttribute('aria-label',v?`${label}: ${v}`:label);
   }
-  const f=document.getElementById('browseFilter');f.placeholder=tab==='venue'?'Find a venue…':'Find a musician…';f.value='';
-  renderBrowse();
-}
-function toggleBrowse(open){
-  const panel=document.getElementById('browsePanel'),btn=document.getElementById('browseToggle');
-  panel.hidden=!open;btn.setAttribute('aria-expanded',String(open));btn.classList.toggle('active',open);
-  if(open)renderBrowse();
-}
-// tap a city to show only it; tap it again to show everything
-document.querySelectorAll('#locRow [data-loc]').forEach(b=>b.onclick=()=>{
-  loc=loc===b.dataset.loc?'all':b.dataset.loc;
-  document.querySelectorAll('#locRow [data-loc]').forEach(x=>{const on=x.dataset.loc===loc;x.classList.toggle('active',on);x.setAttribute('aria-pressed',String(on))});
   renderCalendar();
-});
-document.getElementById('browseToggle').onclick=()=>toggleBrowse(document.getElementById('browsePanel').hidden);
-document.querySelectorAll('[data-when]').forEach(b=>b.onclick=()=>{setWhen(when?.key===b.dataset.when?null:whenRange(b.dataset.when));showResults()});
-document.getElementById('datePick').addEventListener('change',e=>{
-  const d=e.target.value;
-  setWhen(d?{key:'date',label:fmtDate(d),from:d,to:d}:null);
-  if(d)showResults();
-});
-document.getElementById('tabVenue').onclick=()=>setTab('venue');
-document.getElementById('tabMusician').onclick=()=>setTab('musician');
-document.getElementById('browseFilter').addEventListener('input',renderBrowse);
+}
+function choose(k,v){
+  if(k==='venue')venue=v||null;else if(k==='musician')musician=v||null;else when=v||null;
+  const b=menuBtn(k);closeMenu();refresh();b.focus({preventScroll:true});
+}
+function closeMenu(){
+  if(!menu)return;
+  menuBtn(menu).setAttribute('aria-expanded','false');menu=null;panel.hidden=true;panel.innerHTML='';
+}
+function openMenu(k){
+  closeMenu();menu=k;
+  const b=menuBtn(k);b.setAttribute('aria-expanded','true');
+  panel.style.setProperty('--at',b.parentNode.offsetLeft+'px');
+  if(k==='date'){
+    const picked=when?.key==='date';
+    panel.innerHTML=opt('Any date','',!when)+['today','weekend','week'].map(x=>opt(whenRange(x).label,x,when?.key===x)).join('')
+      +`<label class="opt" aria-pressed="${picked}">${picked?esc(when.label):'Pick a date'}<input type="date" aria-label="Pick a date" min="${today()}" max="${esc(DATA.events.at(-1)?.date||'')}" value="${picked?when.from:''}"></label>`;
+    const d=panel.querySelector('input');
+    d.onclick=()=>{try{d.showPicker()}catch{}};
+    d.onchange=()=>{if(d.value)choose('date',{key:'date',label:new Date(d.value+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}),from:d.value,to:d.value})};
+    panel.querySelectorAll('button').forEach(o=>o.onclick=()=>choose('date',o.dataset.value&&whenRange(o.dataset.value)));
+  }else{
+    const now=k==='venue'?venue:musician,name=k==='venue'?venueName:actName,places=new Set(DATA.events.map(e=>e.city));
+    const names=[...new Set(matching(k).map(name))].filter(n=>n&&!places.has(n)).sort((x,y)=>x.localeCompare(y));
+    const list=q=>(q?'':opt(k==='venue'?'All venues':'All musicians','',!now))+(names.filter(n=>n.toLowerCase().includes(q)).map(n=>opt(n,n,n===now)).join('')||'<p class="opt">No match</p>');
+    panel.innerHTML=(k==='musician'?'<input class="menu-find" type="search" placeholder="Type a name" aria-label="Type a name" autocomplete="off">':'')+'<div></div>';
+    const box=panel.lastElementChild,fill=q=>{box.innerHTML=list(q);box.querySelectorAll('button').forEach(o=>o.onclick=()=>choose(k,o.dataset.value))};
+    fill('');
+    const f=panel.querySelector('.menu-find');if(f)f.oninput=()=>fill(f.value.trim().toLowerCase());
+  }
+  panel.hidden=false;panel.scrollTop=0;
+  if(panel.getBoundingClientRect().bottom>innerHeight)menus.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}
+menus.querySelectorAll('.menu-btn').forEach(b=>b.onclick=()=>menu===b.dataset.menu?closeMenu():openMenu(b.dataset.menu));
+document.addEventListener('pointerdown',e=>{if(menu&&!menus.contains(e.target))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu){const b=menuBtn(menu);closeMenu();b.focus()}});
+// A place with none of the chosen venue's or musician's shows drops that choice
+function setLoc(v){
+  loc=v;closeMenu();
+  if(venue&&!DATA.events.some(e=>inPlace(e)&&venueName(e)===venue))venue=null;
+  if(musician&&!DATA.events.some(e=>inPlace(e)&&actName(e)===musician))musician=null;
+  document.querySelectorAll('#locRow [data-loc]').forEach(x=>{const on=x.dataset.loc===loc;x.classList.toggle('active',on);x.setAttribute('aria-pressed',String(on))});
+  refresh();
+}
+document.querySelectorAll('#locRow [data-loc]').forEach(b=>b.onclick=()=>setLoc(loc===b.dataset.loc?'all':b.dataset.loc));
 // "Updated today, 18:55", in Israel time; without a time stamp, just the day
 function updatedText(d){const at=d.updatedAt?new Date(d.updatedAt):null,tz={timeZone:'Asia/Jerusalem'},day=x=>x.toLocaleDateString('en-CA',tz);
   const on=at?day(at):d.updated;if(!on)return'';
   const ago=Math.round((new Date(day(new Date()))-new Date(on))/864e5);
   const name=ago===0?'today':ago===1?'yesterday':new Date(on+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long'});
   return 'Updated '+name+(at?', '+at.toLocaleTimeString('en-GB',{...tz,hour:'2-digit',minute:'2-digit'}):'')}
-Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-titles.json').then(r=>r.json()).catch(()=>({})),fetch('data/about.json').then(r=>r.json()).catch(()=>ABOUT)]).then(([d,st,ab])=>{DATA=d;SHORT=st;ABOUT=ab;const dp=document.getElementById('datePick');dp.min=today();dp.max=d.events.at(-1)?.date||'';document.getElementById('updated').textContent=updatedText(d);renderCalendar()})
+Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-titles.json').then(r=>r.json()).catch(()=>({})),fetch('data/about.json').then(r=>r.json()).catch(()=>ABOUT),fetch('data/fixes.json').then(r=>r.json()).catch(()=>({}))]).then(([d,st,ab,fx])=>{
+  // data/fixes.json: corrections by "date|title" that a new scan can't undo
+  for(const e of d.events)Object.assign(e,fx[`${e.date}|${e.title}`]);
+  d.events.sort((a,b)=>(a.date+(a.time||'99')).localeCompare(b.date+(b.time||'99')));
+  DATA=d;SHORT=st;ABOUT=ab;document.getElementById('updated').textContent=updatedText(d);renderCalendar()})
 .catch(()=>{app.innerHTML='<p class="empty">Could not load shows. Please refresh.</p>'});

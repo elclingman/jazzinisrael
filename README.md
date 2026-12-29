@@ -37,6 +37,7 @@ from its 8-hour Instagram scan, commits, and Cloudflare auto-deploys in ~1 minut
 
 ## Updating shows (Muse, every 8 hours)
 
+0. `git pull` first, and edit the pulled `data/events.json`. Never push an older local copy of any file: it undoes fixes.
 1. Scan jazz/sacred roster; merge new shows into `data/events.json`
    (schema: events[] {date,time,title,musician,venue,city,category jazz|sacred,
    price,postUrl,ticketUrl,notes}; musicians[] {name,category,spotify,youtube}).
@@ -68,3 +69,7 @@ For new acts just fill `events[].about`, in full sentences that are not cut off,
 
 Posters must belong to that exact show. For an Instagram carousel take the slide of that show, not the first one; if no
 slide clearly matches, leave `image` empty. `noPoster` in `data/about.json` lists shows whose image is wrong and stays hidden.
+
+## Corrections
+
+`data/fixes.json` holds corrections that must survive a scan: key = `date|full title`, value = the fields to replace.

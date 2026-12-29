@@ -51,23 +51,6 @@ h1{margin:0 0 24px;font:500 clamp(60px,7.6vw,116px)/.95 var(--serif);letter-spac
 .pill.loc-rest{background:var(--coral);border-color:var(--coral);color:var(--navy)}
 .loc-row .pill.active{box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--text)}
 .loc-row .pill.active::after{content:"\00d7";font-size:20px;margin-left:5px}
-.browse{max-width:1080px;width:calc(100% - 2*var(--gutter));margin:10px auto -16px;scroll-margin-top:80px}
-.browse-toggle{min-height:44px;padding:0;border:0;background:none;color:var(--text);font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
-.active-filter{margin-bottom:8px}
-.filter-chip{display:inline-flex;align-items:center;gap:12px;max-width:100%;padding:4px 4px 4px 16px;border-radius:24px;background:var(--text);color:var(--bg);font-weight:700}
-.filter-chip button{min-height:40px;padding:0 14px;border:0;border-radius:20px;background:var(--red);color:var(--navy);font-weight:700;white-space:nowrap;cursor:pointer}
-.browse-panel{margin-bottom:28px;padding:14px;border:2px solid var(--text);border-radius:0 48px 0 0;background:var(--field)}
-.browse-dates{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px;padding:0 32px 14px 0;border-bottom:2px solid var(--line)}
-.date-field{display:flex;align-items:center;gap:10px;font-weight:700}
-.date-field input{min-height:44px;min-width:150px;padding:0 14px;border:2px solid var(--text);border-radius:22px;background:var(--bg);color:var(--text);color-scheme:light}
-.active-filter{display:flex;flex-wrap:wrap;gap:8px}
-.browse-tabs{display:flex;gap:8px;margin-bottom:10px;padding-right:32px}
-.browse-filter{display:block;width:100%;min-height:46px;margin-bottom:8px;padding:0 16px;border:2px solid var(--text);border-radius:23px;background:var(--bg);color:var(--text)}
-.browse-filter::placeholder{color:var(--soft);opacity:1}
-.browse-list{max-height:46vh;overflow:auto}
-.browse-item{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:46px;padding:8px 6px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--text);font-weight:600;text-align:start;cursor:pointer}
-.browse-item:hover,.browse-item.selected{background:var(--hover)}
-.browse-item .count{flex:none;color:var(--soft);font-size:15px}
 
 /* Shows */
 main{max-width:1080px;margin:0 auto;padding:8px 0 72px;width:calc(100% - 2*var(--gutter))}
@@ -113,7 +96,6 @@ footer a{color:inherit}
 
   .controls{padding-top:11px;padding-bottom:11px}
   .loc-row .pill{padding:0 3px;font-size:15px}
-  .browse-dates{gap:6px;padding-right:0}.browse-dates .pill{padding:0 10px;font-size:15px}.date-field{white-space:nowrap}
   .day{grid-template-columns:minmax(0,1fr);gap:6px}
   .date{margin-top:28px}
   .card summary{grid-template-columns:52px minmax(0,1fr) auto;gap:10px;min-height:70px;padding:7px 14px 7px 12px}
@@ -123,10 +105,10 @@ footer a{color:inherit}
   .more-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .info{margin:0 12px}.info>div{grid-template-columns:52px minmax(0,1fr);gap:10px}
 }
-@media(max-width:350px){.browse-dates .pill{padding:0 6px;font-size:13px}.date-field input{min-width:0;padding:0 10px}.loc-row{gap:5px}.loc-row .pill{font-size:13px}.loc-row .pill.active::after{font-size:15px;margin-left:3px}}
+@media(max-width:350px){.loc-row{gap:5px}.loc-row .pill{font-size:13px}.loc-row .pill.active::after{font-size:15px;margin-left:3px}}
 
 /* Newsreader is wider than version 1's lettering, so sizes come down to keep the same card sizes */
-.pill,.browse-toggle,.filter-chip,.btn{font-weight:500;font-size:17px}
+.pill,.btn{font-weight:500;font-size:17px}
 .date{font-weight:600;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.025em}
 /* cards: the title leads, time and venue sit on one quieter line under it; all sans serif; the serif stays on the header and the dates */
 .time{font-family:var(--sans);font-weight:400;font-size:21px;font-variant-numeric:tabular-nums}
@@ -174,13 +156,6 @@ footer a:not(.logo){color:var(--accent)}
 }
 @media(max-width:760px){.card:not([open]) h3{-webkit-line-clamp:1}} /* title and venue: one line each */
 
-/* when the shows were last updated: right of the find link, or on its own line when there is no room */
-.browse{display:flow-root}
-.browse-toggle{float:left}
-.updated{float:right;margin:0;min-height:44px;display:flex;align-items:center;color:var(--soft);font-size:15px}
-.active-filter,.browse-panel{clear:both}
-@media(max-width:480px){.updated{float:left;clear:left;min-height:0;margin:-6px 0 6px}}
-
 /* place buttons: raised keys with a dark edge; the chosen one is pushed in and turns navy. "All" is chosen at the start */
 .loc-row{grid-template-columns:minmax(0,.55fr) minmax(0,1fr) minmax(0,.9fr) minmax(0,1.25fr)}
 .loc-row .pill{border:2px solid var(--navy);box-shadow:0 4px 0 var(--navy);transition:transform .1s,box-shadow .1s}
@@ -193,3 +168,28 @@ footer a:not(.logo){color:var(--accent)}
 @media(max-width:760px){.loc-row{gap:7px}.loc-row .pill{padding:0 2px;font-size:15.5px}}
 @media(max-width:350px){.loc-row{gap:5px}.loc-row .pill{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.loc-row .pill{transition:none}}
+
+/* Venue, Musician, Date: three pull-down menus. A chosen one turns navy and shows the choice */
+.browse{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr) minmax(0,.92fr);gap:7px;max-width:1080px;width:calc(100% - 2*var(--gutter));margin:18px auto 0;scroll-margin-top:90px}
+.menu-btn{display:flex;align-items:center;justify-content:space-between;gap:7px;width:100%;min-height:46px;padding:0 13px;border:2px solid var(--text);border-radius:10px;background:var(--field);color:var(--text);font:500 17px/1.2 var(--sans);text-align:start;cursor:pointer}
+.menu-btn span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.menu-btn::after{content:"";flex:none;width:8px;height:8px;margin-top:-5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.menu-btn[aria-expanded=true]::after{margin-top:5px;transform:rotate(225deg)}
+.menu-btn.chosen{background:var(--navy);color:var(--paper)}
+.menu-panel{position:absolute;z-index:4;top:calc(100% + 6px);left:0;width:100%;max-height:min(400px,56vh);overflow:auto;overscroll-behavior:contain;border:2px solid var(--text);border-radius:12px;background:var(--field);box-shadow:0 10px 26px #161a2533}
+.menu-panel[hidden]{display:none}
+.opt{position:relative;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:48px;padding:8px 16px;border:0;background:none;color:var(--text);font:400 17px/1.25 var(--sans);text-align:start;cursor:pointer}
+.opt:hover{background:var(--hover)}
+.opt:focus-visible{outline-offset:-3px}
+.opt[aria-pressed=true]{font-weight:600}
+.opt[aria-pressed=true]::after{content:"\2713"}
+.opt input{position:absolute;inset:0;width:100%;height:100%;min-width:0;opacity:0;cursor:pointer}
+.opt:focus-within{background:var(--hover)}
+.menu-find{position:sticky;top:0;z-index:1;display:block;width:100%;min-height:48px;padding:0 16px;border:0;border-bottom:2px solid var(--line);border-radius:0;background:var(--field);color:var(--text);font:400 17px/1.2 var(--sans)}
+.menu-find::placeholder{color:var(--soft);opacity:1}
+.updated{max-width:1080px;width:calc(100% - 2*var(--gutter));margin:10px auto -18px;color:var(--soft);font-size:15px}
+.empty button{display:block;margin-top:12px}
+@media(min-width:761px){.browse{width:min(1080px,calc(100% - 2*var(--gutter)));grid-template-columns:repeat(3,220px)}.menu-panel{width:330px;left:var(--at,0)}}
+@media(max-width:350px){.browse{gap:5px}.menu-btn{padding:0 8px;gap:4px;font-size:15px}}
+/* phones: a chosen name gets the spare room, the other two keep just their label */
+@media(max-width:760px){.browse{display:flex}.menu{flex:1 0 auto}.menu:has(.chosen){flex:1 1 0;min-width:0}}

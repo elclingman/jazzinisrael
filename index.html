@@ -13,7 +13,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261229r">
+<link rel="stylesheet" href="styles.css?v=20261229s">
 </head>
 <body>
 <header class="bar">
@@ -35,31 +35,19 @@
     <button data-loc="rest" aria-pressed="false" class="pill loc-rest">Rest of Israel</button>
   </div>
 </nav>
-<div class="browse">
-  <button id="browseToggle" class="browse-toggle" type="button" aria-expanded="false" aria-controls="browsePanel">Find a date, venue or musician</button>
-  <p id="updated" class="updated"></p>
-  <div id="activeFilter" class="active-filter" hidden></div>
-  <section id="browsePanel" class="browse-panel" aria-label="Browse by date, venue or musician" hidden>
-    <div class="browse-dates" id="browseDates" role="group" aria-label="Date">
-      <button class="pill small" type="button" data-when="today">Today</button>
-      <button class="pill small" type="button" data-when="weekend">This weekend</button>
-      <button class="pill small" type="button" data-when="week">Next 7 days</button>
-      <label class="date-field" for="datePick">Pick a date <input id="datePick" type="date"></label>
-    </div>
-    <div class="browse-tabs" role="tablist">
-      <button id="tabVenue" class="pill small active" type="button" role="tab" aria-selected="true">By venue</button>
-      <button id="tabMusician" class="pill small" type="button" role="tab" aria-selected="false">By musician</button>
-    </div>
-    <input id="browseFilter" class="browse-filter" type="search" placeholder="Find a venue…" aria-label="Find in list" autocomplete="off">
-    <div id="browseList" class="browse-list"></div>
-  </section>
+<div class="browse" id="menus">
+  <div class="menu"><button class="menu-btn" type="button" data-menu="venue" aria-expanded="false" aria-controls="menuPanel"><span>Venue</span></button></div>
+  <div class="menu"><button class="menu-btn" type="button" data-menu="musician" aria-expanded="false" aria-controls="menuPanel"><span>Musician</span></button></div>
+  <div class="menu"><button class="menu-btn" type="button" data-menu="date" aria-expanded="false" aria-controls="menuPanel"><span>Date</span></button></div>
+  <div class="menu-panel" id="menuPanel" hidden></div>
 </div>
+<p id="updated" class="updated"></p>
 <main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
 <footer>
   <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
   <p>Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229r"></script>
+<script src="app.js?v=20261229s"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
 </body>
 </html>
