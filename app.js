@@ -20,16 +20,15 @@ function cityClass(city){
 function card(e){
   const m=musByName()[e.musician];
   const cc=cityClass(e.city);
-  const links=[listenBtn(m),
-    e.postUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.postUrl)}">See the post</a>`:'',
-    e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.ticketUrl)}">Tickets &amp; details</a>`:''].join('');
+  const go=[e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.ticketUrl)}">Tickets &amp; details</a>`:'',
+    e.postUrl&&e.postUrl!==e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.postUrl)}">See the post</a>`:''].join('');
   const venue=pub(e.venue)||'Venue TBC',price=pub(e.price),notes=pub(e.notes);
   const place=e.city&&!venue.toLowerCase().includes(e.city.toLowerCase())?`${venue}, ${e.city}`:venue;
-  const facts=[price,e.category==='sacred'?'Sacred & Jewish':''].filter(Boolean).join(' · ');
-  const more=(facts?`<p>${esc(facts)}</p>`:'')+(notes?`<p dir="auto">${esc(notes)}</p>`:'')+(links?`<div class="links">${links}</div>`:'');
+  const info=[notes,e.category==='sacred'?'Sacred & Jewish music':''].filter(Boolean).map(t=>`<p dir="auto">${esc(t)}</p>`).join('');
+  const row=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
   return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||'TBC')}</span>
-  <span class="what"><h3 dir="auto">${esc(e.title)}</h3><span class="place">${esc(place)}</span></span><span class="more"><span class="more-label">More info</span><span class="plus" aria-hidden="true"></span></span></summary>
-  <div class="info">${more||'<p>No link for this one yet. Check with the venue before you go.</p>'}</div></details>`;
+  <span class="what"><h3 dir="auto">${esc(e.title)}</h3>${cc==='rest'&&e.city?`<span class="place">${esc(e.city)}</span>`:''}</span><span class="more"><span class="more-label">More info</span><span class="plus" aria-hidden="true"></span></span></summary>
+  <dl class="info">${row('Venue',esc(place))}${row('Info',info)}${row('Cost',esc(price)||'Not listed')}${row('Listen',listenBtn(m))}${row('Links',go||'No link yet, check with the venue')}</dl></details>`;
 }
 function renderActive(){
   const el=document.getElementById('activeFilter');
