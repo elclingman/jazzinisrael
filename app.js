@@ -2,6 +2,8 @@ const app=document.getElementById('app');
 let DATA={events:[],musicians:[]},loc='all',browseTab='venue',active=null; // active={type:'venue'|'musician',value}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const musByName=()=>Object.fromEntries(DATA.musicians.map(m=>[m.name,m]));
+// Scan notes meant for us, not visitors: reworded or dropped on screen, kept in events.json
+const pub=s=>{s=String(s??'');return/aggregator/i.test(s)?'':s.replace(/\s*\[verify\]/gi,'').replace(/\s*— source:.*$/i,'').replace(/ in bio$/i,'').replace(/^venue TBC$/i,'Venue TBC').replace(/\bverify (weekly|time)\b/gi,'check before you go').trim()};
 const today=()=>new Date().toISOString().slice(0,10);
 function fmtDate(d){return new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
 function listenBtn(m){
@@ -21,18 +23,18 @@ function card(e){
   const links=[listenBtn(m),
     e.postUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.postUrl)}">See the post</a>`:'',
     e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.ticketUrl)}">Tickets &amp; details</a>`:''].join('');
-  const venue=e.venue||'Venue TBC';
+  const venue=pub(e.venue)||'Venue TBC',price=pub(e.price),notes=pub(e.notes);
   const tags=(e.city?`<span class="tag city-${cc}">${esc(e.city)}</span>`:'')+(e.category==='sacred'?'<span class="tag sacred">Sacred &amp; Jewish</span>':'');
   return`<article class="card"><div class="time${e.time?'':' tbc'}">${esc(e.time||'Time TBC')}</div>
   <div><h3 dir="auto">${esc(e.title)}</h3>
-  <p class="meta">${esc(venue)}${e.price?' · '+esc(e.price):''}</p>
-  ${e.notes?`<p class="notes" dir="auto">${esc(e.notes)}</p>`:''}${tags?`<div class="tags">${tags}</div>`:''}</div><div class="links">${links}</div></article>`;
+  <p class="meta">${esc(venue)}${price?' · '+esc(price):''}</p>
+  ${notes?`<p class="notes" dir="auto">${esc(notes)}</p>`:''}${tags?`<div class="tags">${tags}</div>`:''}</div><div class="links">${links}</div></article>`;
 }
 function renderActive(){
   const el=document.getElementById('activeFilter');
   if(!active){el.hidden=true;el.innerHTML='';return}
   el.hidden=false;
-  el.innerHTML=`<span class="filter-chip">${active.type==='venue'?'Venue':'Musician'}: ${esc(active.value)} <button id="clearFilter" type="button" aria-label="Clear filter">✕ Clear</button></span>`;
+  el.innerHTML=`<span class="filter-chip">${active.type==='venue'?'Venue':'Musician'}: ${esc(pub(active.value))} <button id="clearFilter" type="button" aria-label="Clear filter">✕ Clear</button></span>`;
   document.getElementById('clearFilter').onclick=()=>{active=null;renderActive();renderCalendar()};
 }
 function renderCalendar(){
@@ -53,7 +55,7 @@ function renderBrowse(){
   const q=document.getElementById('browseFilter').value.trim().toLowerCase();
   const items=browseItems().filter(([n])=>!q||n.toLowerCase().includes(q));
   document.getElementById('browseList').innerHTML=items.length
-    ?items.map(([n,c])=>`<button type="button" class="browse-item${active&&active.type===browseTab&&active.value===n?' selected':''}" data-value="${esc(n)}"><span>${esc(n)}</span><span class="count">${c} show${c===1?'':'s'}</span></button>`).join('')
+    ?items.map(([n,c])=>`<button type="button" class="browse-item${active&&active.type===browseTab&&active.value===n?' selected':''}" data-value="${esc(n)}"><span>${esc(pub(n))}</span><span class="count">${c} show${c===1?'':'s'}</span></button>`).join('')
     :'<p class="empty">Nothing matches.</p>';
   document.querySelectorAll('.browse-item').forEach(b=>b.onclick=()=>{
     active={type:browseTab,value:b.dataset.value};
