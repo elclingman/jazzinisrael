@@ -22,7 +22,11 @@ for (const e of data.events ?? []) {
   // about: 1-2 plain sentences for visitors, no source notes. image: verified direct https poster/artist photo, else "".
   e.about = typeof e.about === 'string' ? e.about.trim() : '';
   e.image = typeof e.image === 'string' ? e.image.trim() : '';
+  // titleHe: Hebrew name only as artist/venue spells it, else "". aboutHe: Hebrew description, else "".
+  e.titleHe = typeof e.titleHe === 'string' ? e.titleHe.trim() : '';
+  e.aboutHe = typeof e.aboutHe === 'string' ? e.aboutHe.trim() : '';
   if (e.about.length > 400) errors.push(`about too long (${e.about.length}): ${e.title}`);
+  if (e.aboutHe.length > 400) errors.push(`aboutHe too long (${e.aboutHe.length}): ${e.title}`);
   e.id = createHash('sha1').update(`${e.date}|${e.time}|${e.title}|${e.venue}`).digest('hex').slice(0, 12);
   const key = `${e.date}|${e.time}|${e.title.toLowerCase()}|${(e.venue || '').toLowerCase()}`;
   if (seen.has(key)) continue;                        // dedupe
