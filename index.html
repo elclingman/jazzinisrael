@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Israel Jazz Calendar by Lawrence Clingman — jazzinisrael.com</title>
+<meta name="description" content="Jazz and sacred/Jewish music across Israel — Andalusian orchestras, piyut, nigunim and late-night clubs. Listen before you go.">
+<meta property="og:title" content="Israel Jazz Calendar by Lawrence Clingman">
+<meta property="og:description" content="Jazz and sacred music across Israel. Listen before you go.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jazzinisrael.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23101d33'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23e8b33c' font-family='Arial Black'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="disc" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
+  <p class="kicker">jazzinisrael.com</p>
+  <h1>Israel <span>Jazz</span> Calendar</h1>
+  <p class="byline">by Lawrence Clingman</p>
+  <p class="lede">Jazz and sacred music across Israel — Andalusian orchestras, piyut, nigunim and late-night clubs. Listen before you go.</p>
+  <div class="stripe" aria-hidden="true"></div>
+</header>
+<nav class="controls" aria-label="Filters">
+  <div class="row" id="catRow">
+    <button data-cat="all" class="pill active">All shows</button>
+    <button data-cat="jazz" class="pill">Jazz</button>
+    <button data-cat="sacred" class="pill">Sacred &amp; Jewish</button>
+    <button id="musiciansBtn" class="pill alt">Musicians</button>
+  </div>
+  <div class="row" id="locRow">
+    <button data-loc="all" class="pill small active">All Israel</button>
+    <button data-loc="Jerusalem" class="pill small">Jerusalem</button>
+    <button data-loc="Tel Aviv" class="pill small">Tel Aviv</button>
+    <button data-loc="rest" class="pill small">Rest of Israel</button>
+  </div>
+</nav>
+<main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
+<footer>
+  <p>Israel Jazz Calendar by Lawrence Clingman · Updated <span id="updated"></span> · Shows from venues &amp; musicians across Israel — always check the post/ticket link before heading out.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
