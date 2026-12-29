@@ -5,11 +5,11 @@ const musByName=()=>Object.fromEntries(DATA.musicians.map(m=>[m.name,m]));
 // Scan notes meant for us, not visitors: reworded or dropped on screen, kept in events.json
 const pub=s=>{s=String(s??'');return/aggregator/i.test(s)?'':s.replace(/\s*\[verify\]/gi,'').replace(/\s*— source:.*$/i,'').replace(/ in bio$/i,'').replace(/^venue TBC$/i,'Venue TBC').replace(/\bverify (weekly|time)\b/gi,'check before you go').trim()};
 const today=()=>new Date().toISOString().slice(0,10);
-function fmtDate(d){return new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+function fmtDate(d){return new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
 function listenBtn(m){
   if(!m)return'';
-  if(m.spotify)return`<a class="btn spotify" target="_blank" rel="noopener" href="${esc(m.spotify)}">▶ Spotify</a>`;
-  if(m.youtube)return`<a class="btn youtube" target="_blank" rel="noopener" href="${esc(m.youtube)}">▶ YouTube</a>`;
+  if(m.spotify)return`<a class="btn spotify" target="_blank" rel="noopener" href="${esc(m.spotify)}">Spotify</a>`;
+  if(m.youtube)return`<a class="btn youtube" target="_blank" rel="noopener" href="${esc(m.youtube)}">YouTube</a>`;
   return'';
 }
 function cityClass(city){
@@ -24,11 +24,12 @@ function card(e){
     e.postUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.postUrl)}">See the post</a>`:'',
     e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.ticketUrl)}">Tickets &amp; details</a>`:''].join('');
   const venue=pub(e.venue)||'Venue TBC',price=pub(e.price),notes=pub(e.notes);
-  const tags=(e.city?`<span class="tag city-${cc}">${esc(e.city)}</span>`:'')+(e.category==='sacred'?'<span class="tag sacred">Sacred &amp; Jewish</span>':'');
-  return`<article class="card"><div class="time${e.time?'':' tbc'}">${esc(e.time||'Time TBC')}</div>
-  <div><h3 dir="auto">${esc(e.title)}</h3>
-  <p class="meta">${esc(venue)}${price?' · '+esc(price):''}</p>
-  ${notes?`<p class="notes" dir="auto">${esc(notes)}</p>`:''}${tags?`<div class="tags">${tags}</div>`:''}</div><div class="links">${links}</div></article>`;
+  const place=e.city&&!venue.toLowerCase().includes(e.city.toLowerCase())?`${venue}, ${e.city}`:venue;
+  const facts=[price,e.category==='sacred'?'Sacred & Jewish':''].filter(Boolean).join(' · ');
+  const more=(facts?`<p>${esc(facts)}</p>`:'')+(notes?`<p dir="auto">${esc(notes)}</p>`:'')+(links?`<div class="links">${links}</div>`:'');
+  return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||'TBC')}</span>
+  <span class="what"><h3 dir="auto">${esc(e.title)}</h3><span class="place">${esc(place)}</span></span><span class="more"><span class="more-label">More info</span><span class="plus" aria-hidden="true"></span></span></summary>
+  <div class="info">${more||'<p>No link for this one yet. Check with the venue before you go.</p>'}</div></details>`;
 }
 function renderActive(){
   const el=document.getElementById('activeFilter');
@@ -43,7 +44,8 @@ function renderCalendar(){
     .filter(e=>!active||(active.type==='venue'?e.venue===active.value:e.musician===active.value));
   if(!ev.length){app.innerHTML='<p class="empty">No shows match — try another filter.</p>';return}
   let html='',last='';
-  for(const e of ev){if(e.date!==last){html+=`<h2 class="date">${fmtDate(e.date)}</h2>`;last=e.date}html+=card(e)}
+  for(const e of ev){if(e.date!==last){html+=`${last?'</div>':''}<h2 class="date">${fmtDate(e.date)}</h2><div class="day">`;last=e.date}html+=card(e)}
+  html+='</div>';
   app.innerHTML=html;
 }
 function browseItems(){
@@ -76,7 +78,7 @@ function toggleBrowse(open){
   panel.hidden=!open;btn.setAttribute('aria-expanded',String(open));btn.classList.toggle('active',open);
   if(open)renderBrowse();
 }
-document.querySelectorAll('#locRow [data-loc]').forEach(b=>b.onclick=()=>{loc=b.dataset.loc;document.querySelectorAll('#locRow [data-loc]').forEach(x=>x.classList.toggle('active',x===b));renderCalendar()});
+document.querySelectorAll('#locRow [data-loc]').forEach(b=>b.onclick=()=>{loc=b.dataset.loc;document.querySelectorAll('#locRow [data-loc]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});renderCalendar()});
 document.getElementById('browseToggle').onclick=()=>toggleBrowse(document.getElementById('browsePanel').hidden);
 document.getElementById('tabVenue').onclick=()=>setTab('venue');
 document.getElementById('tabMusician').onclick=()=>setTab('musician');
