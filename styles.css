@@ -173,3 +173,10 @@ footer a:not(.logo){color:var(--accent)}
   .info>div{grid-template-columns:56px minmax(0,1fr)}
 }
 @media(max-width:760px){.card:not([open]) h3{-webkit-line-clamp:1}} /* title and venue: one line each */
+
+/* when the shows were last updated: right of the find link, or on its own line when there is no room */
+.browse{display:flow-root}
+.browse-toggle{float:left}
+.updated{float:right;margin:0;min-height:44px;display:flex;align-items:center;color:var(--soft);font-size:15px}
+.active-filter,.browse-panel{clear:both}
+@media(max-width:480px){.updated{float:left;clear:left;min-height:0;margin:-6px 0 6px}}

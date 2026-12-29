@@ -40,7 +40,7 @@ for (const e of events) if (!mus.has(e.musician))
   mus.set(e.musician, { name: e.musician, category: e.category, spotify: null, youtube: null });
 
 if (errors.length) { console.error('INVALID:\n' + errors.join('\n')); process.exit(1); }
-const out = { updated: today, events, musicians: [...mus.values()].sort((a, b) => a.name.localeCompare(b.name)) };
+const out = { updated: today, updatedAt: new Date().toISOString(), events, musicians: [...mus.values()].sort((a, b) => a.name.localeCompare(b.name)) };
 if (!checkOnly) writeFileSync(path, JSON.stringify(out, null, 2) + '\n');
 console.log(`OK: ${events.length} events, ${out.musicians.length} musicians, ` +
   `${events.filter(e => mus.get(e.musician)?.spotify).length} shows with Spotify, updated=${today}${checkOnly ? ' (check only)' : ''}`);

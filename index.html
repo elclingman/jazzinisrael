@@ -13,7 +13,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261229p">
+<link rel="stylesheet" href="styles.css?v=20261229q">
 </head>
 <body>
 <header class="bar">
@@ -36,6 +36,7 @@
 </nav>
 <div class="browse">
   <button id="browseToggle" class="browse-toggle" type="button" aria-expanded="false" aria-controls="browsePanel">Find a date, venue or musician</button>
+  <p id="updated" class="updated"></p>
   <div id="activeFilter" class="active-filter" hidden></div>
   <section id="browsePanel" class="browse-panel" aria-label="Browse by date, venue or musician" hidden>
     <div class="browse-dates" id="browseDates" role="group" aria-label="Date">
@@ -55,9 +56,9 @@
 <main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
 <footer>
   <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
-  <p>Updated <span id="updated"></span>. Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
+  <p>Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229p"></script>
+<script src="app.js?v=20261229q"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
 </body>
 </html>

@@ -154,5 +154,11 @@ document.getElementById('datePick').addEventListener('change',e=>{
 document.getElementById('tabVenue').onclick=()=>setTab('venue');
 document.getElementById('tabMusician').onclick=()=>setTab('musician');
 document.getElementById('browseFilter').addEventListener('input',renderBrowse);
-Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-titles.json').then(r=>r.json()).catch(()=>({})),fetch('data/about.json').then(r=>r.json()).catch(()=>ABOUT)]).then(([d,st,ab])=>{DATA=d;SHORT=st;ABOUT=ab;const dp=document.getElementById('datePick');dp.min=today();dp.max=d.events.at(-1)?.date||'';document.getElementById('updated').textContent=d.updated||'';renderCalendar()})
+// "Updated today, 18:55", in Israel time; without a time stamp, just the day
+function updatedText(d){const at=d.updatedAt?new Date(d.updatedAt):null,tz={timeZone:'Asia/Jerusalem'},day=x=>x.toLocaleDateString('en-CA',tz);
+  const on=at?day(at):d.updated;if(!on)return'';
+  const ago=Math.round((new Date(day(new Date()))-new Date(on))/864e5);
+  const name=ago===0?'today':ago===1?'yesterday':new Date(on+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long'});
+  return 'Updated '+name+(at?', '+at.toLocaleTimeString('en-GB',{...tz,hour:'2-digit',minute:'2-digit'}):'')}
+Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-titles.json').then(r=>r.json()).catch(()=>({})),fetch('data/about.json').then(r=>r.json()).catch(()=>ABOUT)]).then(([d,st,ab])=>{DATA=d;SHORT=st;ABOUT=ab;const dp=document.getElementById('datePick');dp.min=today();dp.max=d.events.at(-1)?.date||'';document.getElementById('updated').textContent=updatedText(d);renderCalendar()})
 .catch(()=>{app.innerHTML='<p class="empty">Could not load shows. Please refresh.</p>'});

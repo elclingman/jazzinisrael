@@ -42,7 +42,9 @@ from its 8-hour Instagram scan, commits, and Cloudflare auto-deploys in ~1 minut
    price,postUrl,ticketUrl,notes}; musicians[] {name,category,spotify,youtube}).
    Only verified https links; never guess a Spotify/YouTube URL.
 2. `node scripts/update-events.mjs` — validates, dedupes, drops past shows,
-   stamps `updated`. Do not commit if it fails.
+   stamps `updated` and `updatedAt` (the time shown at the top of the page). Do not commit if it fails.
+   Run it on every scan, even when nothing changed, so visitors see when the shows were last checked.
+   Jazz Kissa posts its lineup one week at a time (Sunday to Saturday), usually on Sunday afternoon.
 3. `git add data/events.json && git commit -m "Update shows <date>" && git push`
 4. Cloudflare Pages auto-deploys `main`. Rollback = revert the commit.
 

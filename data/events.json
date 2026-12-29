@@ -1,5 +1,6 @@
 {
   "updated": "2026-12-29",
+  "updatedAt": "2026-12-29T16:51:03.280Z",
   "events": [
     {
       "date": "2026-12-29",
@@ -180,22 +181,6 @@
     {
       "date": "2026-12-30",
       "time": "20:00",
-      "title": "Jazz Kissa Hang w/ Ralph Lauren",
-      "venue": "Jazz Kissa",
-      "city": "Tel Aviv",
-      "category": "jazz",
-      "price": "",
-      "postUrl": null,
-      "ticketUrl": "https://www.instagram.com/jazzkissa.telaviv/",
-      "notes": "",
-      "id": "4002f0c893de",
-      "musician": "Ralph Lauren",
-      "about": "Ralph Lauren plays a live jazz set.",
-      "image": ""
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:00",
       "title": "New Year in Jazz (candlelight) — Sophie Chudnovsky & band",
       "venue": "Tel Aviv Music Center, Levin Auditorium",
       "city": "Tel Aviv",
@@ -256,6 +241,22 @@
       "id": "2532748e7c2f",
       "about": "Omri Bar Giora comes to AMAMA for a special, original show together with a new quintet made up of musicians and friends who are among the most prominent…",
       "image": "https://amamajazzroom.com/share/omri-bar-giora-quintet-3a8a9d9ace.jpg"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "21:00",
+      "title": "Jazz Kissa Hang w/ Ralph Lauren",
+      "venue": "Jazz Kissa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://www.instagram.com/p/Dhc_mp9iv9r/",
+      "ticketUrl": "https://www.instagram.com/jazzkissa.telaviv/",
+      "notes": "",
+      "id": "7f6a107d16f5",
+      "musician": "Ralph Lauren",
+      "about": "Ralph Lauren plays a live jazz set.",
+      "image": ""
     },
     {
       "date": "2026-12-30",
@@ -569,7 +570,7 @@
       "city": "Tel Aviv",
       "category": "jazz",
       "price": "",
-      "postUrl": null,
+      "postUrl": "https://www.instagram.com/p/Dhc_mp9iv9r/",
       "ticketUrl": "https://www.instagram.com/jazzkissa.telaviv/",
       "notes": "",
       "id": "25571df2d190",
