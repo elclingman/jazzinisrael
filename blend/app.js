@@ -42,8 +42,8 @@ function card(e){
   const place=e.city&&!venue.toLowerCase().includes(e.city.toLowerCase())?`${venue}, ${e.city}`:venue;
   const info=[notes,e.category==='sacred'?'Sacred & Jewish music':''].filter(Boolean).map(t=>`<p dir="auto">${esc(t)}</p>`).join('');
   const row=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
-  return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||'TBC')}</span>
-  <span class="what"><h3 dir="auto">${esc(e.title)}${cc==='rest'&&e.city&&!e.title.includes(e.city)?` <span class="place">${esc(e.city)}</span>`:''}</h3></span><span class="more"><span class="more-label">More info</span><span class="plus" aria-hidden="true"></span></span></summary>
+  return`<details class="card card-${cc}"><summary><span class="what"><h3 dir="auto">${esc(e.title)}</h3>
+  <span class="meta"><span class="time">${esc(e.time||'Time TBC')}</span><span class="where" dir="auto">${esc(place)}</span></span></span><span class="plus" aria-hidden="true"></span></summary>
   <dl class="info">${row('Venue',esc(place))}${row('Info',info)}${row('Cost',esc(price)||'Not listed')}${row('Listen',listenBtn(m))}${row('Links',go||'No link yet, check with the venue')}</dl></details>`;
 }
 function renderActive(){
