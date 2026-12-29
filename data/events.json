@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-29",
-  "updatedAt": "2026-12-29T17:42:24.081Z",
+  "updatedAt": "2026-12-29T18:08:02.290Z",
   "events": [
     {
       "date": "2026-12-29",
@@ -145,6 +145,24 @@
       "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958155209_18584166799077109_5067058646137583186_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=w598b8bS25EQ7kNvwHoty5q&_nc_oc=AdqtI-dUBhKRC8Vmj1hxR1ZB-eLqyOb2cS5Y7x062xhmlavaXM71k22D9tnBNWCx4WNaG6qjH8dkrt2WLtOVhiR6&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=06DHX_2OO1nd2WtiVpHl5Q&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQZXhOmiKvyzeStfXC3BsaJFwyeN8_TXqZVGNsh03DeUWA&oe=6B39A69F",
       "titleHe": "דיאלוג של צלילים — מאלג'ירי/אנדלוסי לשורו/סמבה/בוסה",
       "aboutHe": "מפגש של מוזיקה אלג'ירית ואנדלוסית עם שורו, סמבה ובוסה נובה ברזילאיים."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:00",
+      "title": "FARWA",
+      "venue": "Ashan Hazman",
+      "city": "Be'er Sheva",
+      "category": "sacred",
+      "price": "Free",
+      "postUrl": "",
+      "ticketUrl": "",
+      "notes": "Double feature with Amir",
+      "musician": "FARWA",
+      "about": "Sahar David and Ariel Smith perform with FARWA, free entry.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "סהר דוד ואריאל סמית עם FARWA, כניסה חופשית.",
+      "id": "525539c21713"
     },
     {
       "date": "2026-12-29",
@@ -634,6 +652,24 @@
     },
     {
       "date": "2027-01-02",
+      "time": "20:30",
+      "title": "Jalle",
+      "venue": "Unicorn Club, Orvot HaOmanim",
+      "city": "Pardes Hanna-Karkur",
+      "category": "sacred",
+      "price": "",
+      "postUrl": "https://www.makore.co.il/event/%D7%92%D7%B3%D7%A2%D7%9C%D7%94--7d257bcc",
+      "ticketUrl": "https://www.makore.co.il/event/%D7%92%D7%B3%D7%A2%D7%9C%D7%94--7d257bcc",
+      "notes": "Guest Omer Gonen",
+      "musician": "Jalle",
+      "about": "Jalle play new Land-of-Israel music from the Judean Desert, with guest Omer Gonen.",
+      "image": "",
+      "titleHe": "ג'עלה",
+      "aboutHe": "ג'עלה במוזיקה ארץ ישראלית חדשה, עם האורח עומר גונן.",
+      "id": "3a85a98fd7fe"
+    },
+    {
+      "date": "2027-01-02",
       "time": "21:00",
       "title": "Jazz Kissa: Dex and Comani, Mayoni album launch",
       "venue": "Jazz Kissa",
@@ -667,6 +703,24 @@
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
       "aboutHe": "הזמרת Sugar Queen, זמרת בלוז ונשמה, מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:30",
+      "title": "Nistar",
+      "venue": "Mazkeka",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪60–70",
+      "postUrl": "https://mazkeka.com/en/event/4958/",
+      "ticketUrl": "https://mazkeka.com/en/event/4958/",
+      "notes": "",
+      "musician": "Nistar",
+      "about": "Daniel Iwryn and Ariel Lakin perform as Nistar at Mazkeka.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "דניאל עברין ואריאל לקין בהופעה של ניסתר במזקקה.",
+      "id": "6705bd85b1b2"
     },
     {
       "date": "2027-01-02",
@@ -1027,6 +1081,24 @@
       "image": "",
       "titleHe": "ג׳אז בעוגן: מאיה דוניץ ועוזי רמירז בדואט",
       "aboutHe": "הפסנתרנית מאיה דוניץ והגיטריסט עוזי רמירז מנגנים בדואט במסגרת סדרת ג׳אז בעוגן."
+    },
+    {
+      "date": "2027-01-06",
+      "time": "20:00",
+      "title": "Amir Benayoun",
+      "venue": "National Library of Israel",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "",
+      "postUrl": "https://muzi.co.il/event/%d7%a2%d7%9e%d7%99%d7%a8-%d7%91%d7%99%d7%95%d7%9f-%d7%91%d7%94%d7%95%d7%a4%d7%a2%d7%94/",
+      "ticketUrl": "",
+      "notes": "",
+      "musician": "Amir Benayoun",
+      "about": "Amir Benayoun performs solo at the National Library winter festival.",
+      "image": "",
+      "titleHe": "אמיר בניון",
+      "aboutHe": "אמיר בניון בהופעה בספרייה הלאומית במסגרת פסטיבל החורף.",
+      "id": "27c84afdea57"
     },
     {
       "date": "2027-01-06",
@@ -2542,6 +2614,24 @@
     },
     {
       "date": "2027-01-27",
+      "time": "21:30",
+      "title": "Jalle",
+      "venue": "HaHalutz 33",
+      "city": "Be'er Sheva",
+      "category": "sacred",
+      "price": "",
+      "postUrl": "https://www.makore.co.il/event/%D7%92%D7%A2%D7%9C%D7%94--e4583463",
+      "ticketUrl": "https://www.makore.co.il/event/%D7%92%D7%A2%D7%9C%D7%94--e4583463",
+      "notes": "",
+      "musician": "Jalle",
+      "about": "Jalle play new Land-of-Israel music from the Judean Desert.",
+      "image": "",
+      "titleHe": "ג'עלה",
+      "aboutHe": "ג'עלה במוזיקה ארץ ישראלית חדשה.",
+      "id": "dfefd159128f"
+    },
+    {
+      "date": "2027-01-27",
       "time": null,
       "title": "Jazz & Strings: Matti Caspi songs (jazz quartet + strings)",
       "venue": "Shablul",
@@ -3785,6 +3875,12 @@
       "youtube": null
     },
     {
+      "name": "Amir Benayoun",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Amit Dagan full",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/3qInWiIvphjg8CeMohiqy4",
@@ -4031,6 +4127,12 @@
       "youtube": null
     },
     {
+      "name": "FARWA",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "FeelBeit Jerusalem",
       "category": "sacred",
       "spotify": null,
@@ -4235,6 +4337,12 @@
       "youtube": null
     },
     {
+      "name": "Jalle",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Jalle (ג׳עלה)",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/6ZpN6Chn6QlnUQt5jKyS0Q",
@@ -4424,6 +4532,12 @@
       "name": "Nigun Quartet",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/7F8UceVx43KLKLfsR0Pv52",
+      "youtube": null
+    },
+    {
+      "name": "Nistar",
+      "category": "sacred",
+      "spotify": null,
       "youtube": null
     },
     {
