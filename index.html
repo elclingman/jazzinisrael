@@ -3,27 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Israel Jazz Calendar</title>
-<meta name="description" content="Jazz and sacred music across Israel — big bands, piyut, nigunim and late-night clubs. With Spotify links, so you can listen before you go.">
-<meta property="og:title" content="Israel Jazz Calendar">
-<meta property="og:description" content="Big bands, piyut, nigunim and late-night clubs — with Spotify links, so you can listen before you go.">
+<title>jazzinisrael. Israel’s live jazz guide</title>
+<meta name="description" content="Israel’s live jazz guide. Late nights in Tel Aviv, piyutim in Jerusalem, festivals in the desert. With Spotify links so you can listen before you go.">
+<meta property="og:title" content="Israel’s live jazz guide">
+<meta property="og:description" content="Late nights in Tel Aviv, piyutim in Jerusalem, festivals in the desert.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jazzinisrael.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%2311131f'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23f0cb8f' font-family='Arial Black'%3EJ%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261229d">
+<meta name="theme-color" content="#161a25">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=20261229f">
 </head>
 <body>
-<header class="masthead">
-  <div class="masthead-copy">
-    <h1>Israel <span>Jazz</span><br>Calendar</h1>
-    <p class="byline">a project by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener">@elclingman</a></p>
-    <p class="lede">Big bands, piyut, nigunim &amp; late-night clubs — <strong>with Spotify links</strong>, so you can listen before you go.</p>
-  </div>
-  <img class="art" src="assets/jazz-art.webp" width="1179" height="1468" alt="Illustration of a horn, piano keys and a spinning record">
+<header class="bar">
+  <a class="logo" href="#top" aria-label="jazzinisrael, home">jazz<span>in</span>israel<span>.</span></a>
+  <p class="credit">curated by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener" aria-label="@elclingman on Instagram">@elclingman</a></p>
 </header>
-<nav class="controls" aria-label="Filters">
+<section class="hero" id="top">
+  <img class="art" src="assets/jazz-art.webp" width="1179" height="1468" alt="">
+  <div class="hero-copy">
+    <h1>Israel’s<br>live jazz<br>guide</h1>
+    <p class="lede">Late nights in Tel Aviv, piyutim in Jerusalem, festivals in the desert.</p>
+    <a class="cta" href="#shows">Explore upcoming shows</a>
+  </div>
+</section>
+<nav class="controls" id="shows" aria-label="Filters">
   <div class="row loc-row" id="locRow" aria-label="Place">
     <button data-loc="Jerusalem" aria-pressed="false" class="pill loc-jerusalem">Jerusalem</button>
     <button data-loc="Tel Aviv" aria-pressed="false" class="pill loc-tel-aviv">Tel Aviv</button>
@@ -50,8 +54,9 @@
 </div>
 <main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
 <footer>
-  <p>Israel Jazz Calendar · a project by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener">@elclingman</a> · Updated <span id="updated"></span> · Shows from venues &amp; musicians across Israel — always check the post/ticket link before heading out.</p>
+  <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
+  <p>Updated <span id="updated"></span>. Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229d"></script>
+<script src="app.js?v=20261229f"></script>
 </body>
 </html>
