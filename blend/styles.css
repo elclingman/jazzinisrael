@@ -1,11 +1,11 @@
 /* Blend: version 1's layout with version 2's header, type and cream page. City colors: Jerusalem gold, Tel Aviv teal, rest of Israel red. */
 @font-face{font-family:Newsreader;src:url(fonts/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:Newsreader;src:url(fonts/newsreader-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
-@font-face{font-family:"DM Sans";src:url(fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+@font-face{font-family:Jost;src:url(fonts/jost.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{
   --navy:#161a25;--gold:#e0a040;--red:#d24a33;--teal:#2a5357;--coral:#e2705a;--paper:#faf1e0;--accent:#ecb244;--cta:#cb3f35;
   --bg:var(--paper);--text:var(--navy);--soft:#6a6356;--line:var(--navy);--field:#fffaf0;--hover:#f1e4cb;
-  --serif:Newsreader,"Frank Ruhl Libre",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif;
+  --serif:Newsreader,"Frank Ruhl Libre",Georgia,serif;--sans:Jost,system-ui,sans-serif;
   --gutter:clamp(18px,5vw,72px);--bar:56px;
 }
 html{scroll-behavior:smooth}
@@ -31,7 +31,7 @@ button,input{font:inherit}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 36%,#161a25cc 46%,#161a2500 62%)}
 .hero-copy{position:relative;z-index:1;padding:56px var(--gutter)}
 .kicker{margin:0 0 22px;color:var(--accent);font-weight:700;font-size:16px;letter-spacing:.05em;text-transform:uppercase}
-h1{margin:0 0 20px;font:500 clamp(64px,8.6vw,132px)/.92 var(--serif);letter-spacing:-.035em}
+h1{margin:0 0 24px;font:500 clamp(60px,7.6vw,116px)/.95 var(--serif);letter-spacing:-.035em}
 h1 em{display:block;color:var(--accent)}
 .lede{max-width:20em;margin:0 0 28px;font-size:clamp(18px,1.6vw,22px);line-height:1.4}
 .cta{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;border-radius:3px;background:var(--cta);color:#fff7ea;font:600 20px/1 var(--serif);text-decoration:none}
@@ -127,18 +127,20 @@ footer a{color:inherit}
 @media(max-width:350px){.browse-dates .pill{padding:0 6px;font-size:13px}.date-field input{min-width:0;padding:0 10px}.loc-row{gap:5px}.loc-row .pill{font-size:13px}.loc-row .pill.active::after{font-size:15px;margin-left:3px}}
 
 /* Newsreader is wider than version 1's lettering, so sizes come down to keep the same card sizes */
-.pill,.browse-toggle,.filter-chip,.btn{font-family:var(--serif);font-weight:600;font-size:17px}
+.pill,.browse-toggle,.filter-chip,.btn{font-weight:500;font-size:17px}
 .date{font-weight:600;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.025em}
-.time{font-weight:600;font-size:23px;letter-spacing:-.02em;font-feature-settings:"lnum"}
-.time.tbc{font-size:19px}
-.card h3{font-weight:600;font-size:21px;line-height:1.12;letter-spacing:-.012em}
+/* cards are all sans serif; the serif stays on the header and the dates */
+.time{font-family:var(--sans);font-weight:400;font-size:21px;font-variant-numeric:tabular-nums}
+.time.tbc{font-size:18px}
+.card h3{font-family:var(--sans);font-weight:500;font-size:20px;line-height:1.2}
+.more,.info dt,.btn{font-weight:500}
 .place{font-size:14px}
 footer{background:var(--navy);color:var(--paper);font-weight:400;border-top:6px solid var(--accent);border-radius:0;padding:44px var(--gutter) 52px}
 footer p{margin-top:14px}
 footer a:not(.logo){color:var(--accent)}
 @media(max-width:760px){
   .loc-row .pill{font-size:16px}
-  .time{font-size:20px}.time.tbc{font-size:17px}
+  .time{font-size:19px}.time.tbc{font-size:16px}
   .card h3{font-size:18.5px}
   .logo{font-size:24px}
   .credit{font-size:15px}
