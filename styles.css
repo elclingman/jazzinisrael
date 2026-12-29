@@ -23,3 +23,21 @@ main{max-width:880px;margin:0 auto;padding:10px 16px 40px}
 .btn.spotify{background:#1db954;border-color:#1db954;color:#fff}.btn.youtube{background:#ff0033;border-color:#ff0033;color:#fff}
 .empty,.loading{padding:40px 0;color:#5b6575}footer{max-width:880px;margin:auto;padding:0 16px 40px;color:#5b6575;font-size:13px}footer a{color:inherit;font-weight:600}
 @media(prefers-color-scheme:dark){body,.controls{background:#111722;color:#eef1f6}.card,.pill,.btn,.place-search{background:#1b2434;color:#eef1f6;border-color:#33405a}.meta,footer{color:#aab4c4}.tag{background:#26324a}}
+.search-toggle{display:inline-flex;align-items:center;gap:6px}
+.place-search[hidden]{display:none}
+.browse-toggle{display:inline-flex;align-items:center;gap:6px}
+.browse-panel{max-width:520px;background:#fff;border:1px solid #ddd4c4;border-radius:16px;padding:12px;margin:0 0 8px;box-shadow:0 8px 24px rgba(16,29,51,.10)}
+.browse-panel[hidden]{display:none}
+.browse-tabs{display:flex;gap:8px;margin-bottom:10px}
+.browse-filter{display:block;width:100%;padding:10px 14px;border:1px solid #c9c0ae;border-radius:999px;background:#fff;color:#17202e;font:inherit;font-size:15px;margin-bottom:8px}
+.browse-filter:focus{outline:2px solid #ff5a49;outline-offset:1px}
+.browse-list{max-height:46vh;overflow:auto}
+.browse-item{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #eee6d6;padding:11px 6px;font:inherit;font-size:15px;font-weight:600;color:#17202e;cursor:pointer}
+.browse-item:hover{background:#f7f3ea}
+.browse-item.selected{color:#ff5a49}
+.browse-item .count{flex:none;font-size:12px;font-weight:700;color:#5b6575;background:#eef0f3;border-radius:999px;padding:2px 8px}
+.active-filter{margin:0 0 8px}
+.active-filter[hidden]{display:none}
+.filter-chip{display:inline-flex;align-items:center;gap:10px;background:#101d33;color:#fff;border-radius:999px;padding:8px 8px 8px 14px;font-size:14px;font-weight:700;max-width:100%}
+.filter-chip button{border:0;border-radius:999px;background:#ff5a49;color:#fff;font:inherit;font-size:13px;font-weight:800;padding:5px 10px;cursor:pointer;white-space:nowrap}
+@media(prefers-color-scheme:dark){.browse-panel,.browse-filter{background:#1b2434;border-color:#33405a;color:#eef1f6}.browse-item{color:#eef1f6;border-color:#26324a}.browse-item:hover{background:#222d42}.browse-item .count{background:#26324a;color:#aab4c4}.filter-chip{background:#eef1f6;color:#101d33}}

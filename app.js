@@ -1,7 +1,8 @@
 const app=document.getElementById('app');
-let DATA={events:[],musicians:[]},cat='all',loc='all',place='';
+let DATA={events:[],musicians:[]},loc='all',browseTab='venue',active=null; // active={type:'venue'|'musician',value}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const musByName=()=>Object.fromEntries(DATA.musicians.map(m=>[m.name,m]));
+const today=()=>new Date().toISOString().slice(0,10);
 function fmtDate(d){return new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
 function listenBtn(m){
   if(!m)return'';
@@ -19,19 +20,56 @@ function card(e){
   <p class="meta">${esc(e.time||'Time TBC')} · ${esc(e.venue||'Venue TBC')}${e.city?', '+esc(e.city):''}${e.price?' · '+esc(e.price):''}</p>
   ${e.notes?`<p class="meta">${esc(e.notes)}</p>`:''}<div class="links">${links}</div></article>`;
 }
+function renderActive(){
+  const el=document.getElementById('activeFilter');
+  if(!active){el.hidden=true;el.innerHTML='';return}
+  el.hidden=false;
+  el.innerHTML=`<span class="filter-chip">${active.type==='venue'?'Venue':'Musician'}: ${esc(active.value)} <button id="clearFilter" type="button" aria-label="Clear filter">✕ Clear</button></span>`;
+  document.getElementById('clearFilter').onclick=()=>{active=null;renderActive();renderCalendar()};
+}
 function renderCalendar(){
-  const today=new Date().toISOString().slice(0,10);
-  let ev=DATA.events.filter(e=>e.date>=today)
-    .filter(e=>cat==='all'||e.category===cat)
+  let ev=DATA.events.filter(e=>e.date>=today())
     .filter(e=>loc==='all'||(loc==='rest'?!['Jerusalem','Tel Aviv'].includes(e.city):e.city===loc))
-    .filter(e=>!place||`${e.venue||''} ${e.city||''}`.toLowerCase().includes(place));
+    .filter(e=>!active||(active.type==='venue'?e.venue===active.value:e.musician===active.value));
   if(!ev.length){app.innerHTML='<p class="empty">No shows match — try another filter.</p>';return}
   let html='',last='';
   for(const e of ev){if(e.date!==last){html+=`<h2 class="date">${fmtDate(e.date)}</h2>`;last=e.date}html+=card(e)}
   app.innerHTML=html;
 }
-document.querySelectorAll('#catRow [data-cat]').forEach(b=>b.onclick=()=>{cat=b.dataset.cat;document.querySelectorAll('#catRow [data-cat]').forEach(x=>x.classList.toggle('active',x===b));renderCalendar()});
+function browseItems(){
+  const counts=new Map();
+  for(const e of DATA.events){if(e.date<today())continue;const k=browseTab==='venue'?e.venue:e.musician;if(k)counts.set(k,(counts.get(k)||0)+1)}
+  return[...counts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+}
+function renderBrowse(){
+  const q=document.getElementById('browseFilter').value.trim().toLowerCase();
+  const items=browseItems().filter(([n])=>!q||n.toLowerCase().includes(q));
+  document.getElementById('browseList').innerHTML=items.length
+    ?items.map(([n,c])=>`<button type="button" class="browse-item${active&&active.type===browseTab&&active.value===n?' selected':''}" data-value="${esc(n)}"><span>${esc(n)}</span><span class="count">${c} show${c===1?'':'s'}</span></button>`).join('')
+    :'<p class="empty">Nothing matches.</p>';
+  document.querySelectorAll('.browse-item').forEach(b=>b.onclick=()=>{
+    active={type:browseTab,value:b.dataset.value};
+    toggleBrowse(false);renderActive();renderCalendar();
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+}
+function setTab(tab){
+  browseTab=tab;
+  for(const [id,t] of[['tabVenue','venue'],['tabMusician','musician']]){
+    const el=document.getElementById(id);el.classList.toggle('active',t===tab);el.setAttribute('aria-selected',String(t===tab));
+  }
+  const f=document.getElementById('browseFilter');f.placeholder=tab==='venue'?'Find a venue…':'Find a musician…';f.value='';
+  renderBrowse();
+}
+function toggleBrowse(open){
+  const panel=document.getElementById('browsePanel'),btn=document.getElementById('browseToggle');
+  panel.hidden=!open;btn.setAttribute('aria-expanded',String(open));btn.classList.toggle('active',open);
+  if(open)renderBrowse();
+}
 document.querySelectorAll('#locRow [data-loc]').forEach(b=>b.onclick=()=>{loc=b.dataset.loc;document.querySelectorAll('#locRow [data-loc]').forEach(x=>x.classList.toggle('active',x===b));renderCalendar()});
-document.getElementById('placeSearch').addEventListener('input',e=>{place=e.target.value.trim().toLowerCase();renderCalendar()});
+document.getElementById('browseToggle').onclick=()=>toggleBrowse(document.getElementById('browsePanel').hidden);
+document.getElementById('tabVenue').onclick=()=>setTab('venue');
+document.getElementById('tabMusician').onclick=()=>setTab('musician');
+document.getElementById('browseFilter').addEventListener('input',renderBrowse);
 fetch('data/events.json').then(r=>r.json()).then(d=>{DATA=d;document.getElementById('updated').textContent=d.updated||'';renderCalendar()})
 .catch(()=>{app.innerHTML='<p class="empty">Could not load shows. Please refresh.</p>'});

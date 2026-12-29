@@ -28,13 +28,17 @@
     <button data-loc="Jerusalem" class="pill">Jerusalem</button>
     <button data-loc="Tel Aviv" class="pill">Tel Aviv</button>
     <button data-loc="rest" class="pill">Rest of Israel</button>
+    <button id="browseToggle" class="pill browse-toggle" type="button" aria-expanded="false" aria-controls="browsePanel">Browse <span aria-hidden="true">▾</span></button>
   </div>
-  <input id="placeSearch" class="place-search" type="search" placeholder="Search by place or venue…" aria-label="Search by place or venue" autocomplete="off">
-  <div class="row cat-row" id="catRow" aria-label="Type">
-    <button data-cat="all" class="pill small active">All shows</button>
-    <button data-cat="jazz" class="pill small">Jazz</button>
-    <button data-cat="sacred" class="pill small">Sacred &amp; Jewish</button>
-  </div>
+  <div id="activeFilter" class="active-filter" hidden></div>
+  <section id="browsePanel" class="browse-panel" aria-label="Browse by venue or musician" hidden>
+    <div class="browse-tabs" role="tablist">
+      <button id="tabVenue" class="pill small active" type="button" role="tab" aria-selected="true">By venue</button>
+      <button id="tabMusician" class="pill small" type="button" role="tab" aria-selected="false">By musician</button>
+    </div>
+    <input id="browseFilter" class="browse-filter" type="search" placeholder="Find a venue…" aria-label="Find in list" autocomplete="off">
+    <div id="browseList" class="browse-list"></div>
+  </section>
 </nav>
 <main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
 <footer>
