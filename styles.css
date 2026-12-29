@@ -28,7 +28,7 @@ h1 span{color:#e39a3b}
 .controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px var(--gutter) 6px;border-bottom:3px solid var(--line)}
 .controls>*{max-width:1080px;margin-left:auto;margin-right:auto}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
-.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 17px;border:2px solid var(--text);border-radius:22px;background:transparent;color:var(--text);font-weight:700;font-size:16px;line-height:1;white-space:nowrap;cursor:pointer}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 17px;border:2px solid var(--text);border-radius:22px;background:transparent;color:var(--text);font-weight:700;font-size:16px;line-height:1;white-space:pre;cursor:pointer}
 .pill:hover{background:var(--hover)}
 .pill.active{background:var(--text);color:var(--bg)}
 /* the city buttons double as the color key */
@@ -91,10 +91,13 @@ footer a{color:inherit}
   h1{font-size:clamp(68px,22vw,120px);margin-bottom:12px}
   .byline{margin-bottom:4px}.lede{font-size:18px}
   .controls{padding-top:10px;padding-bottom:2px}
-  /* one swipeable line, so the sticky bar stays short */
-  .loc-row{flex-wrap:nowrap;overflow-x:auto;margin-left:calc(-1*var(--gutter));margin-right:calc(-1*var(--gutter));padding:3px var(--gutter);scrollbar-width:none}
+  /* one line, so the sticky bar stays short; it can still scroll on very narrow phones */
+  .loc-row{flex-wrap:nowrap;overflow-x:auto;margin-left:calc(-1*var(--gutter));margin-right:calc(-1*var(--gutter));padding:3px 14px;scrollbar-width:none}
   .loc-row::-webkit-scrollbar{display:none}
-  .loc-row .pill{flex:none;padding:0 14px}
+  .loc-row{gap:5px}
+  .loc-row .pill{flex:1 0 auto;justify-content:center;padding:0 9px;font-size:15px}
+  /* short labels on screen, full ones for screen readers */
+  .loc-row .long{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .day{grid-template-columns:minmax(0,1fr);gap:6px}
   .date{margin-top:28px}
   .card summary{grid-template-columns:52px minmax(0,1fr) auto;gap:10px;min-height:70px;padding:7px 14px 7px 12px}
@@ -124,3 +127,4 @@ footer a{color:inherit}
 .signup-submit{justify-self:start;background:var(--text);color:var(--bg)}
 .signup-submit:hover{background:var(--red);color:var(--navy)}
 @media(max-width:760px){.signup{padding:22px 18px}.signup form{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){.loc-row{gap:4px;padding-left:10px;padding-right:10px}.loc-row .pill{padding:0 7px;font-size:14px}.signup fieldset{min-width:0;flex-wrap:wrap;gap:0 20px}}
