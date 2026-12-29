@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261229v">
+<link rel="stylesheet" href="styles.css?v=20261229w">
 </head>
 <body>
 <script>/* language: ?lang=he or ?lang=en, then the last choice, then English */
@@ -41,19 +41,22 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
     <button data-loc="rest" aria-pressed="false" class="pill loc-rest" data-he="שאר הארץ">Rest of Israel</button>
   </div>
 </nav>
-<div class="browse" id="menus">
+<div class="browse-line">
+  <button id="browseToggle" class="browse-toggle" type="button" aria-expanded="false" aria-controls="menus"><span data-he="חיפוש לפי">Browse by</span></button>
+  <p id="updated" class="updated"></p>
+</div>
+<div class="browse" id="menus" hidden>
   <div class="menu"><button class="menu-btn" type="button" data-menu="venue" aria-expanded="false" aria-controls="menuPanel"><span data-he="מקום">Venue</span></button></div>
   <div class="menu"><button class="menu-btn" type="button" data-menu="musician" aria-expanded="false" aria-controls="menuPanel"><span data-he="אמנים">Musician</span></button></div>
   <div class="menu"><button class="menu-btn" type="button" data-menu="date" aria-expanded="false" aria-controls="menuPanel"><span data-he="תאריך">Date</span></button></div>
   <div class="menu-panel" id="menuPanel" hidden></div>
 </div>
-<p id="updated" class="updated"></p>
 <main id="app" aria-live="polite"><p class="loading" data-he="טוען הופעות…">Loading shows…</p></main>
 <footer>
   <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
   <p data-he="הופעות ממקומות וממוזיקאים בכל הארץ. כדאי תמיד לבדוק את הפוסט או את קישור הכרטיסים לפני שיוצאים.">Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229v"></script>
+<script src="app.js?v=20261229w"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
 </body>
 </html>

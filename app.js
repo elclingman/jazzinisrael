@@ -126,15 +126,19 @@ function renderCalendar(){
   app.innerHTML=html+'</div>';
 }
 // ---- Venue, Musician and Date menus
-const menus=document.getElementById('menus'),panel=document.getElementById('menuPanel');
+const menus=document.getElementById('menus'),panel=document.getElementById('menuPanel'),browse=document.getElementById('browseToggle');
 const menuBtn=k=>menus.querySelector(`[data-menu=${k}]`);
 const opt=(label,value,on)=>`<button type="button" class="opt" dir="auto" aria-pressed="${on}" data-value="${esc(value)}">${esc(label)}</button>`;
 function refresh(){
   for(const [k,label,v] of[['venue',T('Venue','מקום'),venue&&vn(venue)],['musician',T('Musician','אמנים'),musician&&nm(musician)],['date',T('Date','תאריך'),when?.label]]){
     const b=menuBtn(k);b.firstElementChild.textContent=v||label;b.classList.toggle('chosen',!!v);b.setAttribute('aria-label',v?`${label}: ${v}`:label);
   }
+  // folded away, the link still says what is chosen
+  const on=[venue&&vn(venue),musician&&nm(musician),when?.label].filter(Boolean).join(', '),t=T('Browse by','חיפוש לפי');
+  browse.firstElementChild.textContent=on?`${t}: ${on}`:t;
   renderCalendar();
 }
+browse.onclick=()=>{closeMenu();menus.hidden=!menus.hidden;browse.setAttribute('aria-expanded',String(!menus.hidden))};
 function choose(k,v){
   if(k==='venue')venue=v||null;else if(k==='musician')musician=v||null;else when=v||null;
   const b=menuBtn(k);closeMenu();refresh();b.focus({preventScroll:true});
