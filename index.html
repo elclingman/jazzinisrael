@@ -3,48 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Israel Jazz Calendar</title>
-<meta name="description" content="Jazz and sacred music across Israel — big bands, piyut, nigunim and late-night clubs. With Spotify links, so you can listen before you go.">
-<meta property="og:title" content="Israel Jazz Calendar">
-<meta property="og:description" content="Big bands, piyut, nigunim and late-night clubs — with Spotify links, so you can listen before you go.">
+<title>jazzinisrael. Israel’s live jazz guide</title>
+<meta name="description" content="Find your next live jazz experience, wherever you are in Israel. Big bands, piyut, nigunim and late-night clubs, with Spotify links so you can listen before you go.">
+<meta property="og:title" content="Jazz lives here. Israel’s live jazz guide">
+<meta property="og:description" content="Find your next live jazz experience, wherever you are in Israel.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jazzinisrael.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%2311131f'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23f0cb8f' font-family='Arial Black'%3EJ%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261229b">
+<meta name="theme-color" content="#161a25">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=20261229v2">
 </head>
 <body>
-<header class="masthead">
-  <div class="masthead-copy">
-    <h1>Israel <span>Jazz</span><br>Calendar</h1>
-    <p class="byline">a project by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener">@elclingman</a></p>
-    <p class="lede">Big bands, piyut, nigunim &amp; late-night clubs — <strong>with Spotify links</strong>, so you can listen before you go.</p>
-  </div>
-  <img class="art" src="assets/jazz-art.webp" width="1179" height="1468" alt="Illustration of a horn, piano keys and a spinning record">
+<header class="bar">
+  <a class="logo" href="#top" aria-label="jazzinisrael, home">jazz<span>in</span>israel<span>.</span></a>
+  <nav aria-label="Main"><a href="#shows">Events</a><a href="#shows" id="exploreCities">Explore cities</a></nav>
 </header>
-<nav class="controls" aria-label="Filters">
-  <div class="row loc-row" id="locRow" aria-label="Place">
-    <button id="browseToggle" class="pill browse-toggle" type="button" aria-expanded="false" aria-controls="browsePanel">Browse <span aria-hidden="true">▾</span></button>
-    <button data-loc="all" class="pill loc-all active" aria-pressed="true">All<span class="long"> Israel</span></button>
-    <button data-loc="Jerusalem" class="pill loc-jerusalem">Jerusalem</button>
-    <button data-loc="Tel Aviv" class="pill loc-tel-aviv">Tel Aviv</button>
-    <button data-loc="rest" class="pill loc-rest">Rest<span class="long"> of Israel</span></button>
+<section class="hero" id="top">
+  <img class="art" src="assets/jazz-art.webp" width="1179" height="1468" alt="">
+  <div class="hero-copy">
+    <p class="kicker">Israel’s live jazz guide</p>
+    <h1>Jazz lives <em>here.</em></h1>
+    <p class="lede">Find your next live jazz experience, wherever you are in Israel.</p>
+    <a class="cta" href="#shows">Explore upcoming shows</a>
   </div>
-  <div id="activeFilter" class="active-filter" hidden></div>
-  <section id="browsePanel" class="browse-panel" aria-label="Browse by venue or musician" hidden>
-    <div class="browse-tabs" role="tablist">
-      <button id="tabVenue" class="pill small active" type="button" role="tab" aria-selected="true">By venue</button>
-      <button id="tabMusician" class="pill small" type="button" role="tab" aria-selected="false">By musician</button>
+</section>
+<main id="shows">
+  <h2>Upcoming shows</h2>
+  <p class="sub" id="sub">Live across Israel</p>
+  <nav class="controls" aria-label="Filters">
+    <div class="row" id="cityRow">
+      <button data-city="" class="pill active" type="button" aria-pressed="true">All cities</button>
+      <button data-city="Tel Aviv" class="pill" type="button" aria-pressed="false">Tel Aviv</button>
+      <button data-city="Jerusalem" class="pill" type="button" aria-pressed="false">Jerusalem</button>
+      <button data-city="Haifa" class="pill" type="button" aria-pressed="false">Haifa</button>
+      <button id="browseToggle" class="pill" type="button" aria-expanded="false" aria-controls="browsePanel">More <span aria-hidden="true">▾</span></button>
     </div>
-    <input id="browseFilter" class="browse-filter" type="search" placeholder="Find a venue…" aria-label="Find in list" autocomplete="off">
-    <div id="browseList" class="browse-list"></div>
-  </section>
-</nav>
-<main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
+    <section id="browsePanel" class="browse" aria-label="Browse shows" hidden>
+      <div class="tabs">
+        <button data-tab="city" type="button" aria-pressed="true">Cities</button>
+        <button data-tab="venue" type="button" aria-pressed="false">Venues</button>
+        <button data-tab="musician" type="button" aria-pressed="false">Musicians</button>
+      </div>
+      <input id="browseFilter" type="search" placeholder="Find a city" aria-label="Find in list" autocomplete="off">
+      <div id="browseList" class="browse-list"></div>
+    </section>
+  </nav>
+  <div id="activeFilter" class="active-filter" hidden></div>
+  <div id="app" aria-live="polite"><p class="empty">Loading shows…</p></div>
+  <button id="showMore" class="show-more" type="button" hidden>Show more shows</button>
+</main>
 <footer>
-  <p>Israel Jazz Calendar · a project by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener">@elclingman</a> · Updated <span id="updated"></span> · Shows from venues &amp; musicians across Israel — always check the post/ticket link before heading out.</p>
+  <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
+  <p>A project by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener">@elclingman</a></p>
+  <p>Shows come from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229b"></script>
+<script src="app.js?v=20261229v2"></script>
 </body>
 </html>
