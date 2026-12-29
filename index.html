@@ -23,17 +23,17 @@
   <div class="stripe" aria-hidden="true"></div>
 </header>
 <nav class="controls" aria-label="Filters">
-  <div class="row" id="catRow">
-    <button data-cat="all" class="pill active">All shows</button>
-    <button data-cat="jazz" class="pill">Jazz</button>
-    <button data-cat="sacred" class="pill">Sacred &amp; Jewish</button>
-    <button id="musiciansBtn" class="pill alt">Musicians</button>
+  <div class="row loc-row" id="locRow" aria-label="Place">
+    <button data-loc="all" class="pill active">All Israel</button>
+    <button data-loc="Jerusalem" class="pill">Jerusalem</button>
+    <button data-loc="Tel Aviv" class="pill">Tel Aviv</button>
+    <button data-loc="rest" class="pill">Rest of Israel</button>
   </div>
-  <div class="row" id="locRow">
-    <button data-loc="all" class="pill small active">All Israel</button>
-    <button data-loc="Jerusalem" class="pill small">Jerusalem</button>
-    <button data-loc="Tel Aviv" class="pill small">Tel Aviv</button>
-    <button data-loc="rest" class="pill small">Rest of Israel</button>
+  <input id="placeSearch" class="place-search" type="search" placeholder="Search by place or venue…" aria-label="Search by place or venue" autocomplete="off">
+  <div class="row cat-row" id="catRow" aria-label="Type">
+    <button data-cat="all" class="pill small active">All shows</button>
+    <button data-cat="jazz" class="pill small">Jazz</button>
+    <button data-cat="sacred" class="pill small">Sacred &amp; Jewish</button>
   </div>
 </nav>
 <main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
