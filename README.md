@@ -47,3 +47,9 @@ from its 8-hour Instagram scan, commits, and Cloudflare auto-deploys in ~1 minut
 4. Cloudflare Pages auto-deploys `main`. Rollback = revert the commit.
 
 Local preview: `python3 -m http.server 8000` in this folder → http://localhost:8000
+
+## Card titles
+
+Cards show a short name; the full `title` appears inside the card. Short names live in `data/short-titles.json`
+(`full title -> short name`). A show without an entry is trimmed automatically, so entries are optional:
+add one when the automatic name reads badly. Keep it to the artist or show name, with no dates, guests or venue.

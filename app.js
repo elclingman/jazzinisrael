@@ -33,8 +33,15 @@ function cityClass(city){
   if(city==='Tel Aviv')return'tel-aviv';
   return'rest';
 }
+// Short name for the card. data/short-titles.json has the hand-written ones; new shows are trimmed by rule. The full title is inside the card.
+let SHORT={};
+function shortTitle(e){
+  if(SHORT[e.title])return SHORT[e.title];
+  const t=e.title.replace(/^(Jazz Kissa( Hang w\/)?|Jazz at [^:]+):?\s+(?=\S)/i,'').replace(/\s*\([^)]*\)?/g,'').split(/\s[—–]\s|;|,\s*(?=guest|feat|free|w\/|")|\s+"/)[0].replace(/\s+(album (launch|release)|acoustic|solo|live)$/i,'').trim();
+  return t||e.title;
+}
 function card(e){
-  const m=musByName()[e.musician];
+  const m=musByName()[e.musician],name=shortTitle(e);
   const cc=cityClass(e.city);
   const go=[e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.ticketUrl)}">Tickets &amp; details</a>`:'',
     e.postUrl&&e.postUrl!==e.ticketUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.postUrl)}">See the post</a>`:''].join('');
@@ -43,8 +50,8 @@ function card(e){
   const info=[notes,e.category==='sacred'?'Sacred & Jewish music':''].filter(Boolean).map(t=>`<p dir="auto">${esc(t)}</p>`).join('');
   const row=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
   return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||'TBC')}</span>
-  <span class="what"><h3 dir="auto">${esc(e.title)}${cc==='rest'&&e.city&&!e.title.includes(e.city)?` <span class="place">${esc(e.city)}</span>`:''}</h3></span><span class="more"><span class="more-label">More info</span><span class="plus" aria-hidden="true"></span></span></summary>
-  <dl class="info">${row('Venue',esc(place))}${row('Info',info)}${row('Cost',esc(price)||'Not listed')}${row('Listen',listenBtn(m))}${row('Links',go||'No link yet, check with the venue')}</dl></details>`;
+  <span class="what"><h3 dir="auto">${esc(name)}${cc==='rest'&&e.city&&!name.includes(e.city)?` <span class="place">${esc(e.city)}</span>`:''}</h3></span><span class="more"><span class="more-label">More info</span><span class="plus" aria-hidden="true"></span></span></summary>
+  <dl class="info">${name!==e.title?row('Show',`<span dir="auto">${esc(e.title)}</span>`):''}${row('Venue',esc(place))}${row('Info',info)}${row('Cost',esc(price)||'Not listed')}${row('Listen',listenBtn(m))}${row('Links',go||'No link yet, check with the venue')}</dl></details>`;
 }
 function renderActive(){
   const el=document.getElementById('activeFilter');
@@ -110,5 +117,5 @@ document.getElementById('datePick').addEventListener('change',e=>{
 document.getElementById('tabVenue').onclick=()=>setTab('venue');
 document.getElementById('tabMusician').onclick=()=>setTab('musician');
 document.getElementById('browseFilter').addEventListener('input',renderBrowse);
-fetch('data/events.json').then(r=>r.json()).then(d=>{DATA=d;const dp=document.getElementById('datePick');dp.min=today();dp.max=d.events.at(-1)?.date||'';document.getElementById('updated').textContent=d.updated||'';renderCalendar()})
+Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-titles.json').then(r=>r.json()).catch(()=>({}))]).then(([d,st])=>{DATA=d;SHORT=st;const dp=document.getElementById('datePick');dp.min=today();dp.max=d.events.at(-1)?.date||'';document.getElementById('updated').textContent=d.updated||'';renderCalendar()})
 .catch(()=>{app.innerHTML='<p class="empty">Could not load shows. Please refresh.</p>'});
