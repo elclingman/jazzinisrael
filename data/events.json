@@ -213,6 +213,20 @@
     },
     {
       "date": "2026-12-31",
+      "time": "20:00",
+      "title": "Sol Monk + guest Yonatan Levy — Amama 2nd anniversary",
+      "venue": "Amama",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://www.instagram.com/p/DhXTGIGmiJU/",
+      "ticketUrl": null,
+      "notes": "Aviv Cohen drums, Yonatan Albalak guitar, Yonatan Levy bass; 18+",
+      "id": "a01c4ff4ddfe",
+      "musician": "Sol Monk"
+    },
+    {
+      "date": "2026-12-31",
       "time": "21:00",
       "title": "Jazz Kissa Hang w/ Maja Carmey",
       "venue": "Jazz Kissa",
@@ -562,6 +576,20 @@
       "musician": "Hadas & Aviv"
     },
     {
+      "date": "2027-01-05",
+      "time": null,
+      "title": "Lazer Lloyd solo",
+      "venue": "BaBe Bar",
+      "city": "Hod Hasharon",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://www.instagram.com/reel/Dhc1bB9IAu4/",
+      "ticketUrl": null,
+      "notes": "Blues/rock/folk solo acoustic+electric",
+      "id": "e28874f3ddd6",
+      "musician": "Lazer Lloyd"
+    },
+    {
       "date": "2027-01-06",
       "time": "20:00",
       "title": "Jazz at HaOgen: Maya Dunietz + Uzi Ramirez duo",
@@ -630,6 +658,20 @@
       "notes": "",
       "id": "d00777e246ff",
       "musician": "Tamar Giladi sings Naomi Shemer"
+    },
+    {
+      "date": "2027-01-06",
+      "time": null,
+      "title": "Lazer Lloyd acoustic album release",
+      "venue": "Nocturno Live",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "",
+      "postUrl": "https://www.instagram.com/reel/DhTjUHXImvX/",
+      "ticketUrl": null,
+      "notes": "",
+      "id": "171ae082b5f6",
+      "musician": "Lazer Lloyd"
     },
     {
       "date": "2027-01-07",
@@ -1050,6 +1092,20 @@
       "notes": "",
       "id": "8eaaa2b2fba3",
       "musician": "Omer Chalamish"
+    },
+    {
+      "date": "2027-01-14",
+      "time": null,
+      "title": "Kol HaShavua Lach — 1967-1973 Israeli music",
+      "venue": "Nocturno Live",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "",
+      "postUrl": "https://www.instagram.com/reel/DhfL6lmsb6p/",
+      "ticketUrl": null,
+      "notes": "Hahalonot Hagvohim / Arik Einstein / Haneshmot Hatehorot era",
+      "id": "7ff68f1869dd",
+      "musician": "Kol HaShavua Lach"
     },
     {
       "date": "2027-01-15",
@@ -2438,6 +2494,12 @@
       "youtube": null
     },
     {
+      "name": "Adi Har Zvi",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Ahrele Kaminsky",
       "category": "jazz",
       "spotify": null,
@@ -2453,6 +2515,12 @@
       "name": "Alma Zygier",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/2DGbPPUtdkUKGWz6eFkdNh",
+      "youtube": null
+    },
+    {
+      "name": "Alon Farber Hagiga",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -2618,6 +2686,12 @@
       "youtube": "https://www.youtube.com/user/danielzamirmusic"
     },
     {
+      "name": "David Michaeli",
+      "category": "jazz",
+      "spotify": "https://open.spotify.com/artist/5Mi7DoESa8LYeveT7fdURR",
+      "youtube": null
+    },
+    {
       "name": "Dex and Comani, Mayoni",
       "category": "jazz",
       "spotify": null,
@@ -2639,6 +2713,12 @@
       "name": "Djamchid Sisters",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/23fnDZNlqAgsBgQHSl5CzB",
+      "youtube": null
+    },
+    {
+      "name": "Elay Kadosh",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -2684,6 +2764,12 @@
       "youtube": null
     },
     {
+      "name": "FeelBeit Jerusalem",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Felder Big Band",
       "category": "jazz",
       "spotify": null,
@@ -2699,6 +2785,12 @@
       "name": "Gabriel Palatchi",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/7IbgSeVmTqVzj6e6dkeSZc",
+      "youtube": null
+    },
+    {
+      "name": "Gal Hever",
+      "category": "sacred",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -2786,6 +2878,12 @@
       "youtube": null
     },
     {
+      "name": "Heichal HaTarbut Tel Aviv",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Hila Cohen Elazar",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/6AvvkFcU4bTq82lQVjc1WG",
@@ -2807,6 +2905,12 @@
       "name": "Hoodna Orchestra",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/0W4SloMSD1yelzFsp1UkFk",
+      "youtube": null
+    },
+    {
+      "name": "Internal Compass Music",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -2832,6 +2936,12 @@
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/6k0FhdIrU6xKTK7Ywsto6g",
       "youtube": "https://www.youtube.com/channel/UC7tRQGYsWcUEeh9rPAxo4oA"
+    },
+    {
+      "name": "Itay Simhovich",
+      "category": "jazz",
+      "spotify": "https://open.spotify.com/artist/7aMuvoIBnkIiZFIPjSHRju",
+      "youtube": null
     },
     {
       "name": "Itzhak Ventura",
@@ -2924,6 +3034,18 @@
       "youtube": null
     },
     {
+      "name": "Kol HaShavua Lach",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Lazer Lloyd",
+      "category": "jazz",
+      "spotify": "https://open.spotify.com/artist/3M7XE8fhxddDJWWhchEXud",
+      "youtube": null
+    },
+    {
       "name": "Lee Gaon",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/5aRXqrqq83d2s6ATu3XDSN",
@@ -2981,6 +3103,12 @@
       "name": "Meitarai",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/0SMvdea31RR8aP5HNOoRzq",
+      "youtube": null
+    },
+    {
+      "name": "Miqedem",
+      "category": "sacred",
+      "spotify": "https://open.spotify.com/artist/0clX3genj0pFS8pVr1tR6B",
       "youtube": null
     },
     {
@@ -3062,6 +3190,12 @@
       "youtube": null
     },
     {
+      "name": "Piut VeShira Center (המרכז לפיוט ושירה)",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Plaster",
       "category": "jazz",
       "spotify": "https://open.spotify.com/track/4GOOF87qJseYXfzQh4t7mQ",
@@ -3104,6 +3238,18 @@
       "youtube": null
     },
     {
+      "name": "Roni Eytan",
+      "category": "jazz",
+      "spotify": "https://open.spotify.com/artist/6AQpvrd4EM7xY2dWW0QAn6",
+      "youtube": null
+    },
+    {
+      "name": "SAPA",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Sarel Hacohen",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/57ioWSDudndpL9dKZL4mbi",
@@ -3113,6 +3259,12 @@
       "name": "Second Opinion",
       "category": "jazz",
       "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "SHALOSH",
+      "category": "jazz",
+      "spotify": "https://open.spotify.com/artist/519anAuR84lP1B6ykrGSNX",
       "youtube": null
     },
     {
@@ -3129,6 +3281,18 @@
     },
     {
       "name": "Shmulik Bodagov",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Sol Monk",
+      "category": "jazz",
+      "spotify": "https://open.spotify.com/artist/6S8iF3O4XNvUO2Ipg47yFq",
+      "youtube": null
+    },
+    {
+      "name": "Sound of Rome",
       "category": "jazz",
       "spotify": null,
       "youtube": null
@@ -3215,6 +3379,18 @@
       "name": "Yitzhaki Franco Quintet",
       "category": "jazz",
       "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Yotam Silberstein",
+      "category": "jazz",
+      "spotify": "https://open.spotify.com/artist/7tKhud8BmUnoibLkJz7C6r",
+      "youtube": null
+    },
+    {
+      "name": "Yuval Cohen",
+      "category": "jazz",
+      "spotify": "https://open.spotify.com/artist/5PTVHNiXY3tyj0ly1OlzHH",
       "youtube": null
     },
     {
