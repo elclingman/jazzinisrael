@@ -160,7 +160,8 @@ footer a:not(.logo){color:var(--accent)}
 .card h3{font-size:20.5px;line-height:1.12}
 .card summary{grid-template-columns:60px minmax(0,1fr) auto}
 .info>div{grid-template-columns:60px minmax(0,1fr)}
-.place{display:block;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--sans);font-size:15px;font-weight:400;line-height:1.25}
+.place{display:block;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--serif);font-style:italic;font-size:17px;font-weight:400;line-height:1.2;letter-spacing:0}
+@media(max-width:760px){.place{font-size:16.5px}}
 .what{min-width:0}
 .info>.poster{display:block;padding:12px 0 6px}
 .poster img{display:block;max-width:100%;max-height:min(420px,62vh);border-radius:8px}
