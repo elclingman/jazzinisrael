@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%2311131f'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23f0cb8f' font-family='Arial Black'%3EJ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261229b">
+<link rel="stylesheet" href="styles.css?v=20261229c">
 </head>
 <body>
 <header class="masthead">
@@ -25,12 +25,13 @@
 </header>
 <nav class="controls" aria-label="Filters">
   <div class="row loc-row" id="locRow" aria-label="Place">
-    <button id="browseToggle" class="pill browse-toggle" type="button" aria-expanded="false" aria-controls="browsePanel">Browse <span aria-hidden="true">▾</span></button>
-    <button data-loc="all" class="pill loc-all active" aria-pressed="true">All<span class="long"> Israel</span></button>
-    <button data-loc="Jerusalem" class="pill loc-jerusalem">Jerusalem</button>
-    <button data-loc="Tel Aviv" class="pill loc-tel-aviv">Tel Aviv</button>
-    <button data-loc="rest" class="pill loc-rest">Rest<span class="long"> of Israel</span></button>
+    <button data-loc="Jerusalem" aria-pressed="false" class="pill loc-jerusalem">Jerusalem</button>
+    <button data-loc="Tel Aviv" aria-pressed="false" class="pill loc-tel-aviv">Tel Aviv</button>
+    <button data-loc="rest" aria-pressed="false" class="pill loc-rest">Rest of Israel</button>
   </div>
+</nav>
+<div class="browse">
+  <button id="browseToggle" class="browse-toggle" type="button" aria-expanded="false" aria-controls="browsePanel">Find a venue or musician</button>
   <div id="activeFilter" class="active-filter" hidden></div>
   <section id="browsePanel" class="browse-panel" aria-label="Browse by venue or musician" hidden>
     <div class="browse-tabs" role="tablist">
@@ -40,11 +41,11 @@
     <input id="browseFilter" class="browse-filter" type="search" placeholder="Find a venue…" aria-label="Find in list" autocomplete="off">
     <div id="browseList" class="browse-list"></div>
   </section>
-</nav>
+</div>
 <main id="app" aria-live="polite"><p class="loading">Loading shows…</p></main>
 <footer>
   <p>Israel Jazz Calendar · a project by <a href="https://instagram.com/elclingman" target="_blank" rel="noopener">@elclingman</a> · Updated <span id="updated"></span> · Shows from venues &amp; musicians across Israel — always check the post/ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229b"></script>
+<script src="app.js?v=20261229c"></script>
 </body>
 </html>

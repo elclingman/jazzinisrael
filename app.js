@@ -61,7 +61,7 @@ function renderBrowse(){
   document.querySelectorAll('.browse-item').forEach(b=>b.onclick=()=>{
     active={type:browseTab,value:b.dataset.value};
     toggleBrowse(false);renderActive();renderCalendar();
-    window.scrollTo({top:0,behavior:'smooth'});
+    document.querySelector('.browse').scrollIntoView();
   });
 }
 function setTab(tab){
@@ -77,7 +77,12 @@ function toggleBrowse(open){
   panel.hidden=!open;btn.setAttribute('aria-expanded',String(open));btn.classList.toggle('active',open);
   if(open)renderBrowse();
 }
-document.querySelectorAll('#locRow [data-loc]').forEach(b=>b.onclick=()=>{loc=b.dataset.loc;document.querySelectorAll('#locRow [data-loc]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});renderCalendar()});
+// tap a city to show only it; tap it again to show everything
+document.querySelectorAll('#locRow [data-loc]').forEach(b=>b.onclick=()=>{
+  loc=loc===b.dataset.loc?'all':b.dataset.loc;
+  document.querySelectorAll('#locRow [data-loc]').forEach(x=>{const on=x.dataset.loc===loc;x.classList.toggle('active',on);x.setAttribute('aria-pressed',String(on))});
+  renderCalendar();
+});
 document.getElementById('browseToggle').onclick=()=>toggleBrowse(document.getElementById('browsePanel').hidden);
 document.getElementById('tabVenue').onclick=()=>setTab('venue');
 document.getElementById('tabMusician').onclick=()=>setTab('musician');
