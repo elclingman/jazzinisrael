@@ -218,3 +218,4 @@ html:not([lang=he]) .lang a[lang=en],[lang=he] .lang a[lang=he]{color:var(--acce
 [dir=rtl] .menu-panel{left:auto;right:0}
 @media(max-width:760px){[dir=rtl] .hero .art{left:auto;right:0}[dir=rtl] h1{font-size:clamp(46px,13.4vw,78px)}[dir=rtl] .lang{margin-top:8px}[dir=rtl] .card summary{padding:7px 12px 7px 14px}}
 @media(min-width:761px){[dir=rtl] .menu-panel{right:var(--at,0)}}
+[dir=rtl] .time.tbc{font-size:15px;letter-spacing:0;padding-top:0}

@@ -102,7 +102,7 @@ function card(e){
   const place=HE&&HEB.venues[venueName(e)]?whereLine(e):!pub(e.venue)?whereLine(e):e.city&&!venue.toLowerCase().includes(e.city.toLowerCase())?`${venue}, ${ct(e.city)}`:venue;
   const info=[notes,e.category==='sacred'?T('Sacred & Jewish music','מוזיקה יהודית ופיוט'):''].filter(Boolean).map(t=>`<p dir="auto">${esc(t)}</p>`).join('');
   const row=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
-  return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||T('TBC','בקרוב'))}</span>
+  return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||T('TBC','יפורסם'))}</span>
   <span class="what"><h3 dir="auto">${esc(name)}</h3><span class="place" dir="auto">${esc(whereLine(e))}</span></span><span class="more"><span class="more-label">${T('More info','פרטים')}</span><span class="plus" aria-hidden="true"></span></span></summary>
   <dl class="info">${e.image&&/^https:/.test(e.image)&&!ABOUT.noPoster?.includes(e.title)?`<div class="poster"><img src="${esc(e.image)}" alt="${T('Poster for','כרזה של')} ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}${about?`<div class="about"><dt>${T('About','תיאור')}</dt><dd dir="auto">${esc(about)}</dd></div>`:''}${!HE&&name!==e.title?row('Show',`<span dir="auto">${esc(e.title.replace(/;?[^;()]*per listings/i,''))}</span>`):''}${row(T('Venue','מקום'),esc(place))}${row(T('Info','מידע'),info)}${row(T('Cost','מחיר'),esc(HE?priceHe(price):price)||T('Not listed','לא פורסם'))}${row(T('Listen','האזנה'),listenBtn(m))}${row(T('Links','קישורים'),go||T('No link yet, check with the venue','עוד אין קישור, כדאי לבדוק מול המקום'))}</dl></details>`;
 }
