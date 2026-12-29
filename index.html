@@ -13,7 +13,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261229q">
+<link rel="stylesheet" href="styles.css?v=20261229r">
 </head>
 <body>
 <header class="bar">
@@ -28,7 +28,8 @@
   </div>
 </section>
 <nav class="controls" id="shows" aria-label="Filters">
-  <div class="row loc-row" id="locRow" aria-label="Place">
+  <div class="row loc-row" id="locRow" role="group" aria-label="Show shows in">
+    <button data-loc="all" aria-pressed="true" class="pill active">All</button>
     <button data-loc="Jerusalem" aria-pressed="false" class="pill loc-jerusalem">Jerusalem</button>
     <button data-loc="Tel Aviv" aria-pressed="false" class="pill loc-tel-aviv">Tel Aviv</button>
     <button data-loc="rest" aria-pressed="false" class="pill loc-rest">Rest of Israel</button>
@@ -58,7 +59,7 @@
   <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
   <p>Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229q"></script>
+<script src="app.js?v=20261229r"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
 </body>
 </html>

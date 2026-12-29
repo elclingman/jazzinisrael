@@ -180,3 +180,16 @@ footer a:not(.logo){color:var(--accent)}
 .updated{float:right;margin:0;min-height:44px;display:flex;align-items:center;color:var(--soft);font-size:15px}
 .active-filter,.browse-panel{clear:both}
 @media(max-width:480px){.updated{float:left;clear:left;min-height:0;margin:-6px 0 6px}}
+
+/* place buttons: raised keys with a dark edge; the chosen one is pushed in and turns navy. "All" is chosen at the start */
+.loc-row{grid-template-columns:minmax(0,.55fr) minmax(0,1fr) minmax(0,.9fr) minmax(0,1.25fr)}
+.loc-row .pill{border:2px solid var(--navy);box-shadow:0 4px 0 var(--navy);transition:transform .1s,box-shadow .1s}
+.loc-row .pill:not([class*=loc-]){background:var(--field,var(--bg));color:var(--text)}
+.loc-row .pill:active{transform:translateY(3px);box-shadow:0 1px 0 var(--navy)}
+.loc-row .pill.active,.loc-row .pill.active:not([class*=loc-]){background:var(--navy);color:var(--paper);transform:translateY(3px);box-shadow:none}
+.loc-row .pill.active::after{content:none}
+.controls{padding-bottom:17px}
+@media(hover:hover){.loc-row .pill:not(.active):hover{transform:translateY(1px);box-shadow:0 3px 0 var(--navy)}}
+@media(max-width:760px){.loc-row{gap:7px}.loc-row .pill{padding:0 2px;font-size:15.5px}}
+@media(max-width:350px){.loc-row{gap:5px}.loc-row .pill{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.loc-row .pill{transition:none}}
