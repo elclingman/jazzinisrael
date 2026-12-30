@@ -11,7 +11,7 @@ With every example, font and color shown: [`social/look/style-guide.pdf`](social
 
 | You have | Use |
 |---|---|
-| The artist's own good poster | **I**. Repost it on Instagram, untouched |
+| The artist's own good poster | **I**. Post it untouched, with credit |
 | A strong photo | **B**, **C**, **D** or **H** |
 | A weak photo, or none | **A**, **E**, **F** or **G** |
 
@@ -46,7 +46,7 @@ Two or three colors per post. Mix dark and bright posts, and never put two of th
 Only three things, and nothing on D or I:
 
 1. The artist's name
-2. "tonight at (venue), (city)", or "tonight in (city)" if that's too long
+2. Day, date, venue and city: "Thu 7 Jan, Amama, Tel Aviv". Use "tonight" only when the post goes up on the day
 3. `jazzinisrael.` small, in a bottom corner (on the label itself for G). Lowercase, with the dot
 
 No times, prices, "feature of the day", hashtags or stickers. Those go in the caption.
@@ -64,7 +64,7 @@ Hebrew names: spell them the way the artist does. Use Frank Ruhl Libre or Assist
 - Never cover or cut off a face. In H the name may sit over the body.
 - Use the show's own poster or photo, at least 1000 wide. If it's smaller, use it small (B) or pick a style with no photo.
 - Never use an image generator to make a musician.
-- **Ask the artist before using their photo in one of our designs** (B, C, D, H). For I, use Instagram's repost so they get the credit.
+- **Ask the artist before using their photo in one of our designs** (B, C, D, H). For I, ask for a collab post, or post it with credit and a tag once they say yes.
 
 ## Before posting
 
