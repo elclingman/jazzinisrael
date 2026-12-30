@@ -1,1 +1,15 @@
-{"assets":{"directory":"."},"compatibility_date":"2026-12-29","name":"jazzinisrael"}
+{
+  "name": "jazzinisrael",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-29",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // names visitors send with "Add a venue or artist"; the scan reads them at /api/suggestions
+  "d1_databases": [{ "binding": "DB", "database_name": "jazzinisrael-suggestions", "database_id": "6b641387-131b-4032-9a43-8b6ab3aac70a" }],
+  // at most 6 sends a minute from one visitor
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 6, "period": 60 } }],
+  // draft branches get their own address and a separate test database
+  "previews": {
+    "d1_databases": [{ "binding": "DB", "database_name": "jazzinisrael-suggestions-test", "database_id": "2f88fffb-ced7-4257-8202-ed3e04df1486" }],
+    "ratelimits": [{ "name": "LIMIT", "namespace_id": "1002", "simple": { "limit": 6, "period": 60 } }]
+  }
+}

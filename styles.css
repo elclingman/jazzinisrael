@@ -229,3 +229,28 @@ html:not([lang=he]) .lang a[lang=en],[lang=he] .lang a[lang=he]{color:var(--acce
 .browse-toggle span{padding:6px 0} /* room for the underline */
 .browse+main{margin-top:-14px}
 
+/* Tag an artist or venue: button at the top right and one dialog */
+.lang{align-items:center;flex-wrap:wrap}
+.tag-open{display:flex;align-items:center;gap:6px;flex:none;min-height:44px;padding:0;border:0;background:none;color:var(--accent);font:500 16px/1.2 var(--sans);white-space:nowrap;cursor:pointer}
+.tag-open b{font-weight:600;font-size:1.2em}
+.tag-open:hover span{text-decoration:underline;text-underline-offset:4px}
+.tag{width:min(440px,calc(100% - 32px));padding:30px 26px 22px;border:0;border-top:6px solid var(--accent);border-radius:14px;background:var(--paper);color:var(--navy);box-shadow:0 20px 60px #0008}
+.tag::backdrop{background:#161a25b8}
+.tag h2{margin:0 36px 10px 0;font:500 34px/1.05 var(--serif);letter-spacing:-.025em}
+.tag p{margin:0}
+.tag form{display:flex;gap:8px;margin:20px 0 10px}
+.tag-field{flex:1;min-width:0;display:flex;align-items:center;gap:3px;direction:ltr;min-height:50px;padding:0 14px;border:2px solid var(--navy);border-radius:10px;background:var(--field);font-size:18px}
+.tag-field:focus-within{outline:3px solid var(--red);outline-offset:2px}
+.tag-field input{flex:1;min-width:0;height:46px;padding:0;border:0;outline:0;background:none;color:inherit;font:inherit}
+.tag-field input::placeholder{color:#6a6356}
+.tag-honey{position:absolute;left:-9999px}
+.tag-send{flex:none;min-height:50px;padding:0 20px;border:2px solid var(--navy);border-radius:10px;background:var(--navy);color:var(--paper);font:500 17px/1 var(--sans);cursor:pointer}
+.tag-send:disabled{opacity:.6}
+.tag .tag-msg{min-height:24px;font-size:16px}.tag .bad{color:#b02a1c}
+.tag-close{position:absolute;top:10px;inset-inline-end:10px;width:44px;height:44px;border:0;border-radius:50%;background:none;cursor:pointer}
+.tag-close::before,.tag-close::after{content:"";position:absolute;left:13px;top:21px;width:18px;height:2.5px;background:var(--navy);transform:rotate(45deg)}
+.tag-close::after{transform:rotate(-45deg)}
+[dir=rtl] .tag h2{margin:0 0 10px 36px;letter-spacing:-.01em}
+@media(max-width:760px){.tag-open{font-size:15px}}
+@media(max-width:350px){.bar{gap:8px}.tag-open{gap:3px;font-size:13px}}
+footer .credit{font:inherit}
