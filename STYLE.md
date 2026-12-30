@@ -64,7 +64,7 @@ Hebrew names: spell them the way the artist does. Use Frank Ruhl Libre or Assist
 - Never cover or cut off a face. In H the name may sit over the body.
 - Use the show's own poster or photo, at least 1000 wide. If it's smaller, use it small (B) or pick a style with no photo.
 - Never use an image generator to make a musician.
-- **Ask the artist before using their photo in one of our designs** (B, C, D, H). For I, ask for a collab post, or post it with credit and a tag once they say yes.
+- Credit and tag the artist when a post uses their photo or poster. If anyone objects, take it down right away.
 
 ## Before posting
 
