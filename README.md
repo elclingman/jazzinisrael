@@ -82,7 +82,7 @@ For a new show the scan can add `titleHe` (short name, only as the artist or ven
 
 ## Add a venue or artist: visitor suggestions (input for the scan)
 
-The form at the top right (`tag.js`) saves an Instagram name in a Cloudflare D1 database through `worker/index.js`. No email.
+The form at the top right (`tag.js`) shows the visitor the real account with Instagram's own profile embed, then saves the name in a Cloudflare D1 database through `worker/index.js`. No email.
 
 **Muse, on every scan:** read https://jazzinisrael.com/api/suggestions together with the accounts Lawrence follows and the accounts tagged there.
 Each entry has `handle`, `link`, `first_at`, `last_at` and `times` (how often it was sent). For a name you have not looked at yet:
