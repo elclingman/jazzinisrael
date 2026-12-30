@@ -296,20 +296,26 @@ footer .credit{font:inherit}
 .now :focus-visible{outline-color:var(--accent);outline-offset:-4px}
 .card:target,.card.found{outline:3px solid var(--navy);outline-offset:2px}
 @media(max-width:760px){
-  .hero,.hero[data-c]{display:block;min-height:0}
-  .faces{position:relative;width:100%;height:min(300px,38svh)}
-  .hero-copy{width:auto;padding:20px var(--gutter) 14px}
+  .hero,.hero[data-c]{display:flex;flex-direction:column;align-items:stretch;min-height:0}
+  .faces{position:relative;width:100%;aspect-ratio:1.37}
+  .hero-copy{order:2;width:auto;padding:20px var(--gutter) 14px}
   .hero h1{margin-bottom:10px}.hero .lede{max-width:none}
-  .now{bottom:auto;top:min(300px,38svh);transform:translateY(-100%);max-width:100%}
+  .now{position:static;order:1;max-width:none}.now-show{flex:1;padding-inline:var(--gutter) 6px}
   .now button{min-height:44px;font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.hero,.face{transition:none}}
 
-/* Wide screens: the photo leans into the color instead of splitting the header in half */
+/* Tapping the photo pauses it; the button itself only shows for people using a keyboard */
+.faces{cursor:pointer}
+.now-show{padding-inline-end:18px}
+.now-pause:not(:focus-visible){position:absolute;width:1px;height:1px;min-height:0;overflow:hidden;clip-path:inset(50%)}
+/* Wide screens, two drafts to choose from: ?look=diagonal and ?look=fade */
 @media(min-width:761px){
-  .hero-copy{width:46%}
-  .faces{width:66%;clip-path:polygon(0 0,100% 0,100% 100%,25% 100%)}
-  [dir=rtl] .faces{clip-path:polygon(0 0,100% 0,75% 100%,0 100%)}
-  [data-look=fade] .faces{width:78%;clip-path:none;-webkit-mask:linear-gradient(270deg,#000 50%,transparent 96%);mask:linear-gradient(270deg,#000 50%,transparent 96%)}
-  [dir=rtl][data-look=fade] .faces{clip-path:none;-webkit-mask:linear-gradient(90deg,#000 50%,transparent 96%);mask:linear-gradient(90deg,#000 50%,transparent 96%)}
+  [data-look] .hero{min-height:min(max(600px,43vw),calc(100svh - 110px))}
+  [data-look] .hero-copy{width:46%}
+  [data-look] .faces{width:auto;height:100%;aspect-ratio:1.5;max-width:68%}
+  [data-look=diagonal] .faces{clip-path:polygon(0 0,100% 0,100% 100%,20% 100%)}
+  [dir=rtl][data-look=diagonal] .faces{clip-path:polygon(0 0,100% 0,80% 100%,0 100%)}
+  [data-look=fade] .faces{-webkit-mask:linear-gradient(270deg,#000 68%,transparent);mask:linear-gradient(270deg,#000 68%,transparent)}
+  [dir=rtl][data-look=fade] .faces{-webkit-mask:linear-gradient(90deg,#000 68%,transparent);mask:linear-gradient(90deg,#000 68%,transparent)}
 }
