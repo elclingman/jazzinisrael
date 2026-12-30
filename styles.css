@@ -304,3 +304,12 @@ footer .credit{font:inherit}
   .now button{min-height:44px;font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.hero,.face{transition:none}}
+
+/* Wide screens: the photo leans into the color instead of splitting the header in half */
+@media(min-width:761px){
+  .hero-copy{width:46%}
+  .faces{width:66%;clip-path:polygon(0 0,100% 0,100% 100%,25% 100%)}
+  [dir=rtl] .faces{clip-path:polygon(0 0,100% 0,75% 100%,0 100%)}
+  [data-look=fade] .faces{width:78%;clip-path:none;-webkit-mask:linear-gradient(270deg,#000 50%,transparent 96%);mask:linear-gradient(270deg,#000 50%,transparent 96%)}
+  [dir=rtl][data-look=fade] .faces{clip-path:none;-webkit-mask:linear-gradient(90deg,#000 50%,transparent 96%);mask:linear-gradient(90deg,#000 50%,transparent 96%)}
+}
