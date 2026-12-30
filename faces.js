@@ -67,6 +67,7 @@ document.addEventListener('shows',()=>{
     if(e)list.push({e,part,keep,by:HE?byHe:by,name:actName(e)});
   }
   const p=new URLSearchParams(location.search).get('face');
+  if(p!==null)setStill(true); // ?face=3 opens on one picture and stays there
   at=(p!==null?+p:Math.floor(Math.random()*list.length))-1; // a different one first on each visit
   go();
 });
