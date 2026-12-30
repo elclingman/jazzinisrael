@@ -288,7 +288,7 @@ footer .credit{font:inherit}
 .now{position:absolute;z-index:2;bottom:0;inset-inline-end:0;display:flex;align-items:stretch;max-width:50%;background:var(--navy);color:var(--paper)}
 .now button{min-height:48px;border:0;background:none;color:inherit;font:500 16px/1.25 var(--sans);text-align:start;cursor:pointer}
 .now-show{padding:9px 6px 9px 18px;padding-inline:18px 6px}
-.now-show b{font-weight:600}.now-show span{opacity:.82}
+.now-show b,.now-show span{display:block}.now-show b{font-weight:600}.now-show span{opacity:.82;font-size:.93em}
 .now-show:hover b{text-decoration:underline;text-underline-offset:4px}
 .now-pause{flex:none;width:48px;display:grid;place-items:center}
 .now-pause::before{content:"";width:10px;height:13px;border:solid currentColor;border-width:0 3px}
@@ -297,10 +297,10 @@ footer .credit{font:inherit}
 .card:target,.card.found{outline:3px solid var(--navy);outline-offset:2px}
 @media(max-width:760px){
   .hero,.hero[data-c]{display:block;min-height:0}
-  .faces{position:relative;width:100%;height:min(330px,43svh)}
+  .faces{position:relative;width:100%;height:min(300px,38svh)}
   .hero-copy{width:auto;padding:20px var(--gutter) 14px}
   .hero h1{margin-bottom:10px}.hero .lede{max-width:none}
-  .now{bottom:auto;top:min(330px,43svh);transform:translateY(-100%);max-width:100%}
+  .now{bottom:auto;top:min(300px,38svh);transform:translateY(-100%);max-width:100%}
   .now button{min-height:44px;font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.hero,.face{transition:none}}
