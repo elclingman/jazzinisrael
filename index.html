@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261229w">
+<link rel="stylesheet" href="styles.css?v=20261230a">
 </head>
 <body>
 <script>/* language: ?lang=he or ?lang=en, then the last choice, then English */
@@ -24,6 +24,7 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
 <header class="bar">
   <a class="logo" href="#top" aria-label="jazzinisrael, home">jazz<span>in</span>israel<span>.</span></a>
   <p class="credit"><span data-he="אוצר:">curated by</span> <a href="https://www.instagram.com/elclingman/" id="ig" rel="noopener" aria-label="@elclingman on Instagram">@elclingman</a></p>
+  <button id="addOpen" class="add-btn" type="button" aria-haspopup="dialog" data-he="+ הוספת אמן/מקום">+ Add artist/venue</button>
 </header>
 <section class="hero" id="top">
   <img class="art" src="assets/jazz-art.webp" width="1179" height="1468" alt="">
@@ -56,24 +57,23 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
   <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
   <p data-he="הופעות ממקומות וממוזיקאים בכל הארץ. כדאי תמיד לבדוק את הפוסט או את קישור הכרטיסים לפני שיוצאים.">Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
 </footer>
-<script src="app.js?v=20261229w"></script>
+<dialog id="addBox" class="add-box" aria-labelledby="addTitle">
+  <form id="addForm" novalidate>
+    <button id="addClose" class="add-close" type="button" aria-label="Close" data-he-label="סגירה">&times;</button>
+    <h2 id="addTitle" data-he="מי חסר לנו?">Who are we missing?</h2>
+    <p data-he="תייגו אמן או מקום באינסטגרם ונבדוק אם להוסיף את ההופעות שלהם ללוח.">Tag an artist or venue on Instagram and we’ll look at adding their shows to the calendar.</p>
+    <fieldset class="add-kind">
+      <legend data-he="זה">This is</legend>
+      <label><input type="radio" name="kind" value="artist" checked><span data-he="אמן/ית">An artist</span></label>
+      <label><input type="radio" name="kind" value="venue"><span data-he="מקום">A venue</span></label>
+    </fieldset>
+    <label class="add-label" for="addHandle" data-he="שם המשתמש באינסטגרם">Instagram handle</label>
+    <div class="add-handle"><span aria-hidden="true">@</span><input id="addHandle" name="handle" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="addMsg"></div>
+    <p id="addMsg" class="add-msg" role="status"></p>
+    <button id="addSend" class="add-send" type="submit" data-he="שליחה">Send</button>
+  </form>
+</dialog>
+<script src="app.js?v=20261230a"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
-<div id="tagChat" style="position:fixed;top:14px;right:14px;z-index:999;font-family:inherit">
-<button id="tagBtn" aria-label="Tag an artist or venue" style="background:#111827;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25)">+ Tag @</button>
-<form id="tagForm" hidden style="margin-top:8px;background:#fff;color:#111;border-radius:16px;padding:14px;width:260px;box-shadow:0 8px 30px rgba(0,0,0,.25)">
-<p style="margin:0 0 8px;font-weight:700">Missing someone?</p>
-<p style="margin:0 0 10px;font-size:14px">Tag an artist or venue Instagram and we'll add them to the scan.</p>
-<input id="tagHandle" required placeholder="@handle" style="width:100%;box-sizing:border-box;padding:10px;border:1px solid #ccc;border-radius:10px;margin-bottom:8px">
-<button style="width:100%;background:#111827;color:#fff;border:0;border-radius:10px;padding:10px;font-weight:700;cursor:pointer">Add to scan</button>
-<p id="tagMsg" style="margin:8px 0 0;font-size:13px"></p>
-</form></div>
-<script>
-const b=document.getElementById('tagBtn'),f=document.getElementById('tagForm');
-b.onclick=()=>f.hidden=!f.hidden;
-f.onsubmit=async e=>{e.preventDefault();const h=document.getElementById('tagHandle').value.trim(),m=document.getElementById('tagMsg');m.textContent='Sending…';
-try{const r=await fetch('https://formsubmit.co/ajax/elclingman@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'jazzinisrael tag',handle:h})});
-m.textContent=r.ok?'Added to the scan. Thanks!':'Could not send — try again.';if(r.ok)f.reset();}
-catch{m.textContent='Could not send — try again.'}};
-</script>
 </body>
 </html>

@@ -195,3 +195,33 @@ Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-title
   d.events.sort((a,b)=>(a.date+(a.time||'99')).localeCompare(b.date+(b.time||'99')));
   DATA=d;SHORT=st;ABOUT=ab;document.getElementById('updated').textContent=updatedText(d);renderCalendar()})
 .catch(()=>{app.innerHTML=`<p class="empty">${T('Could not load shows. Please refresh.','ההופעות לא נטענו. נסו לרענן.')}</p>`});
+
+// ---- "Add artist/venue": a visitor tags an Instagram account; sent the way Muse set it up, plus whether it is an artist or a venue
+{
+  const box=document.getElementById('addBox'),form=document.getElementById('addForm'),input=document.getElementById('addHandle'),msg=document.getElementById('addMsg'),send=document.getElementById('addSend');
+  const say=(text,kind='')=>{msg.textContent=text;msg.className=`add-msg ${kind}`};
+  // Accepts name, @name or a pasted profile link; returns '' when it is not a possible Instagram name
+  const handleOf=s=>{
+    s=s.trim().replace(/^(https?:\/\/)?(www\.|m\.)?instagram\.com\//i,'').replace(/^@+/,'').replace(/[/?#].*$/,'').toLowerCase();
+    return/^(?!.*\.\.)(?!\.)[a-z0-9._]{1,30}(?<!\.)$/.test(s)&&!['p','reel','reels','stories','explore'].includes(s)?s:'';
+  };
+  document.getElementById('addOpen').onclick=()=>{say('');box.showModal();input.focus()};
+  document.getElementById('addClose').onclick=()=>box.close();
+  box.addEventListener('mousedown',e=>{if(e.target===box)box.close()}); // a click outside the form
+  input.oninput=()=>{input.removeAttribute('aria-invalid');say('')};
+  form.onsubmit=async e=>{
+    e.preventDefault();
+    if(send.disabled)return;
+    const handle=handleOf(input.value),kind=form.elements.kind.value;
+    if(!handle){input.setAttribute('aria-invalid','true');say(T('Enter an Instagram handle, like @name.','צריך להזין שם משתמש באינסטגרם, למשל name@.'),'bad');input.focus();return}
+    send.disabled=true;say(T('Sending…','שולח…'));
+    try{
+      const r=await fetch('https://formsubmit.co/ajax/elclingman@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+        body:JSON.stringify({_subject:'jazzinisrael tag',handle:`@${handle}`,type:kind})});
+      const answer=await r.json();
+      if(!r.ok||String(answer.success)!=='true')throw new Error(answer.message); // the service answers 200 even when it refuses
+      form.reset();say(T(`Thanks! We got @${handle}.`,`תודה! קיבלנו את \u2066@${handle}\u2069.`),'good');
+    }catch{say(T('That didn’t send. Please try again.','השליחה נכשלה. נסו שוב.'),'bad')}
+    send.disabled=false;
+  };
+}
