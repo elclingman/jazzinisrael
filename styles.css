@@ -322,3 +322,17 @@ footer .credit{font:inherit}
   [dir=rtl][data-look=fade] .faces{-webkit-mask:linear-gradient(90deg,#000 68%,transparent);mask:linear-gradient(90deg,#000 68%,transparent)}
 }
 [dir=rtl] .now-show b{text-align:right}
+
+/* Sold out: the city color fades toward the page, with a dark tag; the ticket button becomes a plain label.
+   Last tickets: the card keeps its full color and gets a light tag */
+.under{display:flex;align-items:center;gap:8px;margin-top:3px}
+.under .place{min-width:0;margin:0}
+.stock{flex:none;padding:2px 9px;border-radius:999px;font:500 13.5px/1.35 var(--sans);white-space:nowrap}
+.is-sold .stock{background:var(--navy);color:var(--paper)}
+.is-low .stock{background:var(--paper);color:var(--navy)}
+.is-sold{color:var(--navy)}
+.is-sold.card-jerusalem{background:#efd4a5}
+.is-sold.card-tel-aviv{background:#bccbc4}
+.is-sold.card-rest{background:#f3c5b1}
+.is-sold .poster img{filter:grayscale(.75);opacity:.85}
+.btn.gone,.btn.gone:hover{background:none;color:inherit;border:1.5px dashed currentColor;cursor:default}

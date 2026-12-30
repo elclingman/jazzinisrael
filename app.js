@@ -93,18 +93,22 @@ function shortTitle(e){
   return t||e.title;
 }
 const priceHe=p=>p.replace(/^free/i,'חינם').replace(/^from\s*/i,'החל מ-').replace(/^on sale soon$/i,'בקרוב במכירה').replace(/^sold out$/i,'אזלו הכרטיסים').replace(/\bNIS\b/,'₪').replace('door','בכניסה').replace('with drink','עם משקה').replace('Digitell','דיגיתל').replace(/₪\s*([\d–-]+)/,'$1 ₪').replace(/^~/,'בערך ');
+// status from the scan: "sold_out", "low" or nothing. A price that only says "sold out" counts too
+const soldOut=e=>e.status==='sold_out'||/^sold[ -]?out$/i.test(String(e.price??'').trim());
+const lowLeft=e=>!soldOut(e)&&e.status==='low';
 function card(e){
+  const sold=soldOut(e),low=lowLeft(e),stock=sold?T('Sold out','אזלו הכרטיסים'):low?T('Last tickets','כרטיסים אחרונים'):'';
   const m=musByName()[e.musician],en=shortTitle(e),name=HE?HEB.names[en]||e.titleHe||en:en;
   const cc=cityClass(e.city);
-  const go=[e.ticketUrl?`<a class="btn"${tab(e.ticketUrl)} rel="noopener" href="${link(e.ticketUrl)}">${T('Tickets &amp; details','כרטיסים ופרטים')}</a>`:'',
-    e.postUrl&&e.postUrl!==e.ticketUrl?`<a class="btn"${tab(e.postUrl)} rel="noopener" href="${link(e.postUrl)}">${/instagram\.com/.test(e.postUrl)?T('See the post on Instagram','לפוסט באינסטגרם'):T('Event page','לעמוד האירוע')}</a>`:''].join('');
+  const go=[sold?`<span class="btn gone">${stock}</span>`:e.ticketUrl?`<a class="btn"${tab(e.ticketUrl)} rel="noopener" href="${link(e.ticketUrl)}">${T('Tickets &amp; details','כרטיסים ופרטים')}</a>`:'',
+    e.postUrl&&(sold||e.postUrl!==e.ticketUrl)?`<a class="btn"${tab(e.postUrl)} rel="noopener" href="${link(e.postUrl)}">${/instagram\.com/.test(e.postUrl)?T('See the post on Instagram','לפוסט באינסטגרם'):T('Event page','לעמוד האירוע')}</a>`:''].join('');
   const venue=pub(e.venue)||'Venue TBC',price=pub(e.price).replace(/\s*\([^)]*(known|verify)[^)]*\)/i,'').replace(/^free$/i,'Free'),note=publicNote(e.notes),notes=HE&&HEB.notes[note]||note,own=aboutOf(e),about=HE&&(HEB.about[own]||e.aboutHe)||own;
   const place=HE&&HEB.venues[venueName(e)]?whereLine(e):!pub(e.venue)?whereLine(e):e.city&&!venue.toLowerCase().includes(e.city.toLowerCase())?`${venue}, ${ct(e.city)}`:venue;
   const info=[notes,e.category==='sacred'?T('Sacred & Jewish music','מוזיקה יהודית ופיוט'):''].filter(Boolean).map(t=>`<p dir="auto">${esc(t)}</p>`).join('');
   const row=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
-  return`<details class="card card-${cc}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||T('TBC','יפורסם'))}</span>
-  <span class="what"><h3 dir="auto">${esc(name)}</h3><span class="place" dir="auto">${esc(whereLine(e))}</span></span><span class="more"><span class="more-label">${T('More info','פרטים')}</span><span class="plus" aria-hidden="true"></span></span></summary>
-  <dl class="info">${e.image&&/^https:/.test(e.image)&&!ABOUT.noPoster?.includes(e.title)?`<div class="poster"><img src="${esc(e.image)}" alt="${T('Poster for','כרזה של')} ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}${about?`<div class="about"><dt>${T('About','תיאור')}</dt><dd dir="auto">${esc(about)}</dd></div>`:''}${!HE&&name!==e.title?row('Show',`<span dir="auto">${esc(e.title.replace(/;?[^;()]*per listings/i,''))}</span>`):''}${row(T('Venue','מקום'),esc(place))}${row(T('Info','מידע'),info)}${row(T('Cost','מחיר'),esc(HE?priceHe(price):price)||T('Not listed','לא פורסם'))}${row(T('Listen','האזנה'),listenBtn(m))}${row(T('Links','קישורים'),go||T('No link yet, check with the venue','עוד אין קישור, כדאי לבדוק מול המקום'))}</dl></details>`;
+  return`<details class="card card-${cc}${sold?' is-sold':low?' is-low':''}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||T('TBC','יפורסם'))}</span>
+  <span class="what"><h3 dir="auto">${esc(name)}</h3>${stock?`<span class="under"><span class="stock">${stock}</span>`:''}<span class="place" dir="auto">${esc(whereLine(e))}</span>${stock?'</span>':''}</span><span class="more"><span class="more-label">${T('More info','פרטים')}</span><span class="plus" aria-hidden="true"></span></span></summary>
+  <dl class="info">${e.image&&/^https:/.test(e.image)&&!ABOUT.noPoster?.includes(e.title)?`<div class="poster"><img src="${esc(e.image)}" alt="${T('Poster for','כרזה של')} ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}${about?`<div class="about"><dt>${T('About','תיאור')}</dt><dd dir="auto">${esc(about)}</dd></div>`:''}${!HE&&name!==e.title?row('Show',`<span dir="auto">${esc(e.title.replace(/;?[^;()]*per listings/i,''))}</span>`):''}${row(T('Venue','מקום'),esc(place))}${row(T('Info','מידע'),info)}${sold&&/^(sold[ -]?out)?$/i.test(price)?'':row(T('Cost','מחיר'),esc(HE?priceHe(price):price)||T('Not listed','לא פורסם'))}${row(T('Listen','האזנה'),listenBtn(m))}${row(T('Links','קישורים'),go||T('No link yet, check with the venue','עוד אין קישור, כדאי לבדוק מול המקום'))}</dl></details>`;
 }
 const inPlace=e=>loc==='all'||(loc==='rest'?!['Jerusalem','Tel Aviv'].includes(e.city):e.city===loc);
 // Shows that match what is chosen; a menu leaves out its own choice, so it only offers names that have shows

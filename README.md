@@ -42,6 +42,7 @@ from its 8-hour Instagram scan, commits, and Cloudflare auto-deploys in ~1 minut
    (schema: events[] {date,time,title,musician,venue,city,category jazz|sacred,
    price,postUrl,ticketUrl,notes}; musicians[] {name,category,spotify,youtube}).
    Only verified https links; never guess a Spotify/YouTube URL.
+   - `status` on each show, from its ticket page and the artist's and venue's Instagram: `"sold_out"`, `"low"` (last tickets) or `""`. The site draws the badge, fades a sold-out card and replaces its ticket button. Keep the ticket link and the price as they are, and set it back to `""` if tickets return.
 2. `node scripts/update-events.mjs` — validates, dedupes, drops past shows,
    stamps `updated` and `updatedAt` (the time shown at the top of the page). Do not commit if it fails.
    Run it on every scan, even when nothing changed, so visitors see when the shows were last checked.
