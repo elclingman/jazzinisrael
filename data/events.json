@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T12:14:52.740Z",
+  "updatedAt": "2026-12-30T16:10:32.610Z",
   "events": [
     {
       "date": "2026-12-30",
@@ -468,7 +468,8 @@
       "about": "The Blackbirds play a New Year’s Eve show with guest singer Diana Golbi.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6adf9cf7a7b12378167504.jfif",
       "titleHe": "Blackbirds עם Diana Golbi",
-      "aboutHe": "Blackbirds בהופעת ערב השנה החדשה עם הזמרת האורחת Diana Golbi."
+      "aboutHe": "Blackbirds בהופעת ערב השנה החדשה עם הזמרת האורחת Diana Golbi.",
+      "status": "sold_out"
     },
     {
       "date": "2027-01-01",
@@ -558,7 +559,8 @@
       "about": "The Felder Big Band plays the songs of Frank Sinatra in big-band arrangements.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6ade5bb2a1a62420440701.png",
       "titleHe": "הביג בנד של פלדר — סינטרה",
-      "aboutHe": "הביג בנד של פלדר מנגן את שיריו של פרנק סינטרה בעיבודים לביג בנד."
+      "aboutHe": "הביג בנד של פלדר מנגן את שיריו של פרנק סינטרה בעיבודים לביג בנד.",
+      "status": "sold_out"
     },
     {
       "date": "2027-01-02",
