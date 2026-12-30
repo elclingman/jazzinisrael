@@ -80,7 +80,7 @@ slide clearly matches, leave `image` empty. `noPoster` in `data/about.json` list
 `venues`, `cities`, `notes`, and `about` (English about line -> Hebrew). Anything missing shows in English.
 For a new show the scan can add `titleHe` (short name, only as the artist or venue spells it) and `aboutHe` to the event itself.
 
-## Tag form
+## Add a venue or artist (off for now)
 
-"@ Add a venue or artist" (top right; `tag.js`, dialog in `index.html`) emails the Instagram name to the curator through FormSubmit, subject
-`jazzinisrael tag: @name`. Nothing is added to the scan by itself: the scan has to read those emails. Keep its look in `styles.css`.
+The form is saved on the branch `add-form` (`tag.js`, the dialog in `index.html`, styles at the end of `styles.css`). It comes back
+once a Cloudflare address can receive the names; in `tag.js`, replace the FormSubmit address with that one.
