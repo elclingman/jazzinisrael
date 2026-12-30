@@ -229,10 +229,11 @@ html:not([lang=he]) .lang a[lang=en],[lang=he] .lang a[lang=he]{color:var(--acce
 .browse-toggle span{padding:6px 0} /* room for the underline */
 .browse+main{margin-top:-14px}
 
-/* Tag an artist or venue: button beside the languages, link in the footer, one dialog */
+/* Tag an artist or venue: button at the top right, link in the footer, one dialog */
 .lang{align-items:center;flex-wrap:wrap}
-.tag-open{min-height:40px;margin-inline-start:12px;padding:0 16px;border:1.5px solid var(--accent);border-radius:20px;background:#161a25b3;color:var(--accent);font:500 16px/1.2 var(--sans);cursor:pointer}
-.tag-open:hover{background:var(--accent);color:var(--navy)}
+.tag-open{display:flex;align-items:center;gap:6px;flex:none;min-height:44px;padding:0;border:0;background:none;color:var(--accent);font:500 16px/1.2 var(--sans);white-space:nowrap;cursor:pointer}
+.tag-open b{font-weight:600;font-size:1.2em}
+.tag-open:hover span{text-decoration:underline;text-underline-offset:4px}
 .tag-link{min-height:44px;padding:0;border:0;background:none;color:var(--accent);font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .tag{width:min(440px,calc(100% - 32px));padding:30px 26px 22px;border:0;border-top:6px solid var(--accent);border-radius:14px;background:var(--paper);color:var(--navy);box-shadow:0 20px 60px #0008}
 .tag::backdrop{background:#161a25b8}
@@ -251,4 +252,6 @@ html:not([lang=he]) .lang a[lang=en],[lang=he] .lang a[lang=he]{color:var(--acce
 .tag-close::before,.tag-close::after{content:"";position:absolute;left:13px;top:21px;width:18px;height:2.5px;background:var(--navy);transform:rotate(45deg)}
 .tag-close::after{transform:rotate(-45deg)}
 [dir=rtl] .tag h2{margin:0 0 10px 36px;letter-spacing:-.01em}
-@media(max-width:350px){.tag-open{margin-inline-start:12px;padding:0 10px;font-size:14px}}
+@media(max-width:760px){.tag-open{font-size:15px}}
+@media(max-width:350px){.bar{gap:8px}.tag-open{gap:3px;font-size:13px}}
+footer .credit{font:inherit}

@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261230a">
+<link rel="stylesheet" href="styles.css?v=20261230b">
 </head>
 <body>
 <script>/* language: ?lang=he or ?lang=en, then the last choice, then English */
@@ -23,15 +23,14 @@
 if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rtl'}}</script>
 <header class="bar">
   <a class="logo" href="#top" aria-label="jazzinisrael, home">jazz<span>in</span>israel<span>.</span></a>
-  <p class="credit"><span data-he="אוצר:">curated by</span> <a href="https://www.instagram.com/elclingman/" id="ig" rel="noopener" aria-label="@elclingman on Instagram">@elclingman</a></p>
+  <button class="tag-open" type="button" data-tag><b aria-hidden="true">@</b><span data-he="הוספת מקום או אמן">Add a venue or musician</span></button>
 </header>
 <section class="hero" id="top">
   <img class="art" src="assets/jazz-art.webp" width="1179" height="1468" alt="">
   <div class="hero-copy">
     <h1 data-he="לוח הופעות&lt;br&gt;הג׳אז&lt;br&gt;של ישראל">Israel’s<br>live jazz<br>calendar</h1>
     <p class="lede" data-he="קיסות בתל אביב, פיוטים בירושלים, פסטיבלים במדבר.">Kissas in Tel Aviv, piyutim in Jerusalem, festivals in the desert.</p>
-    <p class="lang" role="group" aria-label="Language"><a href="?lang=en" lang="en" hreflang="en">English</a><a href="?lang=he" lang="he" hreflang="he">עברית</a>
-      <button class="tag-open" type="button" data-tag data-he="תיוג אמן או מקום">Tag an artist or venue</button></p>
+    <p class="lang" role="group" aria-label="Language"><a href="?lang=en" lang="en" hreflang="en">English</a><a href="?lang=he" lang="he" hreflang="he">עברית</a></p>
   </div>
 </section>
 <nav class="controls" id="shows" aria-label="Filters">
@@ -56,12 +55,13 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
 <footer>
   <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
   <p data-he="הופעות ממקומות וממוזיקאים בכל הארץ. כדאי תמיד לבדוק את הפוסט או את קישור הכרטיסים לפני שיוצאים.">Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
-  <p><button class="tag-link" type="button" data-tag data-he="חסר לכם מישהו? תייגו אותו.">Missing someone? Tag them.</button></p>
+  <p><button class="tag-link" type="button" data-tag data-he="הוספת מקום או אמן">Add a venue or musician</button></p>
+  <p class="credit"><span data-he="אוצר:">curated by</span> <a href="https://www.instagram.com/elclingman/" id="ig" rel="noopener" aria-label="@elclingman on Instagram">@elclingman</a></p>
 </footer>
 <dialog class="tag" id="tagDialog" aria-labelledby="tagTitle">
   <button class="tag-close" type="button" aria-label="Close" data-he-label="סגירה"></button>
-  <h2 id="tagTitle" data-he="מי חסר לנו?">Who are we missing?</h2>
-  <p data-he="תייגו מוזיקאי, הרכב או מקום באינסטגרם, ונחפש את ההופעות שלהם.">Tag a musician, band or venue on Instagram and we’ll look for their shows.</p>
+  <h2 id="tagTitle" data-he="הוספת מקום או אמן">Add a venue or musician</h2>
+  <p data-he="כתבו את השם שלהם באינסטגרם, ונחפש את ההופעות.">Give us their Instagram name and we’ll look for their shows.</p>
   <form id="tagForm" novalidate>
     <label class="tag-field"><span aria-hidden="true">@</span><input id="tagHandle" name="handle" placeholder="name" aria-label="Instagram name" data-he-label="שם באינסטגרם" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="120"></label>
     <input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="tag-honey">
@@ -69,8 +69,8 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
   </form>
   <p class="tag-msg" id="tagMsg" role="status"></p>
 </dialog>
-<script src="app.js?v=20261230a"></script>
+<script src="app.js?v=20261230b"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
-<script src="tag.js?v=20261230a"></script>
+<script src="tag.js?v=20261230b"></script>
 </body>
 </html>
