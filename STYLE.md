@@ -129,7 +129,7 @@ python3 social/make_post.py tag
 
 `EVENT_ID` is `events[].id` in `data/events.json`. The script reads names, corrections, hidden posters and Hebrew from `data/` exactly
 as the site does, and it never changes those files. **Use the script; don't redraw the posts by hand or with an image generator.**
-Examples of every template are in `social/examples`.
+Examples of every template are in `social/examples`; `social/index.html` shows them all on one page.
 
 ## Canvas
 

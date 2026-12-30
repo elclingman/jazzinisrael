@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Instagram post drafts</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../styles.css">
+<style>
+main{padding-top:8px}h1{margin:26px 0 14px;font-size:clamp(40px,7vw,64px)}
+.set{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:8px;padding:12px 0;background:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:26px 18px;align-items:start;margin-top:8px}
+figure{margin:0}img{display:block;width:100%;height:auto;outline:1px solid #161a2526}figcaption{margin-top:8px;font-size:16px}b{font-weight:600}
+</style></head><body><main><h1>Post drafts</h1>
+<div class="set" role="group" aria-label="Version"><button class="pill active" data-z="4x5" aria-pressed="true">Tall</button><button class="pill" data-z="1x1" aria-pressed="false">Square</button><button class="pill active" data-l="" aria-pressed="true">English</button><button class="pill" data-l="-he" aria-pressed="false">עברית</button></div>
+<div class="grid"><figure><img data-n="artist-picture" src="examples/artist-picture-4x5.png" alt="Artist, with a picture" width="1080" height="1350"><figcaption><b>1. Artist, with a picture</b> The gray box stands in for the real poster, always shown whole.</figcaption></figure><figure><img data-n="artist-no-picture" src="examples/artist-no-picture-4x5.png" alt="Artist, no picture" width="1080" height="1350"><figcaption><b>2. Artist, no picture</b></figcaption></figure><figure><img data-n="venue" src="examples/venue-4x5.png" alt="Venue spotlight" width="1080" height="1350" loading=lazy><figcaption><b>3. Venue spotlight</b></figcaption></figure><figure><img data-n="tonight" src="examples/tonight-4x5.png" alt="Tonight" width="1080" height="1350" loading=lazy><figcaption><b>4. Tonight</b></figcaption></figure><figure><img data-n="weekend" src="examples/weekend-4x5.png" alt="This weekend" width="1080" height="1350" loading=lazy><figcaption><b>5. This weekend</b></figcaption></figure><figure><img data-n="sacred" src="examples/sacred-4x5.png" alt="Sacred and piyut" width="1080" height="1350" loading=lazy><figcaption><b>6. Sacred and piyut</b></figcaption></figure><figure><img data-n="listen" src="examples/listen-4x5.png" alt="Listen" width="1080" height="1350" loading=lazy><figcaption><b>7. Listen</b></figcaption></figure><figure><img data-n="tag" src="examples/tag-4x5.png" alt="Tag us" width="1080" height="1350" loading=lazy><figcaption><b>8. Tag us</b></figcaption></figure></div></main>
+<script>let z='4x5',l='';const B=[...document.querySelectorAll('.set button')];
+B.forEach(b=>b.onclick=()=>{if('z'in b.dataset)z=b.dataset.z;else l=b.dataset.l;
+B.forEach(x=>{const on='z'in x.dataset?x.dataset.z===z:x.dataset.l===l;x.classList.toggle('active',on);x.setAttribute('aria-pressed',on)});
+document.querySelectorAll('img').forEach(i=>{i.height=z==='4x5'?1350:1080;i.src=`examples/${i.dataset.n}-${z}${l}.png`})})</script></body></html>
