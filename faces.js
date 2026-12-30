@@ -24,8 +24,10 @@ function fit(f){
 const load=f=>f.ready??=new Promise(ok=>{
   f.img=new Image();f.img.alt='';f.img.referrerPolicy='no-referrer';
   f.img.onload=()=>{f.el=document.createElement('div');f.el.className='face';f.el.append(f.img);box.append(f.el);fit(f);ok(true)};
-  f.img.onerror=()=>ok(false);setTimeout(()=>{if(!f.el){f.img.onload=null;ok(false)}},6000); // one stuck picture must not hold up the rest
-  f.img.src=`https://www.instagram.com/p/${f.post}/media/?size=l`;
+  let again=true;const src=`https://www.instagram.com/p/${f.post}/media/?size=l`;
+  f.img.onerror=()=>{if(again){again=false;setTimeout(()=>f.img.src=src+'&again=1',700)}else ok(false)}; // Instagram sometimes refuses the first time
+  setTimeout(()=>{if(!f.el){f.img.onload=null;ok(false)}},6000); // one stuck picture must not hold up the rest
+  f.img.src=src;
 });
 async function go(){
   clearTimeout(timer);
