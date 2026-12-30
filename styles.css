@@ -309,7 +309,7 @@ footer .credit{font:inherit}
 .faces{cursor:pointer}
 .now-show{padding-inline-end:18px}
 .now-pause:not(:focus-visible){position:absolute;width:1px;height:1px;min-height:0;overflow:hidden;clip-path:inset(50%)}
-/* Wide screens, two drafts to choose from: ?look=diagonal and ?look=fade */
+/* Wide screens, the photo leans in on a diagonal; ?look=fade shows a soft edge instead */
 @media(min-width:761px){
   [data-look] .hero{min-height:min(max(600px,43vw),calc(100svh - 110px))}
   [data-look] .hero-copy{width:46%}
@@ -319,3 +319,4 @@ footer .credit{font:inherit}
   [data-look=fade] .faces{-webkit-mask:linear-gradient(270deg,#000 68%,transparent);mask:linear-gradient(270deg,#000 68%,transparent)}
   [dir=rtl][data-look=fade] .faces{-webkit-mask:linear-gradient(90deg,#000 68%,transparent);mask:linear-gradient(90deg,#000 68%,transparent)}
 }
+[dir=rtl] .now-show b{text-align:right}
