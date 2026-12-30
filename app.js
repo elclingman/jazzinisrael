@@ -193,5 +193,5 @@ Promise.all([fetch('data/events.json').then(r=>r.json()),fetch('data/short-title
   // data/fixes.json: corrections by "date|title" that a new scan can't undo
   for(const e of d.events)Object.assign(e,fx[`${e.date}|${e.title}`]);
   d.events.sort((a,b)=>(a.date+(a.time||'99')).localeCompare(b.date+(b.time||'99')));
-  DATA=d;SHORT=st;ABOUT=ab;document.getElementById('updated').textContent=updatedText(d);renderCalendar()})
+  DATA=d;SHORT=st;ABOUT=ab;document.getElementById('updated').textContent=updatedText(d);renderCalendar();document.dispatchEvent(new Event('shows'))})
 .catch(()=>{app.innerHTML=`<p class="empty">${T('Could not load shows. Please refresh.','ההופעות לא נטענו. נסו לרענן.')}</p>`});
