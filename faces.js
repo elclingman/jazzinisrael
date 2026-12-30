@@ -29,7 +29,8 @@ function fit(f){
 const load=f=>f.ready??=new Promise(ok=>{
   f.img=new Image();f.img.alt='';f.img.referrerPolicy='no-referrer';
   f.img.onload=()=>{f.el=document.createElement('div');f.el.className='face';f.el.append(f.img);box.append(f.el);fit(f);ok(true)};
-  f.img.onerror=()=>ok(false);f.img.src=f.e.image;
+  f.img.onerror=()=>ok(false);setTimeout(()=>{if(!f.el){f.img.onload=null;ok(false)}},6000); // one stuck picture must not hold up the rest
+  f.img.src=f.e.image;
 });
 async function go(){
   clearTimeout(timer);
@@ -60,7 +61,7 @@ pause.onclick=()=>{setStill(!still);still?clearTimeout(timer):go()};
 setStill(still);
 new ResizeObserver(()=>list.forEach(f=>f.el&&fit(f))).observe(box);
 document.addEventListener('visibilitychange',()=>{clearTimeout(timer);if(!document.hidden&&!still&&at>=0)timer=setTimeout(go,3000)});
-document.addEventListener('shows',()=>{
+function start(){
   for(const [m,part,keep,by,byHe] of FACES){
     const e=DATA.events.find(e=>e.date>=today()&&e.musician===m&&/^https:/.test(e.image||''));
     if(e)list.push({e,part,keep,by:HE?byHe:by,name:actName(e)});
@@ -69,5 +70,7 @@ document.addEventListener('shows',()=>{
   if(p!==null)setStill(true); // ?face=3 opens on one picture and stays there
   at=(p!==null?+p:Math.floor(Math.random()*list.length))-1; // a different one first on each visit
   go();
-});
+}
+// The shows may already be in by the time this file loads
+if(DATA.events.length)start();else document.addEventListener('shows',start,{once:true});
 }
