@@ -1,6 +1,7 @@
 # jazzinisrael. Instagram style guide
 
 For Muse. Look at the picture first: [`social/look/grid.jpg`](social/look/grid.jpg). The letters below match it.
+With every example, font and color shown: [`social/look/style-guide.pdf`](social/look/style-guide.pdf). Each example on its own: `social/look/A.jpg` to `I.jpg`.
 
 **The idea:** a wall of gig posters, each by a different hand. No template. Every post gets its own style, lettering and picture. A small set of colors, a little paper grain and our small name hold it together.
 
