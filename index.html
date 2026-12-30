@@ -20,7 +20,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261230i">
+<link rel="stylesheet" href="styles.css?v=20261230l">
 </head>
 <body>
 <script>/* language: ?lang=he or ?lang=en, then the last choice, then English */
@@ -31,12 +31,13 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
   <button class="tag-open" type="button" data-tag><b aria-hidden="true">@</b><span data-he="הוספת מקום או אמן">Add a venue or artist</span></button>
 </header>
 <section class="hero" id="top">
-  <img class="art" src="assets/jazz-art.webp" width="1179" height="1468" alt="">
+  <div class="faces" id="faces" aria-hidden="true"></div>
   <div class="hero-copy">
     <h1 data-he="לוח הופעות&lt;br&gt;הג׳אז&lt;br&gt;של ישראל">Israel’s<br>live jazz<br>calendar</h1>
     <p class="lede" data-he="קיסות בתל אביב, פיוטים בירושלים, פסטיבלים במדבר…">Kissas in Tel Aviv, piyutim in Jerusalem, festivals in the desert…</p>
     <p class="lang" role="group" aria-label="Language"><a href="?lang=en" lang="en" hreflang="en">English</a><a href="?lang=he" lang="he" hreflang="he">עברית</a></p>
   </div>
+  <div class="now" id="now" hidden><button class="now-show" type="button"></button><button class="now-pause" type="button"></button></div>
 </section>
 <nav class="controls" id="shows" aria-label="Filters">
   <div class="row loc-row" id="locRow" role="group" aria-label="Show shows in" data-he-label="הצגת הופעות ב">
@@ -80,8 +81,9 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
     <button type="button" class="tag-back" data-close data-he="חזרה ללוח">Back to the calendar</button>
   </div>
 </dialog>
-<script src="app.js?v=20261230i"></script>
-<script src="tag.js?v=20261230i"></script>
+<script src="app.js?v=20261230l"></script>
+<script src="faces.js?v=20261230l"></script>
+<script src="tag.js?v=20261230l"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
 </body>
 </html>
