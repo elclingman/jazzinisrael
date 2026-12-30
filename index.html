@@ -71,8 +71,8 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
 const b=document.getElementById('tagBtn'),f=document.getElementById('tagForm');
 b.onclick=()=>f.hidden=!f.hidden;
 f.onsubmit=async e=>{e.preventDefault();const h=document.getElementById('tagHandle').value.trim(),m=document.getElementById('tagMsg');m.textContent='Sending…';
-try{const r=await fetch('https://formsubmit.co/ajax/elclingman@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'jazzinisrael tag submission',handle:h})});
-m.textContent=r.ok?'Thanks! We will check and add them.':'Could not send — try again.';if(r.ok)f.reset();}
+try{const r=await fetch('https://formsubmit.co/ajax/elclingman@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'jazzinisrael tag',handle:h})});
+m.textContent=r.ok?'Added to the scan. Thanks!':'Could not send — try again.';if(r.ok)f.reset();}
 catch{m.textContent='Could not send — try again.'}};
 </script>
 </body>
