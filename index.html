@@ -58,5 +58,22 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
 </footer>
 <script src="app.js?v=20261229w"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
+<div id="tagChat" style="position:fixed;top:14px;right:14px;z-index:999;font-family:inherit">
+<button id="tagBtn" aria-label="Tag an artist or venue" style="background:#111827;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25)">+ Tag @</button>
+<form id="tagForm" hidden style="margin-top:8px;background:#fff;color:#111;border-radius:16px;padding:14px;width:260px;box-shadow:0 8px 30px rgba(0,0,0,.25)">
+<p style="margin:0 0 8px;font-weight:700">Missing someone?</p>
+<p style="margin:0 0 10px;font-size:14px">Tag an artist or venue Instagram and we'll add them to the scan.</p>
+<input id="tagHandle" required placeholder="@handle" style="width:100%;box-sizing:border-box;padding:10px;border:1px solid #ccc;border-radius:10px;margin-bottom:8px">
+<button style="width:100%;background:#111827;color:#fff;border:0;border-radius:10px;padding:10px;font-weight:700;cursor:pointer">Add to scan</button>
+<p id="tagMsg" style="margin:8px 0 0;font-size:13px"></p>
+</form></div>
+<script>
+const b=document.getElementById('tagBtn'),f=document.getElementById('tagForm');
+b.onclick=()=>f.hidden=!f.hidden;
+f.onsubmit=async e=>{e.preventDefault();const h=document.getElementById('tagHandle').value.trim(),m=document.getElementById('tagMsg');m.textContent='Sending…';
+try{const r=await fetch('https://formsubmit.co/ajax/elclingman@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'jazzinisrael tag submission',handle:h})});
+m.textContent=r.ok?'Thanks! We will check and add them.':'Could not send — try again.';if(r.ok)f.reset();}
+catch{m.textContent='Could not send — try again.'}};
+</script>
 </body>
 </html>
