@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T04:13:29.264Z",
+  "updatedAt": "2026-12-30T05:58:12.076Z",
   "events": [
     {
       "date": "2026-12-30",
@@ -91,6 +91,24 @@
       "titleHe": "",
       "image": "",
       "id": "a41994aa7898"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:00",
+      "title": "Erev Lo Barur — Shai Netzer",
+      "musician": "Shai Netzer",
+      "price": "",
+      "notes": "Weekly Wednesday night; lineup in weekly schedule post",
+      "about": "Shai Netzer's weekly Wednesday at Fermata in Jaffa: boutique sets, original material and live music in an intimate room.",
+      "titleHe": "ערב לא ברור — שי נצר",
+      "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "id": "279fbece7faf"
     },
     {
       "date": "2026-12-30",
@@ -400,6 +418,24 @@
     },
     {
       "date": "2026-12-31",
+      "time": "21:00",
+      "title": "Fermata Jam — New Year's Eve",
+      "musician": "Fermata Jam",
+      "price": "Free",
+      "notes": "Jam night; weekly schedule lists evenings from 19:00 — check post",
+      "about": "A New Year's Eve open jam at Fermata, the live-music studio in Jaffa's flea market.",
+      "titleHe": "ג'אם בפרמטה — ערב השנה החדשה",
+      "aboutHe": "ג'אם פתוח לערב השנה החדשה בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "id": "e5768c8c6afe"
+    },
+    {
+      "date": "2026-12-31",
       "time": "22:00",
       "title": "Black Florentin Silvester street party (Hoodna Bar, Abarbanel 13)",
       "venue": "",
@@ -541,6 +577,24 @@
       "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958335476_18420504982091547_6350508468345910113_n.heic?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ut3bMJjO7-sQ7kNvwGvZxmh&_nc_oc=Adr2lhtkc5KL4EnY56oRJ9nmLXbhhX6QxivLxXMOD7bip-4eI6rz8R7GtDyTBn-czEc4RLngD8KMHVu-mSCbF3n_&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=NtfsES0BbeFziQdBjrpYvw&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaV4Iup6yH7JdVc2cqn9CEp8uUk2XPhe0gnCdObGfVw6A&oe=6B39B420",
       "titleHe": "ג׳אז על הקצה – יום 6",
       "aboutHe": "פסטיבל ג׳אז מדברי במצפה רמון הבנוי סביב באך, עם קונצרטים, כיתות אמן וג׳אמים לתוך הלילה ברחבי העיירה."
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:00",
+      "title": "Fermata Weekend Jam",
+      "musician": "Fermata Jam",
+      "price": "",
+      "notes": "Weekly schedule Dec 27–Jan 2; lineup in post",
+      "about": "Weekend jam at Fermata in Jaffa, part of the venue's nightly live-music week.",
+      "titleHe": "ג'אם סוף שבוע בפרמטה",
+      "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "id": "a33f072b4598"
     },
     {
       "date": "2027-01-02",
@@ -705,6 +759,24 @@
       "aboutHe": "Eran Weitz בהופעת ג'אז חיה."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-03",
+      "time": "19:00",
+      "title": "Fermata Jazz Jam",
+      "musician": "Fermata Jam",
+      "about": "Sunday jazz jam at Fermata in Jaffa, opening the venue's live-music week.",
+      "titleHe": "ג'אם ג'אז בפרמטה",
+      "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
+      "id": "a6464e5bb36f"
+    },
+    {
       "date": "2027-01-03",
       "time": "20:00",
       "title": "Adam Ben Amitay & Friends + Open Stage",
@@ -775,6 +847,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b1ad0293d29f873713962.png",
       "titleHe": "Israel Jazz Orchestra",
       "aboutHe": "תזמורת הג'אז הלאומית של ישראל מנגנת ביג־בנד ג'אז ב־Shablul."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-04",
+      "time": "19:00",
+      "title": "Tarbut Yom B — Fermata",
+      "musician": "Tarbut Yom B",
+      "about": "Monday culture night at Fermata in Jaffa, with live music and community sets.",
+      "titleHe": "תרבות יום ב׳ — פרמטה",
+      "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
+      "notes": "Recurring weekly Monday; check weekly schedule post",
+      "id": "c2fda936ccb6"
     },
     {
       "date": "2027-01-04",
@@ -1101,6 +1191,24 @@
       "id": "27c84afdea57"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-06",
+      "time": "20:00",
+      "title": "Erev Lo Barur — Shai Netzer",
+      "musician": "Shai Netzer",
+      "about": "Shai Netzer's weekly Wednesday at Fermata in Jaffa: boutique sets, original material and live music in an intimate room.",
+      "titleHe": "ערב לא ברור — שי נצר",
+      "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
+      "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
+      "id": "159450e8d251"
+    },
+    {
       "date": "2027-01-06",
       "time": "20:30",
       "title": "Andalusian Orchestra + Buskila",
@@ -1371,6 +1479,24 @@
       "id": "2aa63a3b299b"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-07",
+      "time": "21:00",
+      "title": "Fermata Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekly open jam at Fermata, the live-music studio in Jaffa's flea market.",
+      "titleHe": "ג'אם בפרמטה",
+      "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
+      "notes": "Recurring weekly Thursday jam; check weekly schedule post",
+      "id": "dcd2ba54aef1"
+    },
+    {
       "date": "2027-01-08",
       "time": "13:30",
       "title": "Gali Mesika acoustic",
@@ -1441,6 +1567,24 @@
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
       "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "title": "Fermata Weekend Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekend jam at Fermata in Jaffa, part of the venue's nightly live-music week.",
+      "titleHe": "ג'אם סוף שבוע בפרמטה",
+      "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Saturday jam; check weekly schedule post",
+      "id": "e5b303b1948c"
     },
     {
       "date": "2027-01-09",
@@ -1551,6 +1695,24 @@
       "id": "f13b906caf26"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-10",
+      "time": "19:00",
+      "title": "Fermata Jazz Jam",
+      "musician": "Fermata Jam",
+      "about": "Sunday jazz jam at Fermata in Jaffa, opening the venue's live-music week.",
+      "titleHe": "ג'אם ג'אז בפרמטה",
+      "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
+      "id": "17fa968a461d"
+    },
+    {
       "date": "2027-01-10",
       "time": "20:00",
       "title": "Adam Ben Amitay & Friends + Open Stage",
@@ -1603,6 +1765,24 @@
       "titleHe": "",
       "image": "",
       "id": "4814b5944abf"
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "title": "Tarbut Yom B — Fermata",
+      "musician": "Tarbut Yom B",
+      "about": "Monday culture night at Fermata in Jaffa, with live music and community sets.",
+      "titleHe": "תרבות יום ב׳ — פרמטה",
+      "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
+      "notes": "Recurring weekly Monday; check weekly schedule post",
+      "id": "d96bbb685537"
     },
     {
       "date": "2027-01-11",
@@ -1893,6 +2073,24 @@
       "aboutHe": "שלישיית הסקסופוניסט דניאל זמיר מנגנת ג'אז יהודי, ניגונים ויצירות מקוריות."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-13",
+      "time": "20:00",
+      "title": "Erev Lo Barur — Shai Netzer",
+      "musician": "Shai Netzer",
+      "about": "Shai Netzer's weekly Wednesday at Fermata in Jaffa: boutique sets, original material and live music in an intimate room.",
+      "titleHe": "ערב לא ברור — שי נצר",
+      "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
+      "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
+      "id": "e20bc783431f"
+    },
+    {
       "date": "2027-01-13",
       "time": "20:30",
       "title": "AZÚCAR (salsa)",
@@ -2073,6 +2271,24 @@
       "aboutHe": "הסקסופוניסט ונגן כלי הנשיפה Gilad Ronen והגיטריסט Yoav Eshed מביאים את \"Wind & Wood\" ל־AMAMA: דיאלוג מוזיקלי בין נשימה למיתר, בין חופש…"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-14",
+      "time": "21:00",
+      "title": "Fermata Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekly open jam at Fermata, the live-music studio in Jaffa's flea market.",
+      "titleHe": "ג'אם בפרמטה",
+      "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
+      "notes": "Recurring weekly Thursday jam; check weekly schedule post",
+      "id": "6ea6fd7d22a3"
+    },
+    {
       "date": "2027-01-14",
       "time": null,
       "title": "Omer Chalamish album launch",
@@ -2161,6 +2377,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6570524bb75d8952865801.jpg",
       "titleHe": "אנה שפיץ — מחווה לסטרייסנד",
       "aboutHe": "אנה שפיץ חולקת כבוד לברברה סטרייסנד, קולה של ברודוויי."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-16",
+      "time": "19:00",
+      "title": "Fermata Weekend Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekend jam at Fermata in Jaffa, part of the venue's nightly live-music week.",
+      "titleHe": "ג'אם סוף שבוע בפרמטה",
+      "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Saturday jam; check weekly schedule post",
+      "id": "dbb53124643e"
     },
     {
       "date": "2027-01-16",
@@ -2253,6 +2487,24 @@
       "id": "5fe36c4cc595"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-17",
+      "time": "19:00",
+      "title": "Fermata Jazz Jam",
+      "musician": "Fermata Jam",
+      "about": "Sunday jazz jam at Fermata in Jaffa, opening the venue's live-music week.",
+      "titleHe": "ג'אם ג'אז בפרמטה",
+      "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
+      "id": "cf81185da8ac"
+    },
+    {
       "date": "2027-01-17",
       "time": "20:00",
       "title": "Adam Ben Amitay & Friends + Open Stage",
@@ -2305,6 +2557,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2e79e3120cf289274033.png",
       "titleHe": "Yiftah Karia Sextet (הארד בופ, מניו יורק)",
       "aboutHe": "הסקסופוניסט Yiftah Karia מביא את שישיית ההארד־בופ הניו־יורקית שלו ל־Shablul."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-18",
+      "time": "19:00",
+      "title": "Tarbut Yom B — Fermata",
+      "musician": "Tarbut Yom B",
+      "about": "Monday culture night at Fermata in Jaffa, with live music and community sets.",
+      "titleHe": "תרבות יום ב׳ — פרמטה",
+      "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
+      "notes": "Recurring weekly Monday; check weekly schedule post",
+      "id": "8001ba4b17b7"
     },
     {
       "date": "2027-01-18",
@@ -2523,6 +2793,24 @@
       "aboutHe": "הטריו של הפסנתרנית Katia Toobool מנגן בסדרת ג'אז בעוגן בנמל יפו."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-20",
+      "time": "20:00",
+      "title": "Erev Lo Barur — Shai Netzer",
+      "musician": "Shai Netzer",
+      "about": "Shai Netzer's weekly Wednesday at Fermata in Jaffa: boutique sets, original material and live music in an intimate room.",
+      "titleHe": "ערב לא ברור — שי נצר",
+      "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
+      "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
+      "id": "105cb2bc78f6"
+    },
+    {
       "date": "2027-01-20",
       "time": "20:30",
       "title": "Andalusian Orchestra + Buskila",
@@ -2721,6 +3009,24 @@
       "aboutHe": "הופעת הלהקה הראשונה של Daniel Ben Shimol — סט ג׳אז חי."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-21",
+      "time": "21:00",
+      "title": "Fermata Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekly open jam at Fermata, the live-music studio in Jaffa's flea market.",
+      "titleHe": "ג'אם בפרמטה",
+      "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
+      "notes": "Recurring weekly Thursday jam; check weekly schedule post",
+      "id": "ffabf8b61492"
+    },
+    {
       "date": "2027-01-22",
       "time": "14:00",
       "title": "Tahel Zweig band",
@@ -2755,6 +3061,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb687f8e9c8e795822705778.png",
       "titleHe": "",
       "aboutHe": "Beatles Forever מנגנים בהופעה חיה את שירי הביטלס."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-23",
+      "time": "19:00",
+      "title": "Fermata Weekend Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekend jam at Fermata in Jaffa, part of the venue's nightly live-music week.",
+      "titleHe": "ג'אם סוף שבוע בפרמטה",
+      "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Saturday jam; check weekly schedule post",
+      "id": "8f31441ab3d2"
     },
     {
       "date": "2027-01-23",
@@ -2811,6 +3135,24 @@
       "aboutHe": "Brendy Duo מופיעה בהופעת ג'אז חיה, הכניסה חופשית."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-24",
+      "time": "19:00",
+      "title": "Fermata Jazz Jam",
+      "musician": "Fermata Jam",
+      "about": "Sunday jazz jam at Fermata in Jaffa, opening the venue's live-music week.",
+      "titleHe": "ג'אם ג'אז בפרמטה",
+      "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
+      "id": "d7aeaf489a02"
+    },
+    {
       "date": "2027-01-24",
       "time": "20:00",
       "title": "Adam Ben Amitay & Friends + Open Stage",
@@ -2863,6 +3205,24 @@
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6b2d3bea64896918029304.jpg",
       "titleHe": "התזמורת האנדלוסית: ״עם הגב לקהל, הפנים למוזיקה״",
       "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל״קרוב לבית״, קלאסיקות אנדלוסיות וים־תיכוניות."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-25",
+      "time": "19:00",
+      "title": "Tarbut Yom B — Fermata",
+      "musician": "Tarbut Yom B",
+      "about": "Monday culture night at Fermata in Jaffa, with live music and community sets.",
+      "titleHe": "תרבות יום ב׳ — פרמטה",
+      "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
+      "notes": "Recurring weekly Monday; check weekly schedule post",
+      "id": "4d05194664bd"
     },
     {
       "date": "2027-01-25",
@@ -3007,6 +3367,24 @@
       "image": "",
       "titleHe": "רביעיית ניגון (ניגונים חסידיים × ג'אז עכשווי), ג'אז בעוגן",
       "aboutHe": "רביעיית ניגון שוזרת ניגונים חסידיים לתוך ג'אז עכשווי."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-27",
+      "time": "20:00",
+      "title": "Erev Lo Barur — Shai Netzer",
+      "musician": "Shai Netzer",
+      "about": "Shai Netzer's weekly Wednesday at Fermata in Jaffa: boutique sets, original material and live music in an intimate room.",
+      "titleHe": "ערב לא ברור — שי נצר",
+      "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
+      "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
+      "id": "22618d4e0210"
     },
     {
       "date": "2027-01-27",
@@ -3171,6 +3549,24 @@
       "id": "00d889995ed1"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-28",
+      "time": "21:00",
+      "title": "Fermata Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekly open jam at Fermata, the live-music studio in Jaffa's flea market.",
+      "titleHe": "ג'אם בפרמטה",
+      "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
+      "notes": "Recurring weekly Thursday jam; check weekly schedule post",
+      "id": "ebf6aefd6286"
+    },
+    {
       "date": "2027-01-28",
       "time": "22:00",
       "title": "Shai Tzabari band show",
@@ -3223,6 +3619,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b33cc62a444e577983991.png",
       "titleHe": "Keren שרה שנות השבעים (Joni Mitchell, Kate Bush, Carole King…)",
       "aboutHe": "Keren שרה את שנות השבעים, מ־Joni Mitchell ו־Kate Bush ועד Carole King."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-30",
+      "time": "19:00",
+      "title": "Fermata Weekend Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekend jam at Fermata in Jaffa, part of the venue's nightly live-music week.",
+      "titleHe": "ג'אם סוף שבוע בפרמטה",
+      "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Saturday jam; check weekly schedule post",
+      "id": "7d0ac5d9d5e2"
     },
     {
       "date": "2027-01-30",
@@ -3297,6 +3711,24 @@
       "aboutHe": "טוקי שטרן ו־Amalia Small, שני מוזיקאים הפעילים בסצנת האינדי הישראלית, נפגשים לנגן שירים של ג׳וני מיטשל."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-01-31",
+      "time": "19:00",
+      "title": "Fermata Jazz Jam",
+      "musician": "Fermata Jam",
+      "about": "Sunday jazz jam at Fermata in Jaffa, opening the venue's live-music week.",
+      "titleHe": "ג'אם ג'אז בפרמטה",
+      "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
+      "id": "1bddf0e5aa95"
+    },
+    {
       "date": "2027-01-31",
       "time": "20:00",
       "title": "Adam Ben Amitay & Friends + Open Stage",
@@ -3331,6 +3763,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b338f25d129f375930123.png",
       "titleHe": "הילה כהן אלעזר — השקת אלבום, אורח: חנן יובל",
       "aboutHe": "הילה כהן אלעזר משיקה את אלבומה עם האורח חנן יובל."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-01",
+      "time": "19:00",
+      "title": "Tarbut Yom B — Fermata",
+      "musician": "Tarbut Yom B",
+      "about": "Monday culture night at Fermata in Jaffa, with live music and community sets.",
+      "titleHe": "תרבות יום ב׳ — פרמטה",
+      "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
+      "notes": "Recurring weekly Monday; check weekly schedule post",
+      "id": "2ea4117f1c5a"
     },
     {
       "date": "2027-02-01",
@@ -3495,6 +3945,24 @@
       "aboutHe": "מעיין ליניק משלבת שורשים מזרח־תיכוניים, נאו־סול, ג׳אז ופיוט."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-03",
+      "time": "20:00",
+      "title": "Erev Lo Barur — Shai Netzer",
+      "musician": "Shai Netzer",
+      "about": "Shai Netzer's weekly Wednesday at Fermata in Jaffa: boutique sets, original material and live music in an intimate room.",
+      "titleHe": "ערב לא ברור — שי נצר",
+      "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
+      "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
+      "id": "63d1e5cbf0ba"
+    },
+    {
       "date": "2027-02-03",
       "time": "20:30",
       "title": "HaPolanim McCartney tribute",
@@ -3657,6 +4125,24 @@
       "aboutHe": "חמישיית אייל חי, בהשתתפות עומרי מור, במחווה ל־Speak No Evil של וויין שורטר."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-04",
+      "time": "21:00",
+      "title": "Fermata Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekly open jam at Fermata, the live-music studio in Jaffa's flea market.",
+      "titleHe": "ג'אם בפרמטה",
+      "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
+      "notes": "Recurring weekly Thursday jam; check weekly schedule post",
+      "id": "eca4efa8762e"
+    },
+    {
       "date": "2027-02-05",
       "time": "14:30",
       "title": "Ahrele Kaminsky hosts (Friday tradition)",
@@ -3727,6 +4213,24 @@
       "image": "https://amamajazzroom.com/share/unplugged-11177b7e46.jpg",
       "titleHe": "",
       "aboutHe": "Plaster, להקת אינדי חדשה ומתוקה, מגיעה לאממה לחגוג את החורף ואת האלבום הקרוב. ערב אינדי חדש לקראת יציאת האלבום."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-06",
+      "time": "19:00",
+      "title": "Fermata Weekend Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekend jam at Fermata in Jaffa, part of the venue's nightly live-music week.",
+      "titleHe": "ג'אם סוף שבוע בפרמטה",
+      "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Saturday jam; check weekly schedule post",
+      "id": "ea1d78118db7"
     },
     {
       "date": "2027-02-06",
@@ -3801,6 +4305,24 @@
       "aboutHe": "סט מוקדם בערב עם Eran Weitz לפני התוכנית המרכזית של הלילה."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-07",
+      "time": "19:00",
+      "title": "Fermata Jazz Jam",
+      "musician": "Fermata Jam",
+      "about": "Sunday jazz jam at Fermata in Jaffa, opening the venue's live-music week.",
+      "titleHe": "ג'אם ג'אז בפרמטה",
+      "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
+      "id": "85882df1a9e1"
+    },
+    {
       "date": "2027-02-07",
       "time": "20:00",
       "title": "Adam Ben Amitay & Friends + Open Stage",
@@ -3835,6 +4357,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b0074c288ffd982634749.jpeg",
       "titleHe": "אמה סמית",
       "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-08",
+      "time": "19:00",
+      "title": "Tarbut Yom B — Fermata",
+      "musician": "Tarbut Yom B",
+      "about": "Monday culture night at Fermata in Jaffa, with live music and community sets.",
+      "titleHe": "תרבות יום ב׳ — פרמטה",
+      "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
+      "notes": "Recurring weekly Monday; check weekly schedule post",
+      "id": "84dce69b4646"
     },
     {
       "date": "2027-02-08",
@@ -3943,6 +4483,24 @@
       "titleHe": "",
       "image": "",
       "id": "926105b0001c"
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-10",
+      "time": "20:00",
+      "title": "Erev Lo Barur — Shai Netzer",
+      "musician": "Shai Netzer",
+      "about": "Shai Netzer's weekly Wednesday at Fermata in Jaffa: boutique sets, original material and live music in an intimate room.",
+      "titleHe": "ערב לא ברור — שי נצר",
+      "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
+      "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
+      "id": "bdfb115824fc"
     },
     {
       "date": "2027-02-10",
@@ -4071,6 +4629,24 @@
       "id": "2b31318aba8f"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-11",
+      "time": "21:00",
+      "title": "Fermata Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekly open jam at Fermata, the live-music studio in Jaffa's flea market.",
+      "titleHe": "ג'אם בפרמטה",
+      "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
+      "notes": "Recurring weekly Thursday jam; check weekly schedule post",
+      "id": "5ceebf0049d2"
+    },
+    {
       "date": "2027-02-11",
       "time": "22:00",
       "title": "Amir Atias acoustic winter",
@@ -4161,6 +4737,24 @@
       "id": "9b21ed41249d"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-13",
+      "time": "19:00",
+      "title": "Fermata Weekend Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekend jam at Fermata in Jaffa, part of the venue's nightly live-music week.",
+      "titleHe": "ג'אם סוף שבוע בפרמטה",
+      "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Saturday jam; check weekly schedule post",
+      "id": "deec2ed89621"
+    },
+    {
       "date": "2027-02-13",
       "time": "22:00",
       "title": "Amir Atias — Acoustic Winter",
@@ -4177,6 +4771,24 @@
       "titleHe": "",
       "image": "",
       "id": "b656bc2430a1"
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-14",
+      "time": "19:00",
+      "title": "Fermata Jazz Jam",
+      "musician": "Fermata Jam",
+      "about": "Sunday jazz jam at Fermata in Jaffa, opening the venue's live-music week.",
+      "titleHe": "ג'אם ג'אז בפרמטה",
+      "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
+      "id": "bc99db978ea6"
     },
     {
       "date": "2027-02-14",
@@ -4213,6 +4825,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b03426a705b7073185346.png",
       "titleHe": "אמה סמית'",
       "aboutHe": "זמרת הג'אז הבריטית אמה סמית' מופיעה עם להקתה במסגרת סיבוב ההופעות שלה בישראל."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-15",
+      "time": "19:00",
+      "title": "Tarbut Yom B — Fermata",
+      "musician": "Tarbut Yom B",
+      "about": "Monday culture night at Fermata in Jaffa, with live music and community sets.",
+      "titleHe": "תרבות יום ב׳ — פרמטה",
+      "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
+      "notes": "Recurring weekly Monday; check weekly schedule post",
+      "id": "8d2b66da862d"
     },
     {
       "date": "2027-02-15",
@@ -4285,6 +4915,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b046e57b7b05977297655.png",
       "titleHe": "אמה סמית",
       "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-17",
+      "time": "20:00",
+      "title": "Erev Lo Barur — Shai Netzer",
+      "musician": "Shai Netzer",
+      "about": "Shai Netzer's weekly Wednesday at Fermata in Jaffa: boutique sets, original material and live music in an intimate room.",
+      "titleHe": "ערב לא ברור — שי נצר",
+      "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
+      "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
+      "id": "75735b505212"
     },
     {
       "date": "2027-02-17",
@@ -4411,6 +5059,24 @@
       "titleHe": "",
       "image": "",
       "id": "79d9fc0d48d5"
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-18",
+      "time": "21:00",
+      "title": "Fermata Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekly open jam at Fermata, the live-music studio in Jaffa's flea market.",
+      "titleHe": "ג'אם בפרמטה",
+      "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
+      "notes": "Recurring weekly Thursday jam; check weekly schedule post",
+      "id": "bdc23ded5c2c"
     },
     {
       "date": "2027-02-18",
@@ -4701,6 +5367,24 @@
       "id": "2f923aceb6d9"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-20",
+      "time": "19:00",
+      "title": "Fermata Weekend Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekend jam at Fermata in Jaffa, part of the venue's nightly live-music week.",
+      "titleHe": "ג'אם סוף שבוע בפרמטה",
+      "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Saturday jam; check weekly schedule post",
+      "id": "ea614dec6e6d"
+    },
+    {
       "date": "2027-02-20",
       "time": "20:30",
       "title": "Yahel Paleiov \"Sfinot\" album launch",
@@ -4773,6 +5457,24 @@
       "aboutHe": "הצ'לנית־זמרת מאיה בלזיצמן והמתופף מתן אפרת משיקים בבכורה את Crazy He Calls Me Vol. 2 עם שלישיית כלי קשת, המוקדש למייסד הפסטיבל דובי לנץ."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-21",
+      "time": "19:00",
+      "title": "Fermata Jazz Jam",
+      "musician": "Fermata Jam",
+      "about": "Sunday jazz jam at Fermata in Jaffa, opening the venue's live-music week.",
+      "titleHe": "ג'אם ג'אז בפרמטה",
+      "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
+      "id": "c61dfb76069e"
+    },
+    {
       "date": "2027-02-21",
       "time": "20:00",
       "title": "Adam Ben Amitay & Friends + Open Stage",
@@ -4789,6 +5491,24 @@
       "image": "https://amamajazzroom.com/share/adam-ben-amitai-residency-44cbf847d2.jpg",
       "titleHe": "אדם בן אמיתי וחברים + במה פתוחה",
       "aboutHe": "רזידנסי שבועי בימי ראשון — אדם בן אמיתי ואורחים מתחלפים, מאוחר ומשוחרר."
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-22",
+      "time": "19:00",
+      "title": "Tarbut Yom B — Fermata",
+      "musician": "Tarbut Yom B",
+      "about": "Monday culture night at Fermata in Jaffa, with live music and community sets.",
+      "titleHe": "תרבות יום ב׳ — פרמטה",
+      "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
+      "notes": "Recurring weekly Monday; check weekly schedule post",
+      "id": "6ae9d80ed34f"
     },
     {
       "date": "2027-02-22",
@@ -4845,6 +5565,24 @@
       "aboutHe": "Ori Coltov, אחד הקולות הבולטים בדור האמנים החדש בישראל ומועמד ל״פריצת השנה״ ול״שיר השנה״…"
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-24",
+      "time": "20:00",
+      "title": "Erev Lo Barur — Shai Netzer",
+      "musician": "Shai Netzer",
+      "about": "Shai Netzer's weekly Wednesday at Fermata in Jaffa: boutique sets, original material and live music in an intimate room.",
+      "titleHe": "ערב לא ברור — שי נצר",
+      "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
+      "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
+      "id": "d21c286410fe"
+    },
+    {
       "date": "2027-02-24",
       "time": "21:00",
       "title": "Gur Volner + Sazland",
@@ -4881,6 +5619,24 @@
       "aboutHe": "ג'אם סשן שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג'אז."
     },
     {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-25",
+      "time": "21:00",
+      "title": "Fermata Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekly open jam at Fermata, the live-music studio in Jaffa's flea market.",
+      "titleHe": "ג'אם בפרמטה",
+      "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
+      "notes": "Recurring weekly Thursday jam; check weekly schedule post",
+      "id": "dcd28ef5b3e3"
+    },
+    {
       "date": "2027-02-25",
       "time": "22:00",
       "title": "Shai Tzabari — band show",
@@ -4897,6 +5653,24 @@
       "titleHe": "",
       "image": "",
       "id": "88ba7583eb23"
+    },
+    {
+      "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
+      "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
+      "image": "",
+      "price": "",
+      "date": "2027-02-27",
+      "time": "19:00",
+      "title": "Fermata Weekend Jam",
+      "musician": "Fermata Jam",
+      "about": "Weekend jam at Fermata in Jaffa, part of the venue's nightly live-music week.",
+      "titleHe": "ג'אם סוף שבוע בפרמטה",
+      "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
+      "notes": "Recurring weekly Saturday jam; check weekly schedule post",
+      "id": "97cebe4eb6cf"
     },
     {
       "date": "2027-02-28",
@@ -6425,6 +7199,12 @@
       "youtube": "https://www.youtube-nocookie.com/embed/q3AWLNx6TEk?rel=0&showinfo=0&width=1140"
     },
     {
+      "name": "Fermata Jam",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Force Minor",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/2sYvLz50VqtQ6ta7CHWEVR",
@@ -7139,6 +7919,12 @@
       "youtube": null
     },
     {
+      "name": "Shai Netzer",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Shai Tzabari",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/0T0COcAFHD9oZ704HbZr2A",
@@ -7238,6 +8024,12 @@
       "name": "Tamar Giladi sings Naomi Shemer",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/6ItkEXP6mY7iwedZO2HWnt",
+      "youtube": null
+    },
+    {
+      "name": "Tarbut Yom B",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
