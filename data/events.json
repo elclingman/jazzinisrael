@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T16:10:32.610Z",
+  "updatedAt": "2026-12-30T16:12:17.588Z",
   "events": [
     {
       "date": "2026-12-30",
@@ -198,7 +198,8 @@
       "about": "Trumpeter Itamar Borochov and his quartet preview IMANU, his new project, at Heichal HaTarbut.",
       "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/966321565_18115072235348142_4318004336769220751_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=NRPLrDz0kPoQ7kNvwFR_vVV&_nc_oc=AdrRuVPWSZugJyE9Z_yQCK29sHOd6UonwN-t-zqtdO11q9JfWqUqE_0SZu9K_ekvr1FrpuOBNwSXVt_drMzLgLC-&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=HK2rSMBoi7OBY5lwH3urUw&_nc_ss=7970f&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYbnG_m0B8M3yUyjy-Sm3GxrjPtTealIZru7SH8Wi68kA&oe=6B39C3EA",
       "titleHe": "רביעיית איתמר בורוכוב – טרום־בכורה ל־IMANU",
-      "aboutHe": "החצוצרן איתמר בורוכוב ורביעייתו מציגים בהצצה מוקדמת את IMANU, הפרויקט החדש שלו, בהיכל התרבות."
+      "aboutHe": "החצוצרן איתמר בורוכוב ורביעייתו מציגים בהצצה מוקדמת את IMANU, הפרויקט החדש שלו, בהיכל התרבות.",
+      "status": "sold_out"
     },
     {
       "date": "2026-12-30",
@@ -216,7 +217,8 @@
       "about": "Regev Baruch presents the Super Sparta album at Mazkeka.",
       "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958155209_18584166799077109_5067058646137583186_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=w598b8bS25EQ7kNvwHoty5q&_nc_oc=AdqtI-dUBhKRC8Vmj1hxR1ZB-eLqyOb2cS5Y7x062xhmlavaXM71k22D9tnBNWCx4WNaG6qjH8dkrt2WLtOVhiR6&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=06DHX_2OO1nd2WtiVpHl5Q&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQZXhOmiKvyzeStfXC3BsaJFwyeN8_TXqZVGNsh03DeUWA&oe=6B39A69F",
       "titleHe": "רגב ברוך — אלבום \"סופר ספרטה\"",
-      "aboutHe": "רגב ברוך מציג את האלבום \"סופר ספרטה\" במזקקה."
+      "aboutHe": "רגב ברוך מציג את האלבום \"סופר ספרטה\" במזקקה.",
+      "status": "sold_out"
     },
     {
       "date": "2026-12-30",
