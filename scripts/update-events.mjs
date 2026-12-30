@@ -21,6 +21,8 @@ for (const e of data.events ?? []) {
   httpsOnly(e.postUrl, e.title); httpsOnly(e.ticketUrl, e.title); httpsOnly(e.image, e.title);
   // about: 1-2 plain sentences for visitors, no source notes. image: verified direct https poster/artist photo, else "".
   e.about = typeof e.about === 'string' ? e.about.trim() : '';
+  // status: '' | 'sold_out' | 'low' — verified on ticket page or artist/venue Instagram only.
+  e.status = ['sold_out','low'].includes(e.status) ? e.status : '';
   e.image = typeof e.image === 'string' ? e.image.trim() : '';
   // titleHe: Hebrew name only as artist/venue spells it, else "". aboutHe: Hebrew description, else "".
   e.titleHe = typeof e.titleHe === 'string' ? e.titleHe.trim() : '';
