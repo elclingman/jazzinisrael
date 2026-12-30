@@ -11,7 +11,6 @@ const FACES=[
   ['Ariel Lazarus Ensemble',[0,0,1,1],[.55,.7]],
   ['Yitzhaki Franco Quintet',[0,0,1,1],[.52,.4]],
   ['Force Minor',[0,0,1,1],[.55,.3]],
-  ['Hila Kulik',[.44,0,.56,1],[.6,.3]],
   ['Penta Drive',[.27,.2,.73,.8],[.4,.3]],
   ['Yonatan Voltzok',[0,.27,1,.73],[.55,.3]],
 ];
