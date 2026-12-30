@@ -39,8 +39,7 @@ async function go(){
     at=n;f.el.offsetWidth;
     list.forEach(o=>o.el?.classList.toggle('on',o===f));
     hero.dataset.c=['rest','jerusalem','tel-aviv'][n%3]; // the three city colors take turns
-    const en=f.name,d=new Date(f.e.date+'T12:00:00').toLocaleDateString(L,{weekday:'short',day:'numeric',month:'short'}),v=venueName(f.e);
-    show.innerHTML=`<b dir="auto">${esc(nm(en))}</b> <span>${esc([d,v?vn(v):ct(f.e.city)].filter(Boolean).join(', ')+(f.by?T('. Photo: ','. צילום: ')+f.by:''))}</span>`;
+    show.innerHTML=`<b dir="auto">${esc(nm(f.name))}</b>${f.by?` <span>${T('Photo: ','צילום: ')}${esc(f.by)}</span>`:''}`; // just the name; tapping it opens the show
     show.onclick=()=>open(f.e);
     now.hidden=false;
     if(list.length>1)load(list[(at+1)%list.length]);
