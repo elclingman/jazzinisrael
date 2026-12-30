@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T16:14:30.950Z",
+  "updatedAt": "2026-12-30T20:16:07.242Z",
   "events": [
     {
       "date": "2026-12-30",
@@ -460,6 +460,25 @@
     },
     {
       "date": "2026-12-31",
+      "time": "21:00",
+      "title": "Hans Peter Salentin: Hope — Jazz on the Edge",
+      "venue": "Theatre Cafe",
+      "city": "Mitzpe Ramon",
+      "category": "jazz",
+      "price": "₪100 / ₪50 (age 12 and under)",
+      "postUrl": null,
+      "ticketUrl": "https://concertsinisrael.com/tag/jazz-on-the-edge/",
+      "notes": "Separately ticketed from the 22:30 late set",
+      "musician": "Hans Peter Salentin",
+      "about": "German trumpeter Hans Peter Salentin plays an early New Year's Eve set at Jazz on the Edge in Mitzpe Ramon.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "החצוצרן הגרמני הנס פטר סלנטין בהופעת ערב השנה החדשה בפסטיבל Jazz on the Edge במצפה רמון.",
+      "status": "",
+      "id": "00119dd8ce2a"
+    },
+    {
+      "date": "2026-12-31",
       "time": "22:00",
       "title": "Black Florentin Silvester street party (Hoodna Bar, Abarbanel 13)",
       "venue": "",
@@ -495,6 +514,25 @@
       "titleHe": "Blackbirds עם Diana Golbi",
       "aboutHe": "Blackbirds בהופעת ערב השנה החדשה עם הזמרת האורחת Diana Golbi.",
       "status": "sold_out"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "22:30",
+      "title": "Hans Peter Salentin & Assaf Goren — late funk set",
+      "venue": "Theatre Cafe",
+      "city": "Mitzpe Ramon",
+      "category": "jazz",
+      "price": "₪100 / ₪50 (age 12 and under)",
+      "postUrl": null,
+      "ticketUrl": "https://concertsinisrael.com/tag/jazz-on-the-edge/",
+      "notes": "Separately ticketed from the 21:00 set",
+      "musician": "Hans Peter Salentin",
+      "about": "Salentin returns with Assaf Goren for a late-night funk set to see in the New Year at Jazz on the Edge.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "סלנטין חוזר עם אסף גורן לסט פאנק לילי לכבוד השנה החדשה בפסטיבל Jazz on the Edge.",
+      "status": "",
+      "id": "e72513f22d21"
     },
     {
       "date": "2027-01-01",
@@ -609,6 +647,25 @@
       "titleHe": "ג׳אז על הקצה – יום 6",
       "aboutHe": "פסטיבל ג׳אז מדברי במצפה רמון הבנוי סביב באך, עם קונצרטים, כיתות אמן וג׳אמים לתוך הלילה ברחבי העיירה.",
       "status": ""
+    },
+    {
+      "date": "2027-01-02",
+      "time": "11:00",
+      "title": "Buster Keaton: The General — live score by Yonatan Avishai",
+      "venue": "",
+      "city": "Rehovot",
+      "category": "jazz",
+      "price": "from ₪101",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/",
+      "notes": "",
+      "musician": "Yonatan Avishai",
+      "about": "Jazz pianist Yonatan Avishai live-scores Buster Keaton's silent classic The General in Rehovot.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/6e6afaf9f5e1f75f2a341cb6d47f8700.jpg",
+      "titleHe": "",
+      "aboutHe": "הפסנתרן יונתן אבישי מלווה בנגינה חיה את הסרט האילם הקלאסי של באסטר קיטון, ברחובות.",
+      "status": "",
+      "id": "a825d7e5e142"
     },
     {
       "date": "2027-01-02",
@@ -1334,6 +1391,25 @@
     },
     {
       "date": "2027-01-06",
+      "time": "20:00",
+      "title": "Gangster Jazz — Leonid Ptashka",
+      "venue": "",
+      "city": "Karmiel",
+      "category": "jazz",
+      "price": "from ₪171",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/",
+      "notes": "",
+      "musician": "Leonid Ptashka",
+      "about": "Leonid Ptashka's Gangster Jazz brings its Prohibition-era swing show to Karmiel.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/8903c786d27395b6c65a3db181ce07ab.jpg",
+      "titleHe": "",
+      "aboutHe": "המופע Gangster Jazz של לאוניד פטשקה מגיע לכרמיאל עם סווינג מתקופת היובש.",
+      "status": "",
+      "id": "c05e55dacef5"
+    },
+    {
+      "date": "2027-01-06",
       "time": "20:30",
       "title": "Andalusian Orchestra + Buskila",
       "venue": "Heichal HaTarbut",
@@ -1616,6 +1692,25 @@
       "image": "",
       "id": "2aa63a3b299b",
       "status": ""
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:30",
+      "title": "Shay Ben Tzur — acoustic (Orot Gvohim Winter Festival)",
+      "venue": "National Library of Israel",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪99",
+      "postUrl": null,
+      "ticketUrl": "https://www.nli.org.il/he/visit/events/concerts/shye-ben-tzur",
+      "notes": "Doors 20:00",
+      "musician": "Shay Ben Tzur",
+      "about": "Shay Ben Tzur blends Hebrew poetry with Qawwali and Sufi-rooted Indian music in an acoustic set at the National Library's winter festival.",
+      "image": "",
+      "titleHe": "שי בן צור במופע אקוסטי",
+      "aboutHe": "שי בן צור משלב שירה עברית עם מוזיקה הודית וסופית במופע אקוסטי בפסטיבל החורף של הספרייה הלאומית.",
+      "status": "",
+      "id": "d42fc1b769f5"
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -1901,6 +1996,25 @@
       "titleHe": "Adam Ben Amitay & Friends + במה פתוחה",
       "aboutHe": "רזידנסי שבועי בימי ראשון — Adam Ben Amitay ואורחים מתחלפים, מאוחר ומשוחרר.",
       "status": ""
+    },
+    {
+      "date": "2027-01-10",
+      "time": "20:00",
+      "title": "Guy Mintus — Between Classical and Jazz",
+      "venue": "Weil Culture and Sports Center",
+      "city": "Kfar Shmaryahu",
+      "category": "jazz",
+      "price": "₪140",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/kfar-shmaryahu/2026/12/13/between-classical-jazz-katedra-9DKkqzdsvJzx7dwfFaAmVD",
+      "notes": "",
+      "musician": "Guy Mintus",
+      "about": "Pianist Guy Mintus explores the border between classical music and jazz in this Katedra lecture-concert series.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "הפסנתרן גיא מינטוס בוחן את הגבול בין מוזיקה קלאסית לג׳אז בסדרת הקתדרה בכפר שמריהו.",
+      "status": "",
+      "id": "06fc8298fb7e"
     },
     {
       "date": "2027-01-10",
@@ -2550,6 +2664,25 @@
     },
     {
       "date": "2027-01-15",
+      "time": "13:00",
+      "title": "The Vocal Circle & Leonid Ptashka",
+      "venue": "",
+      "city": "Herzliya",
+      "category": "jazz",
+      "price": "from ₪96",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/",
+      "notes": "",
+      "musician": "Leonid Ptashka",
+      "about": "A Friday-afternoon vocal-jazz session with Leonid Ptashka and The Vocal Circle in Herzliya.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/a0a6466d64946d0b65d034948ef71ccf.jpg",
+      "titleHe": "",
+      "aboutHe": "מפגש ג׳אז ווקאלי של שישי בצהריים עם לאוניד פטשקה ו-The Vocal Circle בהרצליה.",
+      "status": "",
+      "id": "83be0d936219"
+    },
+    {
+      "date": "2027-01-15",
       "time": "14:00",
       "title": "Haringman Collective \"DA DA DA\"",
       "venue": "Amama",
@@ -2699,6 +2832,25 @@
       "titleHe": "Nitsan Kolko Trio",
       "aboutHe": "Nitsan Kolko הוא פסנתרן ג'אז ומלחין ישראלי המתגורר בניו יורק, בוגר The New School, שניגן לצד Amit Friedman בפסטיבלים…",
       "status": ""
+    },
+    {
+      "date": "2027-01-17",
+      "time": "18:00",
+      "title": "From Bach to Gershwin — Omri Mor",
+      "venue": "",
+      "city": "Herzliya",
+      "category": "jazz",
+      "price": "from ₪86",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/",
+      "notes": "",
+      "musician": "Omri Mor",
+      "about": "Pianist Omri Mor traces a line from Bach to Gershwin in a solo recital, classical forms opened up with jazz improvisation.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/55e5af024b2591e57bb40ca93f5c8756.jpg",
+      "titleHe": "",
+      "aboutHe": "הפסנתרן עמרי מור במסע מבאך לגרשווין, רסיטל סולו שפותח צורות קלאסיות באלתור ג׳אז.",
+      "status": "",
+      "id": "d35f542f7304"
     },
     {
       "date": "2027-01-17",
@@ -2908,6 +3060,25 @@
       "titleHe": "",
       "aboutHe": "ג׳אם ג׳אז בהובלת הסקסופוניסט והרב־נגן Yuval Drabkin. הביאו כלי נגינה או פשוט בואו להקשיב.",
       "status": ""
+    },
+    {
+      "date": "2027-01-19",
+      "time": "19:30",
+      "title": "Tuesday-Bluesday: Dr. Jazz Plays the Blues",
+      "venue": "",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "from ₪66",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/page/2/",
+      "notes": "",
+      "musician": "Dr. Jazz",
+      "about": "A Tuesday-night blues session under the Dr. Jazz banner in Jerusalem.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/1ab5e1882b7f3353409e9e9d5e591c6d.jpg",
+      "titleHe": "",
+      "aboutHe": "ערב בלוז של יום שלישי תחת השם Dr. Jazz בירושלים.",
+      "status": "",
+      "id": "fb5a5e8b5898"
     },
     {
       "date": "2027-01-19",
@@ -3652,6 +3823,25 @@
     },
     {
       "date": "2027-01-27",
+      "time": "19:30",
+      "title": "Guy Mintus Trio feat. Lenny Sendersky — Jazz in Harmony",
+      "venue": "",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "from ₪66",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/page/2/",
+      "notes": "",
+      "musician": "Guy Mintus Trio",
+      "about": "Guy Mintus's trio is joined by saxophonist Lenny Sendersky for the Jazz in Harmony series in Jerusalem.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/892f7f7b1db6f278d2d501858f93e3e0.jpg",
+      "titleHe": "",
+      "aboutHe": "הטריו של גיא מינטוס מארח את הסקסופוניסט לני סנדרסקי בסדרת Jazz in Harmony בירושלים.",
+      "status": "",
+      "id": "08afc184f6be"
+    },
+    {
+      "date": "2027-01-27",
       "time": "20:00",
       "title": "Nigun Quartet (Hasidic nigunim × contemporary jazz), Jazz at HaOgen",
       "venue": "HaOgen, Jaffa Port",
@@ -3724,7 +3914,7 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b3149e6d0902603274154.png",
       "titleHe": "ג'אז וכלי מיתר: שירי מתי כספי (רביעיית ג'אז + כלי מיתר)",
       "aboutHe": "רביעיית ג'אז עם כלי מיתר מנגנת את שיריו של מתי כספי.",
-      "status": ""
+      "status": "sold_out"
     },
     {
       "date": "2027-01-27",
@@ -4260,6 +4450,25 @@
     },
     {
       "date": "2027-02-02",
+      "time": "20:30",
+      "title": "Arik Davidov \"Jewish Soul\" hosts Klezmer Sorin",
+      "venue": "",
+      "city": "Kfar Saba",
+      "category": "sacred",
+      "price": "from ₪69",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/page/2/",
+      "notes": "",
+      "musician": "Arik Davidov",
+      "about": "Trumpeter Arik Davidov hosts klezmer clarinetist Sorin for an evening of Jewish soul music in Kfar Saba.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/c894699d2e26a298c72de6f45d47709a.jpg",
+      "titleHe": "",
+      "aboutHe": "החצוצרן אריק דוידוב מארח את הקלרינטן סורין לערב של נשמה יהודית וכליזמר בכפר סבא.",
+      "status": "",
+      "id": "5873c5df2894"
+    },
+    {
+      "date": "2027-02-02",
       "time": "21:00",
       "title": "Barrelhouse Jazzband feat. Caroline Mhlanga — Celebrating 1920s New Orleans",
       "musician": "Barrelhouse Jazzband",
@@ -4773,6 +4982,25 @@
     },
     {
       "date": "2027-02-07",
+      "time": "20:00",
+      "title": "Guy Mintus — Between Classical and Jazz",
+      "venue": "Weil Culture and Sports Center",
+      "city": "Kfar Shmaryahu",
+      "category": "jazz",
+      "price": "₪140",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/kfar-shmaryahu/2026/12/13/between-classical-jazz-katedra-9DKkqzdsvJzx7dwfFaAmVD",
+      "notes": "",
+      "musician": "Guy Mintus",
+      "about": "Pianist Guy Mintus explores the border between classical music and jazz in this Katedra lecture-concert series.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "הפסנתרן גיא מינטוס בוחן את הגבול בין מוזיקה קלאסית לג׳אז בסדרת הקתדרה בכפר שמריהו.",
+      "status": "",
+      "id": "940fc6a735fc"
+    },
+    {
+      "date": "2027-02-07",
       "time": "20:30",
       "title": "Emma Smith",
       "venue": "Shablul",
@@ -4982,25 +5210,6 @@
     },
     {
       "date": "2027-02-10",
-      "time": "20:30",
-      "title": "Emma Smith",
-      "venue": "Zappa Haifa",
-      "city": "Haifa",
-      "category": "jazz",
-      "price": "225 ₪",
-      "postUrl": null,
-      "ticketUrl": "https://www.ogo.co.il/en/event/il/haifa/2027/02/10/emma-smith-haifa-981msD1eMz5DkhQfteuHLe",
-      "notes": "",
-      "id": "591d4a01d31b",
-      "musician": "Emma Smith",
-      "about": "British jazz singer Emma Smith performs with her band on her Israel tour.",
-      "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b046ef5c923e060659113.png",
-      "titleHe": "אמה סמית",
-      "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל.",
-      "status": ""
-    },
-    {
-      "date": "2027-02-10",
       "time": "21:00",
       "title": "Broken Prayer — A Journey in the World of Leonard Cohen",
       "musician": "Broken Prayer",
@@ -5016,6 +5225,25 @@
       "titleHe": "תפילה שבורה",
       "image": "",
       "id": "0aa202c5766b",
+      "status": ""
+    },
+    {
+      "date": "2027-02-10",
+      "time": "21:30",
+      "title": "Emma Smith",
+      "venue": "Zappa Haifa",
+      "city": "Haifa",
+      "category": "jazz",
+      "price": "225 ₪",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/haifa/2027/02/10/emma-smith-haifa-981msD1eMz5DkhQfteuHLe",
+      "notes": "",
+      "id": "1e4e78607ffb",
+      "musician": "Emma Smith",
+      "about": "British jazz singer Emma Smith performs with her band on her Israel tour.",
+      "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b046ef5c923e060659113.png",
+      "titleHe": "אמה סמית",
+      "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל.",
       "status": ""
     },
     {
@@ -5400,7 +5628,7 @@
     },
     {
       "date": "2027-02-16",
-      "time": "20:30",
+      "time": "21:30",
       "title": "Emma Smith",
       "venue": "Zappa Jerusalem",
       "city": "Jerusalem",
@@ -5409,7 +5637,7 @@
       "postUrl": null,
       "ticketUrl": "https://www.ogo.co.il/en/event/il/jerusalem/2027/02/16/emma-smith-at-jerusalem-rXmDksPWChFxNJPQwLQLXf",
       "notes": "",
-      "id": "52aaa76eee07",
+      "id": "7969755bb33d",
       "musician": "Emma Smith",
       "about": "British jazz singer Emma Smith performs with her band on her Israel tour.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b046e57b7b05977297655.png",
@@ -5530,6 +5758,25 @@
       "aboutHe": "לב אלגרדט עם דבורה בנאסולי ועדן הולן ולהקת ג׳אז, בסדרת עולם הג׳אז ברחובות.",
       "id": "2b0ec926f49b",
       "status": ""
+    },
+    {
+      "date": "2027-02-18",
+      "time": "20:00",
+      "title": "Robert Anchipolovsky Quartet — Dexter Gordon tribute",
+      "venue": "BYU Jerusalem Center",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/organizer/brigham-young-university",
+      "notes": "",
+      "musician": "Robert Anchipolovsky",
+      "about": "Saxophonist Robert Anchipolovsky's quartet plays a tribute to Dexter Gordon at the BYU Jerusalem Center.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "הקוורטט של הסקסופוניסט רוברט אנצ׳יפולובסקי במחווה לדקסטר גורדון במרכז BYU בירושלים.",
+      "status": "",
+      "id": "a945cfe21859"
     },
     {
       "date": "2027-02-18",
@@ -6540,6 +6787,25 @@
     },
     {
       "date": "2027-03-08",
+      "time": "17:30",
+      "title": "Women of Chava — When Klezmer Meets Ladino",
+      "venue": "",
+      "city": "Herzliya",
+      "category": "sacred",
+      "price": "from ₪76",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/page/3/",
+      "notes": "",
+      "musician": "Women of Chava",
+      "about": "Klezmer meets Ladino song in this Women's Day afternoon concert in Herzliya.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/0645d4a9f1bf8fe532f3e78f897d0dc0.jpg",
+      "titleHe": "",
+      "aboutHe": "כליזמר פוגש שירת לדינו בקונצרט אחר צהריים ליום האישה בהרצליה.",
+      "status": "",
+      "id": "01ab891a48b4"
+    },
+    {
+      "date": "2027-03-08",
       "time": "20:00",
       "title": "DIVINE — A Tribute to the Great Soul Divas",
       "musician": "Divine",
@@ -6635,6 +6901,44 @@
     },
     {
       "date": "2027-03-11",
+      "time": "17:00",
+      "title": "Latino-America Festival opening — Tribute to the Jazz Giants of Cuba and New Orleans",
+      "venue": "Tel Aviv Museum, Asia Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪189–239",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/11/festive-opening-performance-tribute-jazz-giants-cuba-new-orleans-featuring-jSnxZ1EVDUPm1d1VyKi3mx",
+      "notes": "",
+      "musician": "Eli Preminger",
+      "about": "The Latino-America Festival opens with a summit of New Orleans jazz and Cuban rhythm, led by trumpeter Eli Preminger with Chuchito Valdés, Aymée Nuviola and Natália Spadini.",
+      "image": "",
+      "titleHe": "מופע פתיחה חגיגי – מחווה לענקי הג'אז של קובה וניו אורלינס",
+      "aboutHe": "פסטיבל לטינו־אמריקה נפתח במפגש של ג׳אז ניו אורלינס וקצב קובני, בהובלת החצוצרן אלי פרמינגר עם צ׳וצ׳יטו ולדס, איימה נוביולה ונטליה ספדיני.",
+      "status": "",
+      "id": "9a2d6407be6d"
+    },
+    {
+      "date": "2027-03-11",
+      "time": "18:30",
+      "title": "The Magic of Fado — Iliana Gonçalves Trio",
+      "venue": "Tel Aviv Museum, Kaufman Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Iliana Gonçalves Trio",
+      "about": "Portuguese fado with the Iliana Gonçalves trio, part of the Latino-America Festival at the Tel Aviv Museum.",
+      "image": "",
+      "titleHe": "קסם הפאדו",
+      "aboutHe": "פאדו פורטוגזי עם הטריו של איליאנה גונסלבס, במסגרת פסטיבל לטינו־אמריקה במוזיאון תל אביב.",
+      "status": "",
+      "id": "62419ae3eb6d"
+    },
+    {
+      "date": "2027-03-11",
       "time": "19:00",
       "title": "Bach Jumps to Cuba — Chuchito Valdés, Costel Nitescu & Omar Acosta",
       "musician": "Chuchito Valdés",
@@ -6672,6 +6976,234 @@
       "status": ""
     },
     {
+      "date": "2027-03-11",
+      "time": "20:30",
+      "title": "Israel HaCohen: The Canon in a New Light",
+      "venue": "Confederation House",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "₪80",
+      "postUrl": null,
+      "ticketUrl": "https://livejlm.com/en/events/שראל-הכהן-הקאנון-בגרוב-חדש-v6qu6z",
+      "notes": "",
+      "musician": "Israel HaCohen",
+      "about": "Kanun player Israel HaCohen takes the Eastern canon on a contemporary journey, combining ancient maqams with groove, jazz and funk.",
+      "image": "",
+      "titleHe": "ישראל הכהן — הקאנון בגרוב חדש",
+      "aboutHe": "נגן הקאנון ישראל הכהן לוקח את הקאנון המזרחי למסע עכשווי של מקאמים עתיקים עם גרוב, ג׳אז ופאנק.",
+      "status": "",
+      "id": "7bc8a5886bb0"
+    },
+    {
+      "date": "2027-03-11",
+      "time": "21:00",
+      "title": "Buena Vista — Celebrating 30 Years",
+      "venue": "Tel Aviv Museum, Asia Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Aymée Nuviola Octet",
+      "about": "Aymée Nuviola's octet celebrates 30 years of Buena Vista Social Club at the Latino-America Festival.",
+      "image": "",
+      "titleHe": "בואנה ויסטה – חוגגים 30 שנה",
+      "aboutHe": "האוקטט של איימה נוביולה חוגג 30 שנה לבואנה ויסטה סושיאל קלאב בפסטיבל לטינו־אמריקה.",
+      "status": "",
+      "id": "a92e63365731"
+    },
+    {
+      "date": "2027-03-11",
+      "time": "21:00",
+      "title": "The Portuguese Magic of the Amazon Quintet",
+      "venue": "Tel Aviv Museum, Kaufman Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪159–199",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/11/portuguese-magic-amazon-quintet-8AGmAtQUwqSWL53ZehG1bN",
+      "notes": "",
+      "musician": "Amazon Quintet",
+      "about": "Brazilian and Portuguese song from the Amazon region, sung by Tula Ben-Ari with a jazz quintet.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "שירה ברזילאית ופורטוגזית מאזור האמזונס, עם טולה בן ארי וחמישיית ג׳אז.",
+      "status": "",
+      "id": "ac8a3b4b5876"
+    },
+    {
+      "date": "2027-03-11",
+      "time": "21:30",
+      "title": "From Brazil with Love",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪189–239",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/11/from-brazil-with-love-with-natalia-spadini-tamir-hendelman-yotam-bbchTMrKNP7scGyjqRZ7Sv",
+      "notes": "",
+      "musician": "Natália Spadini",
+      "about": "Bossa nova, samba and contemporary jazz with singer Natália Spadini, pianist Tamir Hendelman and guitarist Yotam Silberstein.",
+      "image": "",
+      "titleHe": "מברזיל באהבה",
+      "aboutHe": "בוסה נובה, סמבה וג׳אז עכשווי עם הזמרת נטליה ספדיני, הפסנתרן תמיר הנדלמן והגיטריסט יותם זילברשטיין.",
+      "status": "",
+      "id": "6331780671e9"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "11:00",
+      "title": "Misa Criolla: Our Christmas",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "₪189–239",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/12/misa-criolla-our-christmas-b34yzuwpeviRpU4r8PVmxu",
+      "notes": "",
+      "musician": "Collegium Choir",
+      "about": "Ariel Ramírez's Misa Criolla and Navidad Nuestra — the Mass and Christmas story set to Latin American folk rhythms — with choir and folk ensemble.",
+      "image": "",
+      "titleHe": "מיסה קריאולה Navidad Nuestra",
+      "aboutHe": "המיסה קריאולה של אריאל רמירס, המיסה וסיפור חג המולד בקצבי פולקלור לטינו־אמריקאי, עם מקהלה והרכב פולקלור.",
+      "status": "",
+      "id": "f92869d62a09"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "11:00",
+      "title": "Don't Stop the Carnival — Sonny Rollins's Latin Side",
+      "venue": "Tel Aviv Museum, Asia Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪189–239",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/12/dont-stop-carnival-sonny-rollinss-latin-side-v8GvK5U8njFgx7VXE6xFVb",
+      "notes": "",
+      "musician": "Amit Friedman",
+      "about": "Saxophonist Amit Friedman and trumpeter Manuel Machado lead an all-star tribute to Sonny Rollins's calypso and Latin recordings.",
+      "image": "",
+      "titleHe": "הצד הלטיני של סוני רולינס Don't Stop the Carnival",
+      "aboutHe": "הסקסופוניסט עמית פרידמן והחצוצרן מנואל מצ׳אדו במחווה לצד הקליפסו והלטיני של סוני רולינס.",
+      "status": "",
+      "id": "3f940b5d6386"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "13:00",
+      "title": "Harlem Blues — Leonid Ptashka",
+      "venue": "",
+      "city": "Herzliya",
+      "category": "jazz",
+      "price": "from ₪96",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/page/3/",
+      "notes": "",
+      "musician": "Leonid Ptashka",
+      "about": "Leonid Ptashka's Harlem Blues, a Friday-afternoon jazz session in Herzliya.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/a0a6466d64946d0b65d034948ef71ccf.jpg",
+      "titleHe": "",
+      "aboutHe": "Harlem Blues של לאוניד פטשקה, מפגש ג׳אז של שישי בצהריים בהרצליה.",
+      "status": "",
+      "id": "dfe88254cc5c"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "14:00",
+      "title": "The Magic of Fado — Iliana Gonçalves Trio",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Iliana Gonçalves Trio",
+      "about": "Second festival performance of the Iliana Gonçalves trio's Portuguese fado program.",
+      "image": "",
+      "titleHe": "קסם הפאדו",
+      "aboutHe": "הופעה שנייה של טריו איליאנה גונסלבס בתוכנית הפאדו הפורטוגזי בפסטיבל.",
+      "status": "",
+      "id": "97147d474702"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "14:30",
+      "title": "A Tribute to the Giant of Latin Jazz, Paquito D'Rivera",
+      "venue": "Tel Aviv Museum, Asia Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪189–239",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/12/tribute-giant-latin-jazz-paquito-drivera-7Yqf2zbkmZvqg41fgPn9ke",
+      "notes": "",
+      "musician": "Robert Anchipolovsky",
+      "about": "Saxophonist Robert Anchipolovsky and pianist Chuchito Valdés lead an all-star tribute to Paquito D'Rivera.",
+      "image": "",
+      "titleHe": "מחווה לענק הג'אז הלטיני פאקיטו ד'ריברה",
+      "aboutHe": "הסקסופוניסט רוברט אנצ׳יפולובסקי והפסנתרן צ׳וצ׳יטו ולדס במחווה לפאקיטו ד׳ריברה.",
+      "status": "",
+      "id": "b3c1a12ce646"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "16:00",
+      "title": "Hot Instrumental Tango",
+      "venue": "Tel Aviv Museum, Kaufman Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Costel Nițescu",
+      "about": "Instrumental tango with violinist Costel Nițescu and friends at the Latino-America Festival.",
+      "image": "",
+      "titleHe": "טנגו אינסטרומנטלי לוהט",
+      "aboutHe": "טנגו אינסטרומנטלי עם הכנר קוסטל ניצסקו וחברים בפסטיבל לטינו־אמריקה.",
+      "status": "",
+      "id": "ffc7b38f3d1b"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "17:30",
+      "title": "Buena Vista — Celebrating 30 Years",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Aymée Nuviola Octet",
+      "about": "Second festival performance of Aymée Nuviola's Buena Vista 30th-anniversary show.",
+      "image": "",
+      "titleHe": "בואנה ויסטה – חוגגים 30 שנה",
+      "aboutHe": "הופעה שנייה של איימה נוביולה במופע 30 שנה לבואנה ויסטה בפסטיבל.",
+      "status": "",
+      "id": "899ca8c6c446"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "18:00",
+      "title": "100 Years of Jobim — with Big Band",
+      "venue": "Tel Aviv Museum, Asia Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪189–239",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/12/100-years-joves-natalia-spadini-and-avraham-felder-big-band-5mbyKpiFtPBQstnxspKC9j",
+      "notes": "",
+      "musician": "Natália Spadini",
+      "about": "Natália Spadini and the Avraham Felder Big Band mark 100 years of Antônio Carlos Jobim, father of bossa nova.",
+      "image": "",
+      "titleHe": "100 שנה לז'ובים – עם ביג בנד",
+      "aboutHe": "נטליה ספדיני והביג בנד של אברהם פלדר מציינים 100 שנה לאנטוניו קרלוס ז׳ובים, אבי הבוסה נובה.",
+      "status": "",
+      "id": "5bb6e7bfe437"
+    },
+    {
       "date": "2027-03-12",
       "time": "21:00",
       "title": "Bach Jumps to Cuba — Chuchito Valdés, Costel Nitescu & Omar Acosta",
@@ -6689,6 +7221,196 @@
       "image": "",
       "id": "4efd93afc726",
       "status": ""
+    },
+    {
+      "date": "2027-03-12",
+      "time": "21:00",
+      "title": "100 Years of Jobim — with Big Band",
+      "venue": "Tel Aviv Museum, Asia Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Natália Spadini",
+      "about": "Second performance: Natália Spadini and the Avraham Felder Big Band mark 100 years of Antônio Carlos Jobim.",
+      "image": "",
+      "titleHe": "100 שנה לז'ובים – עם ביג בנד",
+      "aboutHe": "הופעה שנייה: נטליה ספדיני והביג בנד של אברהם פלדר מציינים 100 שנה לאנטוניו קרלוס ז׳ובים.",
+      "status": "",
+      "id": "bba1e2eece45"
+    },
+    {
+      "date": "2027-03-13",
+      "time": "11:00",
+      "title": "Latin Pianist Duo — A Virtuosic Summit",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪189–239",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/13/latin-pianist-duo-virtuosic-summit-ijttR3MoA3o6R2uJgb8S56",
+      "notes": "",
+      "musician": "Chuchito Valdés",
+      "about": "Cuban pianist Chuchito Valdés and Tamir Hendelman meet in a two-piano Latin jazz summit.",
+      "image": "",
+      "titleHe": "דואו פסנתרנים לטיני – מפגש פסגה וירטואוזי",
+      "aboutHe": "הפסנתרן הקובני צ׳וצ׳יטו ולדס ותמיר הנדלמן במפגש פסגה של שני פסנתרים וג׳אז לטיני.",
+      "status": "",
+      "id": "9303624c4c62"
+    },
+    {
+      "date": "2027-03-13",
+      "time": "11:30",
+      "title": "Latin Folklore Celebration — Peru, Venezuela and Mexico",
+      "venue": "Tel Aviv Museum, Asia Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Iliana Gonçalves",
+      "about": "Iliana Gonçalves and an all-star band celebrate the folk music of Peru, Venezuela and Mexico.",
+      "image": "",
+      "titleHe": "חגיגת פולקלור לטינית – הקסם של פרו, ונצואלה ומקסיקו",
+      "aboutHe": "איליאנה גונסלבס ולהקת כוכבים חוגגים את מוזיקת הפולקלור של פרו, ונצואלה ומקסיקו.",
+      "status": "",
+      "id": "1f273b634f93"
+    },
+    {
+      "date": "2027-03-13",
+      "time": "12:00",
+      "title": "Flamencuba — Spanish Passion, Cuban Rhythm",
+      "venue": "Tel Aviv Museum, Kaufman Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Flamencuba",
+      "about": "Flamenco meets Cuban rhythm in the Flamencuba ensemble's festival show.",
+      "image": "",
+      "titleHe": "Flamencuba – תשוקה ספרדית, קצב קובני",
+      "aboutHe": "פלמנקו פוגש קצב קובני במופע של הרכב Flamencuba בפסטיבל.",
+      "status": "",
+      "id": "ffea26dee8c0"
+    },
+    {
+      "date": "2027-03-13",
+      "time": "14:00",
+      "title": "Beatles Go Latin — Beatles Songs in Latin Jazz",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪189–239",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/13/beatles-go-latin-beatles-songs-in-latin-jazz-hBpbSHLLAewzPLDY5LsJST",
+      "notes": "",
+      "musician": "Gil Zohar",
+      "about": "The Gil Zohar and Nils Fischer septet rework Beatles songs as Latin jazz.",
+      "image": "",
+      "titleHe": "Beatles Go Latin – שירי הביטלס בג׳אז לטיני",
+      "aboutHe": "השביעייה של גיל זוהר ונילס פישר מעבדת את שירי הביטלס לג׳אז לטיני.",
+      "status": "",
+      "id": "09d6e37f5fe2"
+    },
+    {
+      "date": "2027-03-13",
+      "time": "15:00",
+      "title": "The Big Salsa Show AZÚCAR",
+      "venue": "Tel Aviv Museum, Asia Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Tel Aviv Salsa Orchestra",
+      "about": "The Tel Aviv Salsa Orchestra's big salsa show at the Latino-America Festival.",
+      "image": "",
+      "titleHe": "מופע הסלסה הגדול AZÚCAR",
+      "aboutHe": "מופע הסלסה הגדול של תזמורת הסלסה של תל אביב בפסטיבל לטינו־אמריקה.",
+      "status": "",
+      "id": "154f5e91021e"
+    },
+    {
+      "date": "2027-03-13",
+      "time": "17:00",
+      "title": "The Great Diva from Cuba",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Latino-America Festival",
+      "about": "A headline Cuban vocal show at the Latino-America Festival.",
+      "image": "",
+      "titleHe": "הדיווה הגדולה מקובה",
+      "aboutHe": "מופע ווקאלי קובני מרכזי בפסטיבל לטינו־אמריקה.",
+      "status": "",
+      "id": "1ac6a118a5f4"
+    },
+    {
+      "date": "2027-03-13",
+      "time": "19:00",
+      "title": "Amitai Kurtz Samba Project",
+      "venue": "Tel Aviv Museum, Asia Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.hotjazz.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%9c%d7%98%d7%99%d7%a0%d7%95-%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%9e%d7%a8%d7%a5-2027/",
+      "notes": "",
+      "musician": "Amitai Kurtz Quintet",
+      "about": "Classical music meets samba in the Amitai Kurtz quintet's festival show.",
+      "image": "",
+      "titleHe": "Amitai Kurtz Samba Project מוסיקה קלאסית פוגשת סמבה",
+      "aboutHe": "מוזיקה קלאסית פוגשת סמבה במופע החמישייה של אמיתי קורץ בפסטיבל.",
+      "status": "",
+      "id": "0a58dabee61d"
+    },
+    {
+      "date": "2027-03-13",
+      "time": "21:00",
+      "title": "Latin Ball with the Festival Stars — closing show",
+      "venue": "Tel Aviv Museum",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪259",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/03/13/latin-ball-with-festival-stars-festive-closing-show-8QnSTSntvFm3Kcj4ys2ZZ8",
+      "notes": "",
+      "musician": "Aymée Nuviola",
+      "about": "The festival closes with its Israeli and visiting stars — Aymée Nuviola, Natália Spadini, Chuchito Valdés, Tamir Hendelman and more — in a Latin celebration.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "הפסטיבל ננעל עם כוכביו מהארץ ומחו״ל — איימה נוביולה, נטליה ספדיני, צ׳וצ׳יטו ולדס, תמיר הנדלמן ועוד — בחגיגה לטינית.",
+      "status": "",
+      "id": "f1c10f0c3ad2"
+    },
+    {
+      "date": "2027-03-15",
+      "time": "20:30",
+      "title": "The Diamond III — Jerusalem East and West Orchestra",
+      "venue": "",
+      "city": "Kfar Saba",
+      "category": "sacred",
+      "price": "from ₪139",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/page/3/",
+      "notes": "",
+      "musician": "Jerusalem East and West Orchestra",
+      "about": "The Jerusalem East and West Orchestra brings its Diamond programme of Jewish and Middle Eastern repertoire to Kfar Saba.",
+      "image": "https://pub-0a891185c33b4c5a8db7ede117f7c8e7.r2.dev/haifa-events/bravo/fac1e8458278ed4f1254cfe855f05a98.jpg",
+      "titleHe": "",
+      "aboutHe": "תזמורת ירושלים מזרח ומערב מביאה את תוכנית Diamond, רפרטואר יהודי ומזרח־תיכוני, לכפר סבא.",
+      "status": "",
+      "id": "847929a84578"
     },
     {
       "date": "2027-03-16",
@@ -6746,6 +7468,25 @@
       "image": "",
       "id": "dcc8f00e0c83",
       "status": ""
+    },
+    {
+      "date": "2027-03-21",
+      "time": "20:00",
+      "title": "Guy Mintus — Between Classical and Jazz",
+      "venue": "Weil Culture and Sports Center",
+      "city": "Kfar Shmaryahu",
+      "category": "jazz",
+      "price": "₪140",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/kfar-shmaryahu/2026/12/13/between-classical-jazz-katedra-9DKkqzdsvJzx7dwfFaAmVD",
+      "notes": "",
+      "musician": "Guy Mintus",
+      "about": "Pianist Guy Mintus explores the border between classical music and jazz in this Katedra lecture-concert series.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "הפסנתרן גיא מינטוס בוחן את הגבול בין מוזיקה קלאסית לג׳אז בסדרת הקתדרה בכפר שמריהו.",
+      "status": "",
+      "id": "bfa295df2438"
     },
     {
       "date": "2027-03-24",
@@ -7563,6 +8304,12 @@
       "youtube": null
     },
     {
+      "name": "Amazon Quintet",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Amiel May",
       "category": "jazz",
       "spotify": "https://open.spotify.com/album/6woDn8WhdFGwOSbHgAHcyU",
@@ -7593,8 +8340,20 @@
       "youtube": null
     },
     {
+      "name": "Amit Friedman",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Amitai Arika",
       "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Amitai Kurtz Quintet",
+      "category": "jazz",
       "spotify": null,
       "youtube": null
     },
@@ -7641,6 +8400,12 @@
       "youtube": null
     },
     {
+      "name": "Arik Davidov",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Arkady Duchin",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/2BXgz17FVSKfMin4uJDtYM",
@@ -7662,6 +8427,18 @@
       "name": "Avri Borochov",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/5QjTnCVstEBFdVBKcHYPv0",
+      "youtube": null
+    },
+    {
+      "name": "Aymée Nuviola",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Aymée Nuviola Octet",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -7803,6 +8580,18 @@
       "youtube": null
     },
     {
+      "name": "Collegium Choir",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Costel Nițescu",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Crazy Quartet",
       "category": "jazz",
       "spotify": null,
@@ -7887,6 +8676,12 @@
       "youtube": null
     },
     {
+      "name": "Dr. Jazz",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Duo MAO & Elad Levy",
       "category": "sacred",
       "spotify": null,
@@ -7938,6 +8733,12 @@
       "name": "Eli Gorenstein",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/7bkj3fgMHJB0fVrY1132OB",
+      "youtube": null
+    },
+    {
+      "name": "Eli Preminger",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -7995,6 +8796,12 @@
       "youtube": null
     },
     {
+      "name": "Flamencuba",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Force Minor",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/2sYvLz50VqtQ6ta7CHWEVR",
@@ -8043,6 +8850,12 @@
       "youtube": null
     },
     {
+      "name": "Gil Zohar",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Gilad Hekselman",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/5oNJNBpUU3zRyC8xHwCnQL",
@@ -8070,6 +8883,12 @@
       "name": "Gur Volner",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/6Jsu2mFQJ4SWOvtbKfedg0",
+      "youtube": null
+    },
+    {
+      "name": "Guy Mintus",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -8131,6 +8950,12 @@
       "category": "sacred",
       "spotify": "https://open.spotify.com/track/6CetGDGQcwFdhxOz8j461Z",
       "youtube": "https://www.youtube.com/embed/YYiGaJuxg_s?rel=0"
+    },
+    {
+      "name": "Hans Peter Salentin",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
     },
     {
       "name": "HaPolanim McCartney tribute",
@@ -8211,6 +9036,18 @@
       "youtube": null
     },
     {
+      "name": "Iliana Gonçalves",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Iliana Gonçalves Trio",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Internal Compass Music",
       "category": "jazz",
       "spotify": null,
@@ -8220,6 +9057,12 @@
       "name": "Iris & Ofer Portugali",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/3oMvAEWH4mmSfXcWfIJMjn",
+      "youtube": null
+    },
+    {
+      "name": "Israel HaCohen",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -8319,6 +9162,12 @@
       "youtube": null
     },
     {
+      "name": "Jerusalem East and West Orchestra",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Jerusalem Piyut Ensemble",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/2MtNOBa67b5UB8FHA6Guhl",
@@ -8393,6 +9242,12 @@
     {
       "name": "Kol HaShavua Lach",
       "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Latino-America Festival",
+      "category": "jazz",
       "spotify": null,
       "youtube": null
     },
@@ -8541,6 +9396,12 @@
       "youtube": null
     },
     {
+      "name": "Natália Spadini",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Natalie Orion",
       "category": "sacred",
       "spotify": null,
@@ -8616,6 +9477,12 @@
       "name": "Omri Bar Giora Quintet",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/1cFxiwS2cF2HUwciTG04hi",
+      "youtube": null
+    },
+    {
+      "name": "Omri Mor",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -8781,6 +9648,12 @@
       "youtube": null
     },
     {
+      "name": "Shay Ben Tzur",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Shay Zelman",
       "category": "jazz",
       "spotify": null,
@@ -8877,6 +9750,12 @@
       "youtube": null
     },
     {
+      "name": "Tel Aviv Salsa Orchestra",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "The Hermlins Band",
       "category": "jazz",
       "spotify": null,
@@ -8910,6 +9789,12 @@
       "name": "Tzaneret",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/7BVEui2mCTTkA32lSaHSGP",
+      "youtube": null
+    },
+    {
+      "name": "Women of Chava",
+      "category": "sacred",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -8986,6 +9871,12 @@
     },
     {
       "name": "Yoav Tauman",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Yonatan Avishai",
       "category": "jazz",
       "spotify": null,
       "youtube": null
