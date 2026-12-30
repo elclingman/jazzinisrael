@@ -1,15 +1,11 @@
-// Header photos. Each entry: the act as written in events.json, the part of its picture with no lettering
-// on it [left, top, width, height] as fractions, the point to keep in view inside that part,
-// and the photographer's name when the picture carries one (English, Hebrew).
+// Header photos: a few well-known names. Each entry: the act as written in events.json, the Instagram post of
+// its show (loaded at full size, 1080 wide), the part of the picture with no lettering on it [left, top, width,
+// height] as fractions, and the point to keep in view inside that part. A photo shows while the act has a coming show.
 const FACES=[
-  ['Maya Belsitzman & Matan Ephrat',[0,.27,1,.73],[.5,.35]],
-  ['Rimon Jam with Anat Cohen',[0,0,.79,1],[.55,.3]],
-  ['Itzhak Ventura',[.12,.03,.72,.94],[.5,.4],'Or Saadi','אור סעדי'],
-  ['Yemen Blues',[0,.3,1,.7],[.5,.5]],
-  ['Benito Gonzalez & Noam David Trio',[0,.25,1,.75],[.5,.4]],
-  ['Ariel Lazarus Ensemble',[0,0,1,1],[.55,.7]],
-  ['Yitzhaki Franco Quintet',[0,0,1,1],[.52,.4]],
-  ['Penta Drive',[.27,.2,.73,.8],[.4,.3]],
+  ['Avishai Cohen','DhcWANOCkNA',[.07,.275,.86,.395],[.5,.38]],
+  ['Daniel Zamir','DhiB302SHgy',[0,.115,.73,.5],[.66,.3]],
+  ['Maya Belsitzman & Matan Ephrat','DhiN7LYoiW_',[0,.125,1,.42],[.53,.42]],
+  ['Yemen Blues','Dhc5Om0ABeW',[0,.1,1,.56],[.45,.42]],
 ];
 {
 const box=document.getElementById('faces'),hero=box.closest('.hero'),now=document.getElementById('now'),show=now.querySelector('.now-show'),pause=now.querySelector('.now-pause');
@@ -20,7 +16,7 @@ const wide=matchMedia('(min-width:761px)');
 function fit(f){
   const [x,y,w,h]=f.part,W=box.clientWidth,H=box.clientHeight,nw=f.img.naturalWidth,nh=f.img.naturalHeight;
   if(!W||!nw)return;
-  const s=Math.max(W/(w*nw),H/(h*nh)),clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v)),c=wide.matches?.54:.5; // the middle of what shows
+  const s=Math.max(W/(w*nw),H/(h*nh)),clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v)),c=wide.matches?.56:.5; // the middle of what shows
   f.img.style.width=nw*s+'px';
   f.img.style.left=clamp(W*(HE?1-c:c)-(x+w*f.keep[0])*nw*s,W-(x+w)*nw*s,-x*nw*s)+'px';
   f.img.style.top=clamp(H*.42-(y+h*f.keep[1])*nh*s,H-(y+h)*nh*s,-y*nh*s)+'px';
@@ -29,7 +25,7 @@ const load=f=>f.ready??=new Promise(ok=>{
   f.img=new Image();f.img.alt='';f.img.referrerPolicy='no-referrer';
   f.img.onload=()=>{f.el=document.createElement('div');f.el.className='face';f.el.append(f.img);box.append(f.el);fit(f);ok(true)};
   f.img.onerror=()=>ok(false);setTimeout(()=>{if(!f.el){f.img.onload=null;ok(false)}},6000); // one stuck picture must not hold up the rest
-  f.img.src=f.e.image;
+  f.img.src=`https://www.instagram.com/p/${f.post}/media/?size=l`;
 });
 async function go(){
   clearTimeout(timer);
@@ -39,7 +35,7 @@ async function go(){
     at=n;f.el.offsetWidth;
     list.forEach(o=>o.el?.classList.toggle('on',o===f));
     hero.dataset.c=['rest','jerusalem','tel-aviv'][n%3]; // the three city colors take turns
-    show.innerHTML=`<b dir="auto">${esc(nm(f.name))}</b>${f.by?` <span>${T('Photo: ','צילום: ')}${esc(f.by)}</span>`:''}`; // just the name; tapping it opens the show
+    show.innerHTML=`<b dir="auto">${esc(nm(f.name))}</b>`; // just the name; tapping it opens the show
     show.onclick=()=>open(f.e);
     now.hidden=false;
     if(list.length>1)load(list[(at+1)%list.length]);
@@ -61,13 +57,13 @@ setStill(still);
 new ResizeObserver(()=>list.forEach(f=>f.el&&fit(f))).observe(box);
 document.addEventListener('visibilitychange',()=>{clearTimeout(timer);if(!document.hidden&&!still&&at>=0)timer=setTimeout(go,3000)});
 function start(){
-  for(const [m,part,keep,by,byHe] of FACES){
-    const e=DATA.events.find(e=>e.date>=today()&&e.musician===m&&/^https:/.test(e.image||''));
-    if(e)list.push({e,part,keep,by:HE?byHe:by,name:actName(e)});
+  for(const [m,post,part,keep] of FACES){
+    const e=DATA.events.find(e=>e.date>=today()&&e.musician===m);
+    if(e)list.push({e,post,part,keep,name:actName(e)});
   }
   const p=new URLSearchParams(location.search).get('face');
   if(p!==null)setStill(true); // ?face=3 opens on one picture and stays there
-  at=(p!==null?+p:Math.floor(Math.random()*list.length))-1; // a different one first on each visit
+  at=(p!==null?+p:0)-1; // the first name on the list opens
   go();
 }
 // The shows may already be in by the time this file loads
