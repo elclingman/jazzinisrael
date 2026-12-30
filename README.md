@@ -82,5 +82,5 @@ For a new show the scan can add `titleHe` (short name, only as the artist or ven
 
 ## Tag form
 
-"@ Add a venue or musician" (top right; `tag.js`, dialog in `index.html`) emails the Instagram name to the curator through FormSubmit, subject
+"@ Add a venue or artist" (top right; `tag.js`, dialog in `index.html`) emails the Instagram name to the curator through FormSubmit, subject
 `jazzinisrael tag: @name`. Nothing is added to the scan by itself: the scan has to read those emails. Keep its look in `styles.css`.

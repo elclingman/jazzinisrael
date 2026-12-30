@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261230b">
+<link rel="stylesheet" href="styles.css?v=20261230c">
 </head>
 <body>
 <script>/* language: ?lang=he or ?lang=en, then the last choice, then English */
@@ -23,7 +23,7 @@
 if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rtl'}}</script>
 <header class="bar">
   <a class="logo" href="#top" aria-label="jazzinisrael, home">jazz<span>in</span>israel<span>.</span></a>
-  <button class="tag-open" type="button" data-tag><b aria-hidden="true">@</b><span data-he="הוספת מקום או אמן">Add a venue or musician</span></button>
+  <button class="tag-open" type="button" data-tag><b aria-hidden="true">@</b><span data-he="הוספת מקום או אמן">Add a venue or artist</span></button>
 </header>
 <section class="hero" id="top">
   <img class="art" src="assets/jazz-art.webp" width="1179" height="1468" alt="">
@@ -55,12 +55,12 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
 <footer>
   <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
   <p data-he="הופעות ממקומות וממוזיקאים בכל הארץ. כדאי תמיד לבדוק את הפוסט או את קישור הכרטיסים לפני שיוצאים.">Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
-  <p><button class="tag-link" type="button" data-tag data-he="הוספת מקום או אמן">Add a venue or musician</button></p>
+  <p><button class="tag-link" type="button" data-tag data-he="הוספת מקום או אמן">Add a venue or artist</button></p>
   <p class="credit"><span data-he="אוצר:">curated by</span> <a href="https://www.instagram.com/elclingman/" id="ig" rel="noopener" aria-label="@elclingman on Instagram">@elclingman</a></p>
 </footer>
 <dialog class="tag" id="tagDialog" aria-labelledby="tagTitle">
   <button class="tag-close" type="button" aria-label="Close" data-he-label="סגירה"></button>
-  <h2 id="tagTitle" data-he="הוספת מקום או אמן">Add a venue or musician</h2>
+  <h2 id="tagTitle" data-he="הוספת מקום או אמן">Add a venue or artist</h2>
   <p data-he="כתבו את השם שלהם באינסטגרם, ונחפש את ההופעות.">Give us their Instagram name and we’ll look for their shows.</p>
   <form id="tagForm" novalidate>
     <label class="tag-field"><span aria-hidden="true">@</span><input id="tagHandle" name="handle" placeholder="name" aria-label="Instagram name" data-he-label="שם באינסטגרם" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="120"></label>
@@ -69,8 +69,8 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
   </form>
   <p class="tag-msg" id="tagMsg" role="status"></p>
 </dialog>
-<script src="app.js?v=20261230b"></script>
+<script src="app.js?v=20261230c"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
-<script src="tag.js?v=20261230b"></script>
+<script src="tag.js?v=20261230c"></script>
 </body>
 </html>
