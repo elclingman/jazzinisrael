@@ -42,6 +42,7 @@ function show(h,all){
     <p class="tag-else">${T('Not them?','לא הם?')} ${all.filter(x=>x!==h).map(x=>`<button type="button" class="tag-try" data-h="${x}"><bdi dir="ltr">@${x}</bdi></button>`).join(' ')}
     <a target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent(input.value.trim().replace(/^@/,'')+' instagram')}">${T('Search for the name','חיפוש השם')}</a></p>`;
   frame=document.createElement('iframe');
+  frame.scrolling='no';
   frame.title=T(`@${h} on Instagram`,`@${h} באינסטגרם`);
   frame.src=`https://www.instagram.com/${h}/embed/`;
   found.firstElementChild.append(frame);
@@ -78,7 +79,7 @@ addEventListener('message',e=>{
 input.oninput=()=>{
   clearTimeout(timer);say('');showKnown(input.value);
   if(spellings(input.value)[0]!==tried[0]){handle='';tried=[];clearTimeout(wait);frame=null;found.hidden=true;found.innerHTML=''}
-  if(input.value.trim().length>2)timer=setTimeout(look,900); // once they stop typing
+  if(known.hidden&&input.value.trim().length>2)timer=setTimeout(look,900); // once they stop typing; if we already have them, only when they press Find
 };
 form.onsubmit=e=>{e.preventDefault();clearTimeout(timer);input.blur();look(true)};
 async function add(h){
