@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T16:12:17.588Z",
+  "updatedAt": "2026-12-30T16:14:30.950Z",
   "events": [
     {
       "date": "2026-12-30",
@@ -18,7 +18,8 @@
       "about": "A desert jazz festival in Mitzpe Ramon built around Bach, with concerts, masterclasses and late-night jams across the town.",
       "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958107561_18420025807091547_2413796819222308099_n.heic?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ahOpTNLlRuMQ7kNvwFPfsGn&_nc_oc=AdqAGVkQn_5oOKyTerv2bcBjW3_zzmuYLp19TSWauO9NF7lsE_PLW3RMotVENpOc-JYIdHflsQp6X_M2_96wegV1&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=OYXbUz09LXngV2xA5yJaWw&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbNTdZ3aQVa9NH_3owbGmYdT96AD3ea-aDCxt-Mp7g7ug&oe=6B39C03F",
       "titleHe": "Jazz on the Edge — יום 3",
-      "aboutHe": "פסטיבל ג'אז מדברי במצפה רמון סביב באך, עם קונצרטים, כיתות אמן וג'אמים אל תוך הלילה ברחבי העיירה."
+      "aboutHe": "פסטיבל ג'אז מדברי במצפה רמון סביב באך, עם קונצרטים, כיתות אמן וג'אמים אל תוך הלילה ברחבי העיירה.",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -36,7 +37,8 @@
       "about": "Ralph Lauren plays a live jazz set.",
       "image": "",
       "titleHe": "",
-      "aboutHe": "Ralph Lauren מנגן סט ג'אז חי."
+      "aboutHe": "Ralph Lauren מנגן סט ג'אז חי.",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -54,7 +56,8 @@
       "about": "A candlelight New Year jazz concert with singer Sophie Chudnovsky and her band.",
       "image": "https://katalog.co.il/show/image/87256.jpg",
       "titleHe": "שנה חדשה בג׳אז (לאור נרות) — סופי צ׳ודנובסקי והלהקה",
-      "aboutHe": "קונצרט ג׳אז לשנה החדשה לאור נרות עם הזמרת סופי צ׳ודנובסקי ולהקתה."
+      "aboutHe": "קונצרט ג׳אז לשנה החדשה לאור נרות עם הזמרת סופי צ׳ודנובסקי ולהקתה.",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -72,7 +75,8 @@
       "image": "",
       "titleHe": "איריס ועופר פורטוגלי עם מקהלת הגוספל - כשגוספל פוגש פיוט",
       "aboutHe": "איריס ועופר פורטוגלי ומקהלת הגוספל שלהם פוגשים פיוטים ותפילות מהמסורת היהודית, במסגרת סדרת המוזיקה היהודית.",
-      "id": "c230e69096b9"
+      "id": "c230e69096b9",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -90,7 +94,8 @@
       "aboutHe": "קונצרט חגיגי של קלאסיקה וג'אז עם האחים בריל: בורודין בטיסה ג'אזית, בטהובן בסווינג ושופן לצידם.",
       "titleHe": "",
       "image": "",
-      "id": "a41994aa7898"
+      "id": "a41994aa7898",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -108,7 +113,8 @@
       "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
       "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
       "image": "",
-      "id": "279fbece7faf"
+      "id": "279fbece7faf",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -126,7 +132,8 @@
       "about": "Saxophonist Gilad Ronen hosts pianist Omri Mor.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b3115826968c070031347.png",
       "titleHe": "גלעד רונן מארח את עומרי מור",
-      "aboutHe": "הסקסופוניסט גלעד רונן מארח את הפסנתרן עומרי מור."
+      "aboutHe": "הסקסופוניסט גלעד רונן מארח את הפסנתרן עומרי מור.",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -144,7 +151,8 @@
       "about": "The Jerusalem Piyut Ensemble performs sacred Jewish piyut poetry set to music, for a hilula celebration.",
       "image": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/981236733_1862686772527051_2470903663537267357_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cl9D-5JrH38Q7kNvwG3nbe1&_nc_oc=AdpPpjW9e_kyWbz-Cu3QHS1MxtJAI6p2tktzI59UPlKGUAzlZLFIXdVlbhPEpX6s63DaKYDD6jecLFmp2u97mTGH&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=le3Oy4TlIYsf0sIl1QFMKQ&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZzWECF0iA-YLUPGI2qtE0X7I_x3GJqyMHdfWFCS8GVdg&oe=6B3994F0",
       "titleHe": "Jerusalem Piyut Ensemble — הילולה",
-      "aboutHe": "Jerusalem Piyut Ensemble מבצע פיוטים יהודיים קדושים שהולחנו, במסגרת חגיגת הילולה."
+      "aboutHe": "Jerusalem Piyut Ensemble מבצע פיוטים יהודיים קדושים שהולחנו, במסגרת חגיגת הילולה.",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -162,7 +170,8 @@
       "about": "Omri Bar Giora comes to AMAMA for a special, original show together with a new quintet made up of musicians and friends who are among the most prominent…",
       "image": "https://amamajazzroom.com/share/omri-bar-giora-quintet-3a8a9d9ace.jpg",
       "titleHe": "חמישיית עמרי בר־גיורא",
-      "aboutHe": "עמרי בר־גיורא מגיע ל־AMAMA למופע מיוחד ומקורי עם חמישייה חדשה של מוזיקאים וחברים מהבולטים ביותר…"
+      "aboutHe": "עמרי בר־גיורא מגיע ל־AMAMA למופע מיוחד ומקורי עם חמישייה חדשה של מוזיקאים וחברים מהבולטים ביותר…",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -180,7 +189,8 @@
       "aboutHe": "ערב ביג־בנד לשנה החדשה עם 22 נגנים ורפרטואר של סינטרה, טוני בנט, אלה פיצג'רלד ודיאנה קראל.",
       "titleHe": "",
       "image": "",
-      "id": "bf71ab4e65bc"
+      "id": "bf71ab4e65bc",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -236,7 +246,8 @@
       "about": "Shai Tsabari and Patrick Sabag’s Hallel Project sets Jewish liturgical texts to contemporary music.",
       "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/961630762_18090679685569938_6701309016656798360_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=d0DFV2POeSAQ7kNvwE877mD&_nc_oc=AdoY7GptF4xb25mGIO18qg7lYfSyB0JR2F2Q23XVghCd9hC_YeYC2gzQZkLUyO9nKFJtsPeiNz3PyyyJLK2SAmYH&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=SlGfQA1hhQi2qtyHQid2MA&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbYzOkub1hhea9vRPskeJba9Ij5kq8GDKpNKkfGEUyhRw&oe=6B39BB3E",
       "titleHe": "השקת פרויקט הלל (שי צברי ופטריק סבג)",
-      "aboutHe": "פרויקט הלל של שי צברי ופטריק סבג מלחין טקסטים ליטורגיים יהודיים למוזיקה עכשווית."
+      "aboutHe": "פרויקט הלל של שי צברי ופטריק סבג מלחין טקסטים ליטורגיים יהודיים למוזיקה עכשווית.",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -254,7 +265,8 @@
       "about": "Clarinetist and saxophonist Hillai Govreen joins her brother, guitarist Meittam Govreen, and her cousin, double bassist Omer Govreen, for a one-time…",
       "image": "https://amamajazzroom.com/share/govreen-3-0fae5575e8.jpg",
       "titleHe": "Hillai Govreen",
-      "aboutHe": "הקלרניתנית והסקסופוניסטית Hillai Govreen מצטרפת לאחיה, הגיטריסט Meittam Govreen, ולבן דודה, הקונטרבסיסט Omer Govreen, להופעה חד־פעמית…"
+      "aboutHe": "הקלרניתנית והסקסופוניסטית Hillai Govreen מצטרפת לאחיה, הגיטריסט Meittam Govreen, ולבן דודה, הקונטרבסיסט Omer Govreen, להופעה חד־פעמית…",
+      "status": ""
     },
     {
       "date": "2026-12-30",
@@ -272,7 +284,8 @@
       "about": "Clarinetist and saxophonist Hillai Govreen joins her brother, guitarist Meittam Govreen, and her cousin, double bassist Omer Govreen, for a one-time…",
       "image": "https://amamajazzroom.com/share/govreen-3-0fae5575e8.jpg",
       "titleHe": "",
-      "aboutHe": "הקלרניתנית והסקסופוניסטית Hillai Govreen מצטרפת לאחיה, הגיטריסט Meittam Govreen, ולבן דודה, הקונטרבסיסט Omer Govreen, למפגש חד־פעמי…"
+      "aboutHe": "הקלרניתנית והסקסופוניסטית Hillai Govreen מצטרפת לאחיה, הגיטריסט Meittam Govreen, ולבן דודה, הקונטרבסיסט Omer Govreen, למפגש חד־פעמי…",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -290,7 +303,8 @@
       "image": "",
       "titleHe": "להקת ג'עלה - מעגל תפילה בנחלאות",
       "aboutHe": "ג'עלה מובילה מעגל תפילה בנחלאות, עם מוזיקה ארץ־ישראלית חדשה ששורשיה במדבר יהודה.",
-      "id": "46c7a1c210e7"
+      "id": "46c7a1c210e7",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -308,7 +322,8 @@
       "about": "A desert jazz festival in Mitzpe Ramon built around Bach, with concerts, masterclasses and late-night jams across the town.",
       "image": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/958749546_18420190159091547_7856402559457580595_n.heic?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=KpxL2nYSp20Q7kNvwESpFo6&_nc_oc=AdqSM9COBL27P7J3TeO4lCuF7NayM2cl4goKeYu3R1h47oW01sICXGmCZ-hR39gbwyIUXrfXJDAMWnF3u-S59caC&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_gid=CkP1c-wALC6UCfTy9S8XPQ&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaM7J91juzTT-Sd8K4oA4vk5rydCjnUtEFT_gvgwwNi8w&oe=6B39B954",
       "titleHe": "ג'אז על הקצה, יום 4 (סילבסטר)",
-      "aboutHe": "פסטיבל ג'אז מדברי במצפה רמון הבנוי סביב באך, עם קונצרטים, כיתות אמן וג'אמים עד שעות הלילה המאוחרות ברחבי העיירה."
+      "aboutHe": "פסטיבל ג'אז מדברי במצפה רמון הבנוי סביב באך, עם קונצרטים, כיתות אמן וג'אמים עד שעות הלילה המאוחרות ברחבי העיירה.",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -326,7 +341,8 @@
       "aboutHe": "אירופה הבארוקית פוגשת את תימן הפיוטית: מוזיקה תימנית מסורתית שזורה בקלאסיקות של באך, עם ציון גולן כאורח מיוחד.",
       "titleHe": "באך פוגש את שבזי",
       "image": "",
-      "id": "30b3290a1679"
+      "id": "30b3290a1679",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -344,7 +360,8 @@
       "about": "Drummer Sol Monk plays a solo 360 show with sampler and original beats.",
       "image": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/981384678_122179599158675183_5408933618838919973_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=On7AVLPJMyIQ7kNvwEUrB8J&_nc_oc=AdraGgsedFu3YtbUHeRdMCqd2CbXkrVaXmNYhahgAbQU160SocnG8Pq3izPlrq-vdbKgJbYo-W9VqkXd3pwce-u9&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=jsGashi5Qw57_X990BXTWg&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYAY3gJW0uh_1Dtz8eqdIF07L8RI10j2Jk2T80j1yDSdA&oe=6B39BCD1",
       "titleHe": "Sol Monk + אורח Yonatan Levy — יום הולדת שנתיים ל־Amama",
-      "aboutHe": "המתופף Sol Monk בהופעת סולו 360 עם סמפלר וביטים מקוריים."
+      "aboutHe": "המתופף Sol Monk בהופעת סולו 360 עם סמפלר וביטים מקוריים.",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -362,7 +379,8 @@
       "aboutHe": "פרויקט דומיה של אלעד גבאי מביא פיוט ומקאמים לבית הקונפדרציה בערב השנה החדשה.",
       "titleHe": "דומיה",
       "image": "",
-      "id": "98aaa510ebd1"
+      "id": "98aaa510ebd1",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -380,7 +398,8 @@
       "aboutHe": "מועדון הג'אז של תיאטרון הסימטה מקבל את 2027 עם שלוש זמרות בג'אז, נשמה, פופ, דו־וופ ובלוז.",
       "titleHe": "להקת רגע במסיבת שנה חדשה 2027",
       "image": "",
-      "id": "1eab49b8405a"
+      "id": "1eab49b8405a",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -398,7 +417,8 @@
       "about": "Maja Carmey plays a live jazz set.",
       "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/960724905_18040005092916844_3835288388892879568_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2dw4OAi0OVkQ7kNvwHjcPn8&_nc_oc=Adr8fIGMAddJeSD9nyezCd0UCvjAQUibzUrWQkQVPY8ofV346igKeLhA1V7vpIKOrvNjS_JQiRfd-C-BSNkP_ils&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=u9wJzfeJ2vToqExHBkl5sg&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQanXWE0-_fhjOY7OW4QnD8b3mKP5U-A81cVcUjBf5Ozyg&oe=6B39A2D5",
       "titleHe": "",
-      "aboutHe": "Maja Carmey מנגנת סט ג'אז חי."
+      "aboutHe": "Maja Carmey מנגנת סט ג'אז חי.",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -416,7 +436,8 @@
       "about": "Yemen Blues blends Yemenite Jewish melodies with blues, funk and West African grooves, led by singer Ravid Kahalani.",
       "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/972858780_18185504392449494_7396286333031273329_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ddD_sIeQ_kYQ7kNvwHSOp-0&_nc_oc=AdoWMUBLnAvby5Hq3q3sWdzyeswC-FKewHhliT6QAZVZ9aWRRPc4TVwcKsKGvLIx7ngzF000rQWQg0fJfnwrTiIZ&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=P08c5TX7cYLmVStkpG0GEQ&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaJkTEvE2D-FjcDIGF7ZdrJJaKWEwjwFevkmh2F16PbiQ&oe=6B39AA91",
       "titleHe": "ימן בלוז",
-      "aboutHe": "ימן בלוז משלב מנגינות יהודיות־תימניות עם בלוז, פאנק וגרובים מערב־אפריקאיים, בהובלת הזמר רביד כחלני."
+      "aboutHe": "ימן בלוז משלב מנגינות יהודיות־תימניות עם בלוז, פאנק וגרובים מערב־אפריקאיים, בהובלת הזמר רביד כחלני.",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -434,7 +455,8 @@
       "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
       "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
       "image": "",
-      "id": "e5768c8c6afe"
+      "id": "e5768c8c6afe",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -452,7 +474,8 @@
       "about": "Black Florentin’s New Year’s Eve street party outside Hoodna Bar on Abarbanel Street.",
       "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/977822114_1216009957556831_8930315104911205482_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=AVq_Sf9E4qsQ7kNvwE7Uylc&_nc_oc=AdoNpo61VFRRiU0FW3LWbkRKoAFcdS8wLyIu-TuZ7RBQNGP218QXRM9YEmwTk43K1tr6LqOzZnX2VVqcWvzyPvAJ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=mT6i007Z45higF7_dM_v0g&_nc_ss=7970f&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQafJH_upu23PyX3g0WGB_ZZgTA3uppeZgG8rgtNSTlR9Q&oe=6B39AC90",
       "titleHe": "",
-      "aboutHe": "מסיבת הרחוב של Black Florentin לערב השנה האזרחית החדשה, מחוץ להודנא בר ברחוב אברבנאל."
+      "aboutHe": "מסיבת הרחוב של Black Florentin לערב השנה האזרחית החדשה, מחוץ להודנא בר ברחוב אברבנאל.",
+      "status": ""
     },
     {
       "date": "2026-12-31",
@@ -489,7 +512,8 @@
       "about": "A desert jazz festival in Mitzpe Ramon built around Bach, with concerts, masterclasses and late-night jams across the town.",
       "image": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/958232035_18420343717091547_1010703759048466846_n.heic?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6i04mn6oalsQ7kNvwFKtuzS&_nc_oc=AdrxtLrOLtbeQA100LRHGwHWzNvjWwG4TKrrjtINTq2IZgUpOXJNkGssIfU8nhoLBjSn0d3xAQoBNrFbbHHfFz2G&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_gid=JGunkENeC8R10P9WPdwSaA&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaMdu-qFksjOlVcuch2cTOsTxRyR1m_GViq36oylPy_tw&oe=6B39A096",
       "titleHe": "ג'אז על הקצה, יום 5",
-      "aboutHe": "פסטיבל ג'אז מדברי במצפה רמון סביב באך, עם קונצרטים, כיתות אמן וג'אמים עד שעות הלילה המאוחרות ברחבי העיירה."
+      "aboutHe": "פסטיבל ג'אז מדברי במצפה רמון סביב באך, עם קונצרטים, כיתות אמן וג'אמים עד שעות הלילה המאוחרות ברחבי העיירה.",
+      "status": ""
     },
     {
       "date": "2027-01-01",
@@ -507,7 +531,8 @@
       "about": "The Djamchid Sisters open a winter tour at AMAMA with a moving full-band show, featuring songs from their first and second albums and, of course, the new…",
       "image": "https://amamajazzroom.com/share/djamchid-sisters-cc0a680a07.jpg",
       "titleHe": "האחיות ג׳משיד",
-      "aboutHe": "האחיות ג׳משיד פותחות סיבוב חורף באממה במופע להקה מרגש, עם שירים מהאלבום הראשון והשני וכמובן החדש…"
+      "aboutHe": "האחיות ג׳משיד פותחות סיבוב חורף באממה במופע להקה מרגש, עם שירים מהאלבום הראשון והשני וכמובן החדש…",
+      "status": ""
     },
     {
       "date": "2027-01-01",
@@ -525,7 +550,8 @@
       "about": "Drummer Ahrele Kaminsky hosts a Friday-afternoon tribute to Ella Fitzgerald and Louis Armstrong, with Dvora Deri and Nissim Yemini.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b19063a31f1a920641391.png",
       "titleHe": "אהרלה קמינסקי מארח — מחווה לאלה ולואי",
-      "aboutHe": "המתופף אהרלה קמינסקי מארח מחווה של שישי בצהריים לאלה פיצג'רלד ולואי ארמסטרונג, עם דבורה דרעי וניסים ימיני."
+      "aboutHe": "המתופף אהרלה קמינסקי מארח מחווה של שישי בצהריים לאלה פיצג'רלד ולואי ארמסטרונג, עם דבורה דרעי וניסים ימיני.",
+      "status": ""
     },
     {
       "date": "2027-01-01",
@@ -543,7 +569,8 @@
       "about": "Ofer Landsberg + Yonatan Bernstein; 22:00 Late Night Hang w/ Lil Samana plays a live jazz set.",
       "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/960724905_18040005092916844_3835288388892879568_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2dw4OAi0OVkQ7kNvwHjcPn8&_nc_oc=Adr8fIGMAddJeSD9nyezCd0UCvjAQUibzUrWQkQVPY8ofV346igKeLhA1V7vpIKOrvNjS_JQiRfd-C-BSNkP_ils&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=u9wJzfeJ2vToqExHBkl5sg&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQanXWE0-_fhjOY7OW4QnD8b3mKP5U-A81cVcUjBf5Ozyg&oe=6B39A2D5",
       "titleHe": "Jazz Kissa Friday Service: Ofer Landsberg + Yonatan Bernstein; 22:00 Late Night Hang עם Lil Samana",
-      "aboutHe": "Ofer Landsberg + Yonatan Bernstein; בשעה 22:00 Late Night Hang עם Lil Samana בהופעת ג'אז חיה."
+      "aboutHe": "Ofer Landsberg + Yonatan Bernstein; בשעה 22:00 Late Night Hang עם Lil Samana בהופעת ג'אז חיה.",
+      "status": ""
     },
     {
       "date": "2027-01-01",
@@ -580,7 +607,8 @@
       "about": "A desert jazz festival in Mitzpe Ramon built around Bach, with concerts, masterclasses and late-night jams across the town.",
       "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958335476_18420504982091547_6350508468345910113_n.heic?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ut3bMJjO7-sQ7kNvwGvZxmh&_nc_oc=Adr2lhtkc5KL4EnY56oRJ9nmLXbhhX6QxivLxXMOD7bip-4eI6rz8R7GtDyTBn-czEc4RLngD8KMHVu-mSCbF3n_&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=NtfsES0BbeFziQdBjrpYvw&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaV4Iup6yH7JdVc2cqn9CEp8uUk2XPhe0gnCdObGfVw6A&oe=6B39B420",
       "titleHe": "ג׳אז על הקצה – יום 6",
-      "aboutHe": "פסטיבל ג׳אז מדברי במצפה רמון הבנוי סביב באך, עם קונצרטים, כיתות אמן וג׳אמים לתוך הלילה ברחבי העיירה."
+      "aboutHe": "פסטיבל ג׳אז מדברי במצפה רמון הבנוי סביב באך, עם קונצרטים, כיתות אמן וג׳אמים לתוך הלילה ברחבי העיירה.",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -598,7 +626,8 @@
       "postUrl": "https://www.instagram.com/p/Dhct8FcCj8H/",
       "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
       "image": "",
-      "id": "a33f072b4598"
+      "id": "a33f072b4598",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -616,7 +645,8 @@
       "image": "",
       "titleHe": "",
       "aboutHe": "הצמד הפולני אדם זגורסקי וקובה סקובורונסקי בהופעת הסיום של פסטיבל Jazz on the Edge במצפה רמון.",
-      "id": "1d0397c6ca71"
+      "id": "1d0397c6ca71",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -634,7 +664,8 @@
       "about": "Sarel Hacohen, a qanun player, creator and composer, brings to the stage music that moves between deep roots and a constant search for a contemporary…",
       "image": "https://amamajazzroom.com/share/trio-sarel-hacohen-0014ce7eff.jpg",
       "titleHe": "טריו שראל הכהן (קאנון)",
-      "aboutHe": "שראל הכהן, נגן קאנון, יוצר ומלחין, מביא לבמה מוזיקה הנעה בין שורשים עמוקים לחיפוש מתמיד אחר עכשווי…"
+      "aboutHe": "שראל הכהן, נגן קאנון, יוצר ומלחין, מביא לבמה מוזיקה הנעה בין שורשים עמוקים לחיפוש מתמיד אחר עכשווי…",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -652,7 +683,8 @@
       "about": "Shmulik Bodagov plays a full-band show at Shablul.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb66b8763a4156d192941909.jpg",
       "titleHe": "Shmulik Bodagov",
-      "aboutHe": "Shmulik Bodagov בהופעה עם להקה מלאה ב־Shablul."
+      "aboutHe": "Shmulik Bodagov בהופעה עם להקה מלאה ב־Shablul.",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -670,7 +702,8 @@
       "image": "",
       "titleHe": "ג'עלה",
       "aboutHe": "ג'עלה במוזיקה ארץ ישראלית חדשה, עם האורח עומר גונן.",
-      "id": "3a85a98fd7fe"
+      "id": "3a85a98fd7fe",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -688,7 +721,8 @@
       "aboutHe": "מופע סולו אינטימי במוצאי שבת בעין כרם: שירים מקוריים ממסורות המזרח ומן המקורות. כניסה חופשית, תשלום בכובע.",
       "titleHe": "יהוא שלם – מופע סולו בעין כרם",
       "image": "",
-      "id": "170fd4bbf139"
+      "id": "170fd4bbf139",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -706,7 +740,8 @@
       "about": "Dex and Comani launch the Mayoni album at Jazz Kissa.",
       "image": "",
       "titleHe": "",
-      "aboutHe": "Dex ו־Comani משיקים את האלבום Mayoni ב־Jazz Kissa."
+      "aboutHe": "Dex ו־Comani משיקים את האלבום Mayoni ב־Jazz Kissa.",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -724,7 +759,8 @@
       "about": "Blues and soul singer Sugar Queen joins trumpeter Michael Varekamp and saxophonist Alexander Beets for a journey from New Orleans to New York.",
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
-      "aboutHe": "הזמרת Sugar Queen, זמרת בלוז ונשמה, מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+      "aboutHe": "הזמרת Sugar Queen, זמרת בלוז ונשמה, מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק.",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -742,7 +778,8 @@
       "image": "",
       "titleHe": "",
       "aboutHe": "דניאל עברין ואריאל לקין בהופעה של ניסתר במזקקה.",
-      "id": "6705bd85b1b2"
+      "id": "6705bd85b1b2",
+      "status": ""
     },
     {
       "date": "2027-01-02",
@@ -760,7 +797,8 @@
       "about": "Dan Glickman X Idan Borovsky – two childhood friends, New York and Tel Aviv. They reunite on the AMAMA stage for an especially intimate and moving duo…",
       "image": "https://amamajazzroom.com/share/dan-glickman-x-idan-borovsky-206df5689c.jpg",
       "titleHe": "דן גליקמן ועידן בורובסקי",
-      "aboutHe": "דן גליקמן ועידן בורובסקי – שני חברי ילדות, ניו יורק ותל אביב. הם מתאחדים על במת אממא למופע דואו אינטימי ומרגש במיוחד…"
+      "aboutHe": "דן גליקמן ועידן בורובסקי – שני חברי ילדות, ניו יורק ותל אביב. הם מתאחדים על במת אממא למופע דואו אינטימי ומרגש במיוחד…",
+      "status": ""
     },
     {
       "date": "2027-01-03",
@@ -778,7 +816,8 @@
       "about": "Eran Weitz plays a live jazz set.",
       "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/985192410_17953728762377512_7907964568625632459_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-F2GRYeWpd8Q7kNvwFtvL_1&_nc_oc=AdofbC1Tinmk46r-WQ66ZkFQLmUOCYO1KnsTowKfHHYQQva0cIwViF9me658ZvNMkPYr6IfzGFzXn0Nca6TaL2I6&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BeBt2faRzSeF-m9OXwmddA&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbTYTZ-QDg5i9J4TO7GtU8v5P3fAGMErikvv5ILZAA-nA&oe=6B39BFAC",
       "titleHe": "Eran Weitz Trio + אורח סודי, חינם",
-      "aboutHe": "Eran Weitz בהופעת ג'אז חיה."
+      "aboutHe": "Eran Weitz בהופעת ג'אז חיה.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -796,7 +835,8 @@
       "titleHe": "ג'אם ג'אז בפרמטה",
       "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
-      "id": "a6464e5bb36f"
+      "id": "a6464e5bb36f",
+      "status": ""
     },
     {
       "date": "2027-01-03",
@@ -814,7 +854,8 @@
       "about": "A weekly Sunday residency — Adam Ben Amitay and rotating guests, late and loose.",
       "image": "https://amamajazzroom.com/share/adam-ben-amitai-residency-44cbf847d2.jpg",
       "titleHe": "אדם בן־אמיתי וחברים + במה פתוחה",
-      "aboutHe": "רזידנסי קבוע בימי ראשון — אדם בן־אמיתי ואורחים מתחלפים, מאוחר ומשוחרר."
+      "aboutHe": "רזידנסי קבוע בימי ראשון — אדם בן־אמיתי ואורחים מתחלפים, מאוחר ומשוחרר.",
+      "status": ""
     },
     {
       "date": "2027-01-03",
@@ -832,7 +873,8 @@
       "about": "The Jazz Incubator hosts Yaki Levy for an evening of live jazz.",
       "image": "",
       "titleHe": "חממת הג׳אז מארחים את יקי לוי",
-      "aboutHe": "חממת הג׳אז מארחת את יקי לוי לערב של ג׳אז חי."
+      "aboutHe": "חממת הג׳אז מארחת את יקי לוי לערב של ג׳אז חי.",
+      "status": ""
     },
     {
       "date": "2027-01-03",
@@ -850,7 +892,8 @@
       "about": "Blues and soul singer Sugar Queen joins trumpeter Michael Varekamp and saxophonist Alexander Beets for a journey from New Orleans to New York.",
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
-      "aboutHe": "זמרת הבלוז והסול Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+      "aboutHe": "זמרת הבלוז והסול Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק.",
+      "status": ""
     },
     {
       "date": "2027-01-03",
@@ -868,7 +911,8 @@
       "about": "Israel’s national jazz orchestra plays big-band jazz at Shablul.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b1ad0293d29f873713962.png",
       "titleHe": "Israel Jazz Orchestra",
-      "aboutHe": "תזמורת הג'אז הלאומית של ישראל מנגנת ביג־בנד ג'אז ב־Shablul."
+      "aboutHe": "תזמורת הג'אז הלאומית של ישראל מנגנת ביג־בנד ג'אז ב־Shablul.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -886,7 +930,8 @@
       "titleHe": "תרבות יום ב׳ — פרמטה",
       "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
       "notes": "Recurring weekly Monday; check weekly schedule post",
-      "id": "c2fda936ccb6"
+      "id": "c2fda936ccb6",
+      "status": ""
     },
     {
       "date": "2027-01-04",
@@ -904,7 +949,8 @@
       "about": "Blues and soul singer Sugar Queen joins trumpeter Michael Varekamp and saxophonist Alexander Beets for a journey from New Orleans to New York.",
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
-      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק.",
+      "status": ""
     },
     {
       "date": "2027-01-04",
@@ -922,7 +968,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6ab275ea93e55337434501.jpg",
       "titleHe": "התזמורת האנדלוסית הישראלית אשדוד ושמעון בוסקילה, ״קרוב לבית״",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל״קרוב לבית״, קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל״קרוב לבית״, קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "date": "2027-01-04",
@@ -940,7 +987,8 @@
       "about": "The premiere performance of Ofir Noy's new project. Original compositions will be played alongside reinterpreted songs.",
       "image": "https://amamajazzroom.com/share/ofir-noy-group-02c0e32d32.jpg",
       "titleHe": "אופיר נוי – מופע בכורה",
-      "aboutHe": "מופע הבכורה של הפרויקט החדש של אופיר נוי. ינוגנו יצירות מקוריות לצד שירים בפרשנות מחודשת."
+      "aboutHe": "מופע הבכורה של הפרויקט החדש של אופיר נוי. ינוגנו יצירות מקוריות לצד שירים בפרשנות מחודשת.",
+      "status": ""
     },
     {
       "date": "2027-01-04",
@@ -958,7 +1006,8 @@
       "about": "Pianist and composer Gil Shohat plays a Beethoven recital.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b16ddb866331301939296.png",
       "titleHe": "גיל שוחט — רסיטל בטהובן",
-      "aboutHe": "הפסנתרן והמלחין גיל שוחט מנגן רסיטל בטהובן."
+      "aboutHe": "הפסנתרן והמלחין גיל שוחט מנגן רסיטל בטהובן.",
+      "status": ""
     },
     {
       "date": "2027-01-04",
@@ -976,7 +1025,8 @@
       "about": "A jazz jam led by saxophonist and multi-instrumentalist Yuval Drabkin. Bring your instrument or just come to listen.",
       "image": "https://amamajazzroom.com/share/jazz-jam-darbukin-b9b2491fb9.jpg",
       "titleHe": "ג'אם JAMAMA בהובלת Yuval Drabkin",
-      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והמולטי־אינסטרומנטליסט Yuval Drabkin. הביאו כלי נגינה או פשוט בואו להקשיב."
+      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והמולטי־אינסטרומנטליסט Yuval Drabkin. הביאו כלי נגינה או פשוט בואו להקשיב.",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -994,7 +1044,8 @@
       "aboutHe": "הרכבי האקדמיה בירושלים פותחים את חודש ההופעות בנוקטורנו.",
       "titleHe": "",
       "image": "",
-      "id": "60efe6bb6daa"
+      "id": "60efe6bb6daa",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1012,7 +1063,8 @@
       "about": "Lahav Shani conducts Martha Argerich, saxophonist Rom Shani and the Israel Jazz Orchestra, pairing Tchaikovsky’s Nutcracker with Ellington and Strayhorn’s jazz version.",
       "image": "https://bonire.live/api/images/images/18cd0a6613e6e27db11388ff253a784f769a539eba008c28ade3be30a135169f.webp",
       "titleHe": "90 לפילהרמונית: קלאסי־ג׳אז — להב שני, מרתה ארגריץ׳, רום שני ותזמורת הג׳אז הישראלית",
-      "aboutHe": "להב שני מנצח על מרתה ארגריץ׳, הסקסופוניסט רום שני ותזמורת הג׳אז הישראלית, ומזווג את ״מפצח האגוזים״ של צ׳ייקובסקי עם גרסת הג׳אז של אלינגטון וסטרייהורן."
+      "aboutHe": "להב שני מנצח על מרתה ארגריץ׳, הסקסופוניסט רום שני ותזמורת הג׳אז הישראלית, ומזווג את ״מפצח האגוזים״ של צ׳ייקובסקי עם גרסת הג׳אז של אלינגטון וסטרייהורן.",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1030,7 +1082,8 @@
       "image": "https://bravo.israelinfo.co.il/show/image/360x248/86827.jpg?w=1200",
       "titleHe": "הגנגסטר ג'אז — לאוניד פטשקה וכוכבי ניו יורק",
       "aboutHe": "הפסנתרן לאוניד פטשקה מביא ערב בסגנון הארלם של סווינג לוהט, בלוז וג'אז וירטואוזי, עם האורחים מניו יורק אביגייל צ'ארלס וג'יקוב מיימון ותזמורת משטרת ישראל.",
-      "id": "065722b2fedb"
+      "id": "065722b2fedb",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1048,7 +1101,8 @@
       "aboutHe": "מועדון הג'אז של הקונסרבטוריון פותח את ינואר עם דואו פסנתר באולם אגר.",
       "titleHe": "",
       "image": "",
-      "id": "95f6242bb2fc"
+      "id": "95f6242bb2fc",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1066,7 +1120,8 @@
       "image": "",
       "titleHe": "אצלךָ בעולם | מופע מחווה למאיר בנאי",
       "aboutHe": "עשור למותו של מאיר בנאי: אלון עדר, ארקדי דוכין, יוגב גלוסמן, מעיין ליניק, נעם בנאי, רונה קינן ושולי רנד חוזרים לשיריו בספרייה הלאומית.",
-      "id": "98169d3efc1e"
+      "id": "98169d3efc1e",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1084,7 +1139,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6ab275ea93e55337434501.jpg",
       "titleHe": "התזמורת האנדלוסית הישראלית + שמעון בוסקילה",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה במופע \"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה במופע \"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1102,7 +1158,8 @@
       "about": "Ben Levi & Lee Shai, a duo of friends and musicians, perform their debut album, \"a Foggy day in Ramat Gan\" – an Israeli folk-jazz album with a production…",
       "image": "https://amamajazzroom.com/share/ben-levi-lee-shai-a-foggy-day-in-ramat-gan-a96859444c.jpg",
       "titleHe": "Ben Levi & Lee Shai, \"A Foggy Day in Ramat Gan\"",
-      "aboutHe": "Ben Levi & Lee Shai, צמד של חברים ומוזיקאים, מבצעים את אלבום הבכורה שלהם, \"a Foggy day in Ramat Gan\" – אלבום פולק־ג'אז ישראלי בהפקה…"
+      "aboutHe": "Ben Levi & Lee Shai, צמד של חברים ומוזיקאים, מבצעים את אלבום הבכורה שלהם, \"a Foggy day in Ramat Gan\" – אלבום פולק־ג'אז ישראלי בהפקה…",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1120,7 +1177,8 @@
       "about": "Amiel May plays a live jazz set.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b0808416a1e7552479398.png",
       "titleHe": "עמיאל מאי",
-      "aboutHe": "עמיאל מאי בהופעת ג׳אז חיה."
+      "aboutHe": "עמיאל מאי בהופעת ג׳אז חיה.",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1138,7 +1196,8 @@
       "about": "Blues and soul singer Sugar Queen joins trumpeter Michael Varekamp and saxophonist Alexander Beets for a journey from New Orleans to New York.",
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
-      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק.",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1156,7 +1215,8 @@
       "image": "",
       "titleHe": "",
       "aboutHe": "ערב מחווה למאיר בנאי, עשר שנים למותו, עם השירים האהובים בנוקטורנו LIVE בירושלים.",
-      "id": "042259d7ba0c"
+      "id": "042259d7ba0c",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1174,7 +1234,8 @@
       "about": "Hadas and Aviv perform as part of the High Beams series at the National Library.",
       "image": "",
       "titleHe": "הדס ואביב",
-      "aboutHe": "הדס ואביב מופיעים במסגרת סדרת \"אורות גבוהים\" בספרייה הלאומית."
+      "aboutHe": "הדס ואביב מופיעים במסגרת סדרת \"אורות גבוהים\" בספרייה הלאומית.",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1192,7 +1253,8 @@
       "about": "Blues guitarist and singer Lazer Lloyd plays a solo acoustic and electric set.",
       "image": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/985193386_18617572609071995_1713540323001816514_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GANb4_EkS-oQ7kNvwEfYoue&_nc_oc=Adr5OzatJxPbdIGEwkv88ck53t1ztLZwwS9O_f_0TrQJ4HXCmyt3JJhMuEmZ1XGMvk0KAXJOXFHrA3FxBR_xn8XN&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=NB7j7GMjljJTGu3ssjw9OA&_nc_ss=7970f&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQbsanJPaa-beMrLeje5CvXg_Ke2NYxmyKzSLO94pDtdgQ&oe=6B39AC5D",
       "titleHe": "Lazer Lloyd — סולו",
-      "aboutHe": "גיטריסט הבלוז והזמר Lazer Lloyd בהופעת סולו אקוסטית וחשמלית."
+      "aboutHe": "גיטריסט הבלוז והזמר Lazer Lloyd בהופעת סולו אקוסטית וחשמלית.",
+      "status": ""
     },
     {
       "date": "2027-01-05",
@@ -1210,7 +1272,8 @@
       "image": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/963117666_18005322777058540_3451511085706014516_n.png?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QJJzTwN8elQQ7kNvwE3bidm&_nc_oc=AdpUawX83t1y7ZFEngKQRRhb-j1bEiv55zq6jbDe0XJ_sI7GPIDvnUjAmn9XUCaMEGtxwHKdsZ9vcgRTYgh4f8z7&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=q8XJzhAYGSw35UcTHzdLxw&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYGZnwPajoZ9I50QSJ4xcZTyl6cT_MJRBFnYOmjfE2P4Q&oe=6B39B2EB",
       "id": "539e3655bc61",
       "titleHe": "",
-      "aboutHe": "רביעיית הג'אז Minuette מצטרפת לביג בנד המלא של חיפה על במה אחת."
+      "aboutHe": "רביעיית הג'אז Minuette מצטרפת לביג בנד המלא של חיפה על במה אחת.",
+      "status": ""
     },
     {
       "date": "2027-01-06",
@@ -1228,7 +1291,8 @@
       "about": "Pianist Maya Dunietz and guitarist Uzi Ramirez play as a duo in the Jazz at HaOgen series.",
       "image": "",
       "titleHe": "ג׳אז בעוגן: מאיה דוניץ ועוזי רמירז בדואט",
-      "aboutHe": "הפסנתרנית מאיה דוניץ והגיטריסט עוזי רמירז מנגנים בדואט במסגרת סדרת ג׳אז בעוגן."
+      "aboutHe": "הפסנתרנית מאיה דוניץ והגיטריסט עוזי רמירז מנגנים בדואט במסגרת סדרת ג׳אז בעוגן.",
+      "status": ""
     },
     {
       "date": "2027-01-06",
@@ -1246,7 +1310,8 @@
       "image": "",
       "titleHe": "אמיר בניון",
       "aboutHe": "אמיר בניון בהופעה בספרייה הלאומית במסגרת פסטיבל החורף.",
-      "id": "27c84afdea57"
+      "id": "27c84afdea57",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -1264,7 +1329,8 @@
       "titleHe": "ערב לא ברור — שי נצר",
       "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
       "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
-      "id": "159450e8d251"
+      "id": "159450e8d251",
+      "status": ""
     },
     {
       "date": "2027-01-06",
@@ -1282,7 +1348,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6ab275ea93e55337434501.jpg",
       "titleHe": "התזמורת האנדלוסית הישראלית + שמעון בוסקילה",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה במופע \"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה במופע \"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "date": "2027-01-06",
@@ -1300,7 +1367,8 @@
       "about": "Margarita Green comes to AMAMA for an electric band show and hosts the legendary Ifat Netz (The Witches).",
       "image": "https://amamajazzroom.com/share/margarita-green-band-special-guest-ifat-netz-3ed21c5024.jpg",
       "titleHe": "Margarita Green & Band, אורחת Ifat Netz",
-      "aboutHe": "Margarita Green מגיעה ל־AMAMA להופעת להקה חשמלית ומארחת את Ifat Netz האגדית (The Witches)."
+      "aboutHe": "Margarita Green מגיעה ל־AMAMA להופעת להקה חשמלית ומארחת את Ifat Netz האגדית (The Witches).",
+      "status": ""
     },
     {
       "date": "2027-01-06",
@@ -1318,7 +1386,8 @@
       "about": "Blues and soul singer Sugar Queen joins trumpeter Michael Varekamp and saxophonist Alexander Beets for a journey from New Orleans to New York.",
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
-      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק.",
+      "status": ""
     },
     {
       "date": "2027-01-06",
@@ -1336,7 +1405,8 @@
       "about": "Tamar Giladi sings Naomi Shemer in “Blues for Naomi.”",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b099034576d5198103533.png",
       "titleHe": "תמר גלעדי שרה נעמי שמר (\"בלוז לנעמי\")",
-      "aboutHe": "תמר גלעדי שרה נעמי שמר במופע \"בלוז לנעמי\"."
+      "aboutHe": "תמר גלעדי שרה נעמי שמר במופע \"בלוז לנעמי\".",
+      "status": ""
     },
     {
       "date": "2027-01-06",
@@ -1354,7 +1424,8 @@
       "about": "Shai Tsabari and Patrick Sabag’s Hallel Project sets Jewish liturgical texts to contemporary music.",
       "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/961630762_18090679685569938_6701309016656798360_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=d0DFV2POeSAQ7kNvwE877mD&_nc_oc=AdoY7GptF4xb25mGIO18qg7lYfSyB0JR2F2Q23XVghCd9hC_YeYC2gzQZkLUyO9nKFJtsPeiNz3PyyyJLK2SAmYH&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=SlGfQA1hhQi2qtyHQid2MA&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbYzOkub1hhea9vRPskeJba9Ij5kq8GDKpNKkfGEUyhRw&oe=6B39BB3E",
       "titleHe": "פרויקט הלל",
-      "aboutHe": "פרויקט הלל של שי צברי ופטריק סבג מלחין טקסטים ליטורגיים יהודיים למוזיקה עכשווית."
+      "aboutHe": "פרויקט הלל של שי צברי ופטריק סבג מלחין טקסטים ליטורגיים יהודיים למוזיקה עכשווית.",
+      "status": ""
     },
     {
       "date": "2027-01-06",
@@ -1372,7 +1443,8 @@
       "about": "Blues guitarist and singer Lazer Lloyd plays a solo acoustic and electric set.",
       "image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/985232605_18617848684071995_4493336534784504414_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=q6j-k4M8Xf8Q7kNvwEVJ9U4&_nc_oc=AdqBN8BtFVU3--Dh_5rG78XWz0AeigXG2CGjAIJmU54CRMv4t3STbvVISTZZiWZLbP_k5ykRIbNs8qUBj_G_94Mx&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=6pHZ1wHC1UY_F0PrG2LgKg&_nc_ss=7970f&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQY6dnRw5qTD47tDy4_DFs0ZRdBFZQueC_DO2TEsWA0rbA&oe=6B39BA79",
       "titleHe": "Lazer Lloyd — השקת אלבום אקוסטי",
-      "aboutHe": "גיטריסט הבלוז והזמר Lazer Lloyd בהופעת סולו אקוסטית וחשמלית."
+      "aboutHe": "גיטריסט הבלוז והזמר Lazer Lloyd בהופעת סולו אקוסטית וחשמלית.",
+      "status": ""
     },
     {
       "date": "2027-01-07",
@@ -1390,7 +1462,8 @@
       "aboutHe": "ג'אז חי ביום חמישי עם ארוחה ויין במסעדת באבא יאגה.",
       "titleHe": "",
       "image": "https://babayaga.co.il/wp-content/uploads/2026/12/JazzJanuary2027-EN.webp",
-      "id": "12bb0fee3794"
+      "id": "12bb0fee3794",
+      "status": ""
     },
     {
       "date": "2027-01-07",
@@ -1408,7 +1481,8 @@
       "about": "A weekly Thursday jam session of Breslev nigunim and Hasidic melodies played as jazz.",
       "image": "https://scontent-lax7-1.cdninstagram.com/v/t51.2885-19/489377366_1061360969345549_3253102686981705757_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GFZOKx0Nao5bTcUDAB3QaXuoVyUtbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI3LkMzIn0%3D&_nc_ohc=fT5cihoGpX8Q7kNvwHGT2z0&_nc_oc=AdqUUR9stB2MBfCHhwJYDnwtSY4bTK-xgZtpiAVsi-I7D8pEbibcsW1uk8n4okcpQoBlZHrNoKQZ9qjZ5yaG0VRp&_nc_zt=24&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_ss=7970f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb_3cSgqZtw7VyXzwkmaJ6EWG5BJTNc8756lCLHypdvWw&oe=6B39C84D",
       "titleHe": "ג'אם ג'אז ברסלב",
-      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות בנגינת ג'אז."
+      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות בנגינת ג'אז.",
+      "status": ""
     },
     {
       "date": "2027-01-07",
@@ -1426,7 +1500,8 @@
       "about": "Blues and soul singer Sugar Queen joins trumpeter Michael Varekamp and saxophonist Alexander Beets for a journey from New Orleans to New York.",
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
-      "aboutHe": "הזמרת Sugar Queen, זמרת בלוז ונשמה, מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+      "aboutHe": "הזמרת Sugar Queen, זמרת בלוז ונשמה, מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק.",
+      "status": ""
     },
     {
       "date": "2027-01-07",
@@ -1444,7 +1519,8 @@
       "about": "The Eldar Frige Organ Trio plays soul-jazz and groove in the Ilana Goor Museum.",
       "image": "",
       "titleHe": "אלדר פריג' אורגן טריו",
-      "aboutHe": "אלדר פריג' אורגן טריו מנגן סול־ג'אז וגרוב במוזיאון אילנה גור."
+      "aboutHe": "אלדר פריג' אורגן טריו מנגן סול־ג'אז וגרוב במוזיאון אילנה גור.",
+      "status": ""
     },
     {
       "date": "2027-01-07",
@@ -1462,7 +1538,8 @@
       "image": "https://bravo.israelinfo.co.il/show/image/360x248/86827.jpg?w=1200",
       "titleHe": "הגנגסטר ג'אז — לאוניד פטשקה וכוכבי ניו יורק",
       "aboutHe": "הפסנתרן לאוניד פטשקה מביא ערב בסגנון הארלם של סווינג לוהט, בלוז וג'אז וירטואוזי, עם האורחים מניו יורק אביגייל צ'ארלס וג'יקוב מיימון ותזמורת משטרת ישראל.",
-      "id": "b20143bb5a5b"
+      "id": "b20143bb5a5b",
+      "status": ""
     },
     {
       "date": "2027-01-07",
@@ -1480,7 +1557,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6ab275ea93e55337434501.jpg",
       "titleHe": "התזמורת האנדלוסית + שמעון בוסקילה",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל\"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל\"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "date": "2027-01-07",
@@ -1498,7 +1576,8 @@
       "about": "Avishai Cohen comes to AMAMA with “Unbiblical” – a new album and live show based on original music he composed to texts by Leonard Cohen from his final…",
       "image": "https://amamajazzroom.com/share/unbiblical-a6baafa0ed.jpg",
       "titleHe": "אבישי כהן — Unbiblical",
-      "aboutHe": "אבישי כהן מגיע ל־AMAMA עם ״Unbiblical״ — אלבום ומופע חי חדשים המבוססים על מוזיקה מקורית שהלחין לטקסטים של לאונרד כהן מהאחרונים שלו…"
+      "aboutHe": "אבישי כהן מגיע ל־AMAMA עם ״Unbiblical״ — אלבום ומופע חי חדשים המבוססים על מוזיקה מקורית שהלחין לטקסטים של לאונרד כהן מהאחרונים שלו…",
+      "status": ""
     },
     {
       "date": "2027-01-07",
@@ -1516,7 +1595,8 @@
       "about": "Ordinary Men pays tribute to Pink Floyd.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b09a5ad1e576546708592.png",
       "titleHe": "",
-      "aboutHe": "Ordinary Men במחווה לפינק פלויד."
+      "aboutHe": "Ordinary Men במחווה לפינק פלויד.",
+      "status": ""
     },
     {
       "date": "2027-01-07",
@@ -1534,7 +1614,8 @@
       "aboutHe": "דיוואן סאז במסע בין מסורות טורקיות, כורדיות, פרסיות ומרכז־אסייתיות.",
       "titleHe": "דיוואן סאז",
       "image": "",
-      "id": "2aa63a3b299b"
+      "id": "2aa63a3b299b",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -1552,7 +1633,8 @@
       "titleHe": "ג'אם בפרמטה",
       "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
       "notes": "Recurring weekly Thursday jam; check weekly schedule post",
-      "id": "dcd2ba54aef1"
+      "id": "dcd2ba54aef1",
+      "status": ""
     },
     {
       "date": "2027-01-08",
@@ -1570,7 +1652,8 @@
       "image": "",
       "titleHe": "תזמורות בהיכל - תזמורת הג'אז ביג בנד רחובות",
       "aboutHe": "קונצרט ביג בנד בבית העם רחובות, בניצוח גורי אגמון ועם הזמרת נועה בלומר.",
-      "id": "75820ff68c7c"
+      "id": "75820ff68c7c",
+      "status": ""
     },
     {
       "date": "2027-01-08",
@@ -1588,7 +1671,8 @@
       "about": "Gali Messika is a singer-songwriter and pianist who writes and composes personal, revealing songs about growing up, love, relationships, and the search…",
       "image": "https://amamajazzroom.com/share/gali-messika-acoustic-show-73cb77e159.jpg",
       "titleHe": "גלי מסיקה – הופעה אקוסטית",
-      "aboutHe": "גלי מסיקה היא זמרת־יוצרת ופסנתרנית, שכותבת ומלחינה שירים אישיים וחשופים על התבגרות, אהבה, יחסים והחיפוש…"
+      "aboutHe": "גלי מסיקה היא זמרת־יוצרת ופסנתרנית, שכותבת ומלחינה שירים אישיים וחשופים על התבגרות, אהבה, יחסים והחיפוש…",
+      "status": ""
     },
     {
       "date": "2027-01-08",
@@ -1606,7 +1690,8 @@
       "about": "Force Minor plays progressive, ethnic-tinged jazz.",
       "image": "https://shablul.smarticket.co.il/uploads/upld6193fdbdcffb6934043309.jpg",
       "titleHe": "Force Minor (ג'אז פרוגרסיבי/אתני)",
-      "aboutHe": "Force Minor מנגנת ג'אז פרוגרסיבי בניחוח אתני."
+      "aboutHe": "Force Minor מנגנת ג'אז פרוגרסיבי בניחוח אתני.",
+      "status": ""
     },
     {
       "date": "2027-01-08",
@@ -1624,7 +1709,8 @@
       "about": "Gali Alon sings Peggy Lee, with guest Omri Engel.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b205a94bd15c373625597.png",
       "titleHe": "גלי אלון שרה פגי לי, אורח: עמרי אנגל",
-      "aboutHe": "גלי אלון שרה פגי לי, עם האורח עמרי אנגל."
+      "aboutHe": "גלי אלון שרה פגי לי, עם האורח עמרי אנגל.",
+      "status": ""
     },
     {
       "date": "2027-01-08",
@@ -1642,7 +1728,8 @@
       "about": "Blues and soul singer Sugar Queen joins trumpeter Michael Varekamp and saxophonist Alexander Beets for a journey from New Orleans to New York.",
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
-      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -1660,7 +1747,8 @@
       "titleHe": "ג'אם סוף שבוע בפרמטה",
       "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Saturday jam; check weekly schedule post",
-      "id": "e5b303b1948c"
+      "id": "e5b303b1948c",
+      "status": ""
     },
     {
       "date": "2027-01-09",
@@ -1678,7 +1766,8 @@
       "about": "Divine, a six-piece live band, brings its tribute show to the great soul divas: Aretha Franklin, Tina Turner, Whitney Houston, Etta James, and more.",
       "image": "https://amamajazzroom.com/share/divine-a-tribute-to-the-women-of-soul-1e6076e226.jpg",
       "titleHe": "Divine — מחווה לסול",
-      "aboutHe": "Divine, להקה חיה בת שישה נגנים, מביאה מופע מחווה לדיוות הסול הגדולות: Aretha Franklin, Tina Turner, Whitney Houston, Etta James ועוד."
+      "aboutHe": "Divine, להקה חיה בת שישה נגנים, מביאה מופע מחווה לדיוות הסול הגדולות: Aretha Franklin, Tina Turner, Whitney Houston, Etta James ועוד.",
+      "status": ""
     },
     {
       "date": "2027-01-09",
@@ -1696,7 +1785,8 @@
       "about": "A tribute to the songs of Cat Stevens.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb683ed251ea4cc208483780.jpg",
       "titleHe": "מחווה לקט סטיבנס",
-      "aboutHe": "מחווה לשירי קט סטיבנס."
+      "aboutHe": "מחווה לשירי קט סטיבנס.",
+      "status": ""
     },
     {
       "date": "2027-01-09",
@@ -1714,7 +1804,8 @@
       "about": "Blues and soul singer Sugar Queen joins trumpeter Michael Varekamp and saxophonist Alexander Beets for a journey from New Orleans to New York.",
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
-      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+      "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק.",
+      "status": ""
     },
     {
       "date": "2027-01-09",
@@ -1732,7 +1823,8 @@
       "image": "https://scontent-mia3-2.cdninstagram.com/v/t51.82787-15/958911658_18133079258315687_7222874650554862104_n.jpg?stp=c270.0.810.810a_dst-jpg_e35_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uhdAYxq1fasQ7kNvwHMkXHV&_nc_oc=AdpijYTpOZ6phhs6aPSWiZ4mpP9mOo4Fpd-Xv72isA5uiAQx8cJxI35wqus-a5ArUexjNHYbCkK05L5s35Gd0RGz&_nc_zt=23&_nc_ht=scontent-mia3-2.cdninstagram.com&_nc_gid=sFfS6GwnJA5T1s6sn_pM5Q&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZewtXXlRueSolEwNwpHHWdCREVfIniTnQBbLIU1ee3pA&oe=6B39A3B7",
       "id": "267220003c44",
       "titleHe": "",
-      "aboutHe": "סט לילי מאוחר באממה עם שירים חדשים מהאלבום הקרוב של Itay Dalumi. אין כרטיסים — פשוט בואו."
+      "aboutHe": "סט לילי מאוחר באממה עם שירים חדשים מהאלבום הקרוב של Itay Dalumi. אין כרטיסים — פשוט בואו.",
+      "status": ""
     },
     {
       "date": "2027-01-09",
@@ -1750,7 +1842,8 @@
       "about": "Eyal Hai performs Al HaTafel live.",
       "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/966321497_18667046185004879_8961003985384776617_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ZDOJNfihvUgQ7kNvwH_29pr&_nc_oc=AdrjRoMWUPIwQxlNRbs45nEwdjJg-F8AaEwzbK1J6seUJKRPP8LlaBbve30xzZEK17mmcDzilbznCP6Vl_3rB4_Y&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=mPYB7Y0erg4THnpGwsMYhQ&_nc_ss=7970f&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQb0KC1LnUuWNw-lK8DuK0IhMrnsdIPk9VGYBEgvEPigeg&oe=6B39C596",
       "titleHe": "",
-      "aboutHe": "Eyal Hai מבצע את Al HaTafel בהופעה חיה."
+      "aboutHe": "Eyal Hai מבצע את Al HaTafel בהופעה חיה.",
+      "status": ""
     },
     {
       "date": "2027-01-10",
@@ -1768,7 +1861,8 @@
       "aboutHe": "מסע של בוקר יום ראשון בסיפורי חסידים ובשירי יידיש בנוקטורנו.",
       "titleHe": "",
       "image": "",
-      "id": "f13b906caf26"
+      "id": "f13b906caf26",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -1786,7 +1880,8 @@
       "titleHe": "ג'אם ג'אז בפרמטה",
       "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
-      "id": "17fa968a461d"
+      "id": "17fa968a461d",
+      "status": ""
     },
     {
       "date": "2027-01-10",
@@ -1804,7 +1899,8 @@
       "about": "A weekly Sunday residency — Adam Ben Amitay and rotating guests, late and loose.",
       "image": "https://amamajazzroom.com/share/adam-ben-amitai-residency-44cbf847d2.jpg",
       "titleHe": "Adam Ben Amitay & Friends + במה פתוחה",
-      "aboutHe": "רזידנסי שבועי בימי ראשון — Adam Ben Amitay ואורחים מתחלפים, מאוחר ומשוחרר."
+      "aboutHe": "רזידנסי שבועי בימי ראשון — Adam Ben Amitay ואורחים מתחלפים, מאוחר ומשוחרר.",
+      "status": ""
     },
     {
       "date": "2027-01-10",
@@ -1822,7 +1918,8 @@
       "about": "Maffua Brasil is a Brazilian jazz quintet playing bossa nova, samba-jazz and originals.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b02d30e2baea042870668.jpeg",
       "titleHe": "",
-      "aboutHe": "Maffua Brasil היא חמישיית ג'אז ברזילאית המנגנת בוסה נובה, סמבה־ג'אז ויצירות מקוריות."
+      "aboutHe": "Maffua Brasil היא חמישיית ג'אז ברזילאית המנגנת בוסה נובה, סמבה־ג'אז ויצירות מקוריות.",
+      "status": ""
     },
     {
       "date": "2027-01-11",
@@ -1840,7 +1937,8 @@
       "aboutHe": "יום ברזיל פותח את שבוע סדנאות הג'אז ע\"ש עוז מוזס ברימון, עם ענת כהן ומרסלו גונסלבס.",
       "titleHe": "",
       "image": "",
-      "id": "4814b5944abf"
+      "id": "4814b5944abf",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -1858,7 +1956,8 @@
       "titleHe": "תרבות יום ב׳ — פרמטה",
       "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
       "notes": "Recurring weekly Monday; check weekly schedule post",
-      "id": "d96bbb685537"
+      "id": "d96bbb685537",
+      "status": ""
     },
     {
       "date": "2027-01-11",
@@ -1876,7 +1975,8 @@
       "about": "The Jerusalem Piyut Ensemble performs sacred Jewish piyut poetry set to music, for a hilula celebration.",
       "image": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/981236733_1862686772527051_2470903663537267357_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cl9D-5JrH38Q7kNvwG3nbe1&_nc_oc=AdpPpjW9e_kyWbz-Cu3QHS1MxtJAI6p2tktzI59UPlKGUAzlZLFIXdVlbhPEpX6s63DaKYDD6jecLFmp2u97mTGH&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=le3Oy4TlIYsf0sIl1QFMKQ&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZzWECF0iA-YLUPGI2qtE0X7I_x3GJqyMHdfWFCS8GVdg&oe=6B3994F0",
       "titleHe": "אנסמבל הפיוט ירושלים – הילולת הבאבא סאלי",
-      "aboutHe": "אנסמבל הפיוט ירושלים מבצע פיוטים יהודיים קדושים בלחנים, בחגיגת הילולה."
+      "aboutHe": "אנסמבל הפיוט ירושלים מבצע פיוטים יהודיים קדושים בלחנים, בחגיגת הילולה.",
+      "status": ""
     },
     {
       "date": "2027-01-11",
@@ -1894,7 +1994,8 @@
       "about": "Students of the Jerusalem Academy’s jazz performance department play an evening of standards and originals.",
       "image": "",
       "titleHe": "ערב המחלקה לביצוע ג'אז באקדמיה למוסיקה ולמחול בירושלים",
-      "aboutHe": "סטודנטים מהמחלקה לביצוע ג'אז באקדמיה למוסיקה ולמחול בירושלים מנגנים ערב של סטנדרטים ויצירות מקוריות."
+      "aboutHe": "סטודנטים מהמחלקה לביצוע ג'אז באקדמיה למוסיקה ולמחול בירושלים מנגנים ערב של סטנדרטים ויצירות מקוריות.",
+      "status": ""
     },
     {
       "date": "2027-01-11",
@@ -1912,7 +2013,8 @@
       "aboutHe": "פיוטים עבריים בניחוח קבלי פוגשים מנגינות סופיות ושבתאיות בסדרת מקאם ירושלמי.",
       "titleHe": "",
       "image": "",
-      "id": "bf6315b067c6"
+      "id": "bf6315b067c6",
+      "status": ""
     },
     {
       "date": "2027-01-11",
@@ -1930,7 +2032,8 @@
       "about": "OH5's music was mostly written during the first COVID-19 lockdown, as a \"ping-pong\" of home recordings between Omer and Roi, in Israel and Spain.",
       "image": "https://amamajazzroom.com/share/hamsin-5b4aba8001.jpg",
       "titleHe": "OH5 — השקת \"Hamsin\"",
-      "aboutHe": "המוזיקה של OH5 נכתבה ברובה במהלך סגר הקורונה הראשון, כ\"פינג־פונג\" של הקלטות ביתיות בין Omer ל־Roi, בישראל ובספרד."
+      "aboutHe": "המוזיקה של OH5 נכתבה ברובה במהלך סגר הקורונה הראשון, כ\"פינג־פונג\" של הקלטות ביתיות בין Omer ל־Roi, בישראל ובספרד.",
+      "status": ""
     },
     {
       "date": "2027-01-11",
@@ -1948,7 +2051,8 @@
       "about": "Second Opinion is a jazz-fusion nonet playing original, groove-driven music.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b06f5c3a8b84862405090.jpg",
       "titleHe": "",
-      "aboutHe": "Second Opinion הוא נונט ג׳אז־פיוז׳ן המנגן מוזיקה מקורית מונעת־גרוב."
+      "aboutHe": "Second Opinion הוא נונט ג׳אז־פיוז׳ן המנגן מוזיקה מקורית מונעת־גרוב.",
+      "status": ""
     },
     {
       "date": "2027-01-11",
@@ -1966,7 +2070,8 @@
       "image": "",
       "titleHe": "תמיר פרידריך — לשון האש",
       "aboutHe": "תמיר פרידריך מגיע לתיבה בהרכב מלא לנגן שירים מאלבום הבכורה שלו, לשון האש.",
-      "id": "807329887afd"
+      "id": "807329887afd",
+      "status": ""
     },
     {
       "date": "2027-01-11",
@@ -1984,7 +2089,8 @@
       "about": "A jazz jam led by saxophonist and multi-instrumentalist Yuval Drabkin. Bring your instrument or just come to listen.",
       "image": "https://amamajazzroom.com/share/jazz-jam-darbukin-b9b2491fb9.jpg",
       "titleHe": "",
-      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והרב־נגן Yuval Drabkin. הביאו כלי נגינה או בואו רק להקשיב."
+      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והרב־נגן Yuval Drabkin. הביאו כלי נגינה או בואו רק להקשיב.",
+      "status": ""
     },
     {
       "date": "2027-01-12",
@@ -2002,7 +2108,8 @@
       "about": "Clarinetist Anat Cohen joins the Rimon Jam, followed by an open jam session.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b1fb99254181900004157.jpg",
       "titleHe": "ג'ם רימון עם ענת כהן + מרסלו גונסלבס, ואחריו ג'אם פתוח",
-      "aboutHe": "הקלרניתנית ענת כהן מצטרפת לג'ם רימון, ואחריו ג'אם סשן פתוח."
+      "aboutHe": "הקלרניתנית ענת כהן מצטרפת לג'ם רימון, ואחריו ג'אם סשן פתוח.",
+      "status": ""
     },
     {
       "date": "2027-01-12",
@@ -2020,7 +2127,8 @@
       "aboutHe": "מורי מחלקת הג'אז של הקונסרבטוריון מנגנים כשביעייה, Major 7.",
       "titleHe": "",
       "image": "",
-      "id": "4e103277c750"
+      "id": "4e103277c750",
+      "status": ""
     },
     {
       "date": "2027-01-12",
@@ -2038,7 +2146,8 @@
       "aboutHe": "ערב הרכבים רב־תחומי של האקדמיה בירושלים, כולל הרכב הג'אז המגרבי בהובלת עומרי מור.",
       "titleHe": "",
       "image": "",
-      "id": "99b379d5dc18"
+      "id": "99b379d5dc18",
+      "status": ""
     },
     {
       "date": "2027-01-12",
@@ -2056,7 +2165,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6ab275ea93e55337434501.jpg",
       "titleHe": "התזמורת האנדלוסית + שמעון בוסקילה",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל\"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל\"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "date": "2027-01-12",
@@ -2074,7 +2184,8 @@
       "about": "Harel Tayri is a singer-songwriter with a personal, vulnerable voice, who shaped his musical path after years of street performances across Jerusalem…",
       "image": "https://amamajazzroom.com/share/harel-tayri-acoustic-show-1d418cd777.jpg",
       "titleHe": "",
-      "aboutHe": "Harel Tayri הוא זמר־יוצר עם קול אישי ופגיע, שעיצב את דרכו המוזיקלית אחרי שנים של הופעות רחוב ברחבי ירושלים…"
+      "aboutHe": "Harel Tayri הוא זמר־יוצר עם קול אישי ופגיע, שעיצב את דרכו המוזיקלית אחרי שנים של הופעות רחוב ברחבי ירושלים…",
+      "status": ""
     },
     {
       "date": "2027-01-12",
@@ -2092,7 +2203,8 @@
       "aboutHe": "אמיתי אריכא ופרויקט D-ONE בביצוע שירת דיוואן יהודית־תימנית.",
       "titleHe": "",
       "image": "",
-      "id": "df14bd58a5d1"
+      "id": "df14bd58a5d1",
+      "status": ""
     },
     {
       "date": "2027-01-12",
@@ -2110,7 +2222,8 @@
       "about": "The Hoodna Orchestra is a ten-piece Tel Aviv collective playing Afrobeat, Ethio-jazz, funk and groove.",
       "image": "",
       "titleHe": "",
-      "aboutHe": "Hoodna Orchestra הוא קולקטיב תל־אביבי בן עשרה נגנים המנגן אפרוביט, אתיו־ג׳אז, פאנק וגרוב."
+      "aboutHe": "Hoodna Orchestra הוא קולקטיב תל־אביבי בן עשרה נגנים המנגן אפרוביט, אתיו־ג׳אז, פאנק וגרוב.",
+      "status": ""
     },
     {
       "date": "2027-01-12",
@@ -2128,7 +2241,8 @@
       "about": "Electric Zoo plays a live set with Gagi, back from a period in England.",
       "image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/948790920_18647761102028277_6583438467775078248_n.jpg?stp=c435.0.1305.1305a_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ecrpWOTU2iUQ7kNvwGkAHgm&_nc_oc=AdppNCJV8-4MuNnlJFkuz2hIPSshkh3l9Ca23PPD6hR3banE3zgouR8zAEHnSwMhHLdFamXCaxr5RaYuH_8Pg-1j&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=0FtJVDybUGt_XYdqe5ea1g&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZDqL0bjFb3mqF5e55WzNd43rd_EI-f_uQvX1PWqVZOog&oe=6B39A563",
       "titleHe": "אלקטריק זו + גאגי",
-      "aboutHe": "אלקטריק זו מופיעה בהופעה חיה עם גאגי, שחזר מתקופה באנגליה."
+      "aboutHe": "אלקטריק זו מופיעה בהופעה חיה עם גאגי, שחזר מתקופה באנגליה.",
+      "status": ""
     },
     {
       "date": "2027-01-13",
@@ -2146,7 +2260,8 @@
       "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/958153804_18109971818639491_332065423382089470_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JML1mkl1_XIQ7kNvwGuuSoI&_nc_oc=AdqM2plO3gyuf8pPuUCfHtJaEm9B1X04SCEVSPFKG-EyOx1JAXoOZ8U4xt8tMiQH3W5mQaBf3cQIE6qhAeCD6yRJ&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=yBuEVgcwRSTqhca7gO0dGQ&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQYaejaRpTEimjFbT_PXFvgvUFw48hqJI9JlGQ70Rz3j7g&oe=6B39D10E",
       "id": "908154ceb1cd",
       "titleHe": "Ariel Bart & Toscanini String Quartet",
-      "aboutHe": "נגנית המפוחית הכרומטית Ariel Bart פוגשת את Toscanini String Quartet, עם Omri Bar Giora בגיטרות, במעבר בין יצירותיה המקוריות לרפרטואר קלאסי."
+      "aboutHe": "נגנית המפוחית הכרומטית Ariel Bart פוגשת את Toscanini String Quartet, עם Omri Bar Giora בגיטרות, במעבר בין יצירותיה המקוריות לרפרטואר קלאסי.",
+      "status": ""
     },
     {
       "date": "2027-01-13",
@@ -2164,7 +2279,8 @@
       "about": "Saxophonist Daniel Zamir’s trio plays Jewish jazz, nigunim and originals.",
       "image": "",
       "titleHe": "שלישיית דניאל זמיר (ג'אז יהודי), ג'אז בעוגן",
-      "aboutHe": "שלישיית הסקסופוניסט דניאל זמיר מנגנת ג'אז יהודי, ניגונים ויצירות מקוריות."
+      "aboutHe": "שלישיית הסקסופוניסט דניאל זמיר מנגנת ג'אז יהודי, ניגונים ויצירות מקוריות.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -2182,7 +2298,8 @@
       "titleHe": "ערב לא ברור — שי נצר",
       "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
       "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
-      "id": "e20bc783431f"
+      "id": "e20bc783431f",
+      "status": ""
     },
     {
       "date": "2027-01-13",
@@ -2200,7 +2317,8 @@
       "about": "Azúcar is a salsa band that brings together Latin and Israeli musicians with a deep love for the salsa style of yesterday and today.",
       "image": "https://amamajazzroom.com/share/az-car-c09a22f14c.jpg",
       "titleHe": "",
-      "aboutHe": "Azúcar היא להקת סלסה המפגישה מוזיקאים לטיניים וישראלים עם אהבה עמוקה לסגנון הסלסה של אתמול ושל היום."
+      "aboutHe": "Azúcar היא להקת סלסה המפגישה מוזיקאים לטיניים וישראלים עם אהבה עמוקה לסגנון הסלסה של אתמול ושל היום.",
+      "status": ""
     },
     {
       "date": "2027-01-13",
@@ -2218,7 +2336,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6ab275ea93e55337434501.jpg",
       "titleHe": "התזמורת האנדלוסית הישראלית + שמעון בוסקילה",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה במופע \"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה במופע \"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "date": "2027-01-13",
@@ -2236,7 +2355,8 @@
       "about": "Kings of Soul, also known as The Jockers, play soul classics.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b0c60303e85a079399877.png",
       "titleHe": "Kings of Soul (The Jockers)",
-      "aboutHe": "Kings of Soul, הידועים גם כ־The Jockers, מנגנים קלאסיקות סול."
+      "aboutHe": "Kings of Soul, הידועים גם כ־The Jockers, מנגנים קלאסיקות סול.",
+      "status": ""
     },
     {
       "date": "2027-01-13",
@@ -2254,7 +2374,8 @@
       "aboutHe": "הגיטריסט עמית דגן מביא את מופע הלהקה שלו לנוקטורנו בירושלים.",
       "titleHe": "עמית דגן",
       "image": "",
-      "id": "2591a34f30ac"
+      "id": "2591a34f30ac",
+      "status": ""
     },
     {
       "date": "2027-01-14",
@@ -2272,7 +2393,8 @@
       "aboutHe": "ג'אז חי ביום חמישי עם ארוחה ויין במסעדת באבא יאגה.",
       "titleHe": "",
       "image": "https://babayaga.co.il/wp-content/uploads/2026/12/JazzJanuary2027-EN.webp",
-      "id": "eaa63aa79edc"
+      "id": "eaa63aa79edc",
+      "status": ""
     },
     {
       "date": "2027-01-14",
@@ -2290,7 +2412,8 @@
       "about": "BarDak plays a live set at HaKaron.",
       "image": "https://scontent-lax7-1.cdninstagram.com/v/t51.82787-15/972159846_17917331130596823_1851031835986403021_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3EYO7wHreWcQ7kNvwF0YwTs&_nc_oc=AdqqmyuRQYzBwdHVAZxukrKQvshfBux6pqiK_7Drba3Ii1KJCJ3syVt7-XA-OQnRdZfZbIhwX9H5vGubgEUpXTqL&_nc_zt=23&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_gid=nhmdYaKHgpa8SKMHWzhnHQ&_nc_ss=7970f&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQaukBg-YQEaSL7VGBnFDlb4oPuc4an1YUy1wQySMK8Y0w&oe=6B3997B0",
       "titleHe": "",
-      "aboutHe": "BarDak מנגנים סט חי בקרון."
+      "aboutHe": "BarDak מנגנים סט חי בקרון.",
+      "status": ""
     },
     {
       "date": "2027-01-14",
@@ -2308,7 +2431,8 @@
       "about": "A weekly Thursday jam session of Breslev nigunim and Hasidic melodies played as jazz.",
       "image": "https://scontent-lax7-1.cdninstagram.com/v/t51.2885-19/489377366_1061360969345549_3253102686981705757_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GFZOKx0Nao5bTcUDAB3QaXuoVyUtbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI3LkMzIn0%3D&_nc_ohc=fT5cihoGpX8Q7kNvwHGT2z0&_nc_oc=AdqUUR9stB2MBfCHhwJYDnwtSY4bTK-xgZtpiAVsi-I7D8pEbibcsW1uk8n4okcpQoBlZHrNoKQZ9qjZ5yaG0VRp&_nc_zt=24&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_ss=7970f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb_3cSgqZtw7VyXzwkmaJ6EWG5BJTNc8756lCLHypdvWw&oe=6B39C84D",
       "titleHe": "",
-      "aboutHe": "ג׳אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג׳אז."
+      "aboutHe": "ג׳אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג׳אז.",
+      "status": ""
     },
     {
       "date": "2027-01-14",
@@ -2326,7 +2450,8 @@
       "about": "Lotem Altmann plays a solo set, the last show of her winter tour.",
       "image": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/958103525_18662309620014189_3922918153130462516_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=zigumVHoyW8Q7kNvwHD77qp&_nc_oc=AdrU8iZAmUzv-ZVOU9QNEarsM3mOTbzJciUjHhy7IbZQQ8L0W8UtM8FT6J0sxz1iIX6xpIpzbztQxNyZrYX_L0tf&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=P-6MlNWpTGYRImNAfk0_Qg&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZhn04hh0ufh21BKpXW5tL0R7PaSZmjNJwrTT1BWcFZPw&oe=6B39A2A2",
       "titleHe": "לוטם אלטמן – סולו",
-      "aboutHe": "לוטם אלטמן במופע סולו, ההופעה האחרונה בסיבוב החורף שלה."
+      "aboutHe": "לוטם אלטמן במופע סולו, ההופעה האחרונה בסיבוב החורף שלה.",
+      "status": ""
     },
     {
       "date": "2027-01-14",
@@ -2344,7 +2469,8 @@
       "aboutHe": "הטריו של הפסנתרן ארי ערב מנגן ג'אז, מוזיקת עולם ויצירות מקוריות בהר הזיתים.",
       "titleHe": "",
       "image": "",
-      "id": "4fce30c9214b"
+      "id": "4fce30c9214b",
+      "status": ""
     },
     {
       "date": "2027-01-14",
@@ -2362,7 +2488,8 @@
       "about": "Saxophonist and wind player Gilad Ronen and guitarist Yoav Eshed bring \"Wind & Wood\" to AMAMA: a musical dialogue between breath and string, between free…",
       "image": "https://amamajazzroom.com/share/wind-wood-32a581c3a1.jpg",
       "titleHe": "Gilad Ronen \"Wind & Wood\" (שני סטים; עם Yoav Eshed לפי הפרסומים)",
-      "aboutHe": "הסקסופוניסט ונגן כלי הנשיפה Gilad Ronen והגיטריסט Yoav Eshed מביאים את \"Wind & Wood\" ל־AMAMA: דיאלוג מוזיקלי בין נשימה למיתר, בין חופש…"
+      "aboutHe": "הסקסופוניסט ונגן כלי הנשיפה Gilad Ronen והגיטריסט Yoav Eshed מביאים את \"Wind & Wood\" ל־AMAMA: דיאלוג מוזיקלי בין נשימה למיתר, בין חופש…",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -2380,7 +2507,8 @@
       "titleHe": "ג'אם בפרמטה",
       "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
       "notes": "Recurring weekly Thursday jam; check weekly schedule post",
-      "id": "6ea6fd7d22a3"
+      "id": "6ea6fd7d22a3",
+      "status": ""
     },
     {
       "date": "2027-01-14",
@@ -2398,7 +2526,8 @@
       "about": "Omer Chalamish launches her new album with a full band.",
       "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/948746976_18655057327003065_7927910220906710766_n.jpg?stp=c614.0.1843.1843a_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_hv4QwYQE-YQ7kNvwGfNfxK&_nc_oc=Adq3SKITJ1iXJtN9hY9n8qhfbgX8t-qwg2tRY_s9yBOCaV2MkLHpep_VBTKgRy8keOZRbOHOi4wWBERpBjmwzzAz&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=cTfSuqodMZ768MGwNaiPdg&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb7w_CM7xQMrlEd-LExotp8HW758ZNetfCb4jfkmTreVg&oe=6B39B57F",
       "titleHe": "",
-      "aboutHe": "Omer Chalamish משיקה את אלבומה החדש עם להקה מלאה."
+      "aboutHe": "Omer Chalamish משיקה את אלבומה החדש עם להקה מלאה.",
+      "status": ""
     },
     {
       "date": "2027-01-14",
@@ -2416,7 +2545,8 @@
       "about": "Kol HaShavua Lach revives Israeli music of 1967–1973, the era of Arik Einstein and HaHalonot HaGvohim.",
       "image": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/961422547_18101890025181449_1877042172851199320_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=OJeIF7XvjCAQ7kNvwHJcFbB&_nc_oc=Adpib0FKZdB22YcTTb2RxKSdA-LZN0zDLsPJLCSW0XyA1K5JJQF9zxr1TuxgdM8VAZL5UtJVRNt6VzIknhrDN5Ut&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=5LVSolm1U7cA38q32KDUyw&_nc_ss=7970f&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZ_NAnuWrOUdobe4wo2OvWXhuORPvdF6o0aEcWCabig0g&oe=6B39C9DC",
       "titleHe": "כל השבוע לך — מוזיקה ישראלית 1967–1973",
-      "aboutHe": "כל השבוע לך מחיה את המוזיקה הישראלית של 1967–1973, עידן אריק איינשטיין והחלונות הגבוהים."
+      "aboutHe": "כל השבוע לך מחיה את המוזיקה הישראלית של 1967–1973, עידן אריק איינשטיין והחלונות הגבוהים.",
+      "status": ""
     },
     {
       "date": "2027-01-15",
@@ -2434,7 +2564,8 @@
       "about": "HARINGMAN COLLECTIVE is a quintet that fuses acid jazz, R&B, and instrumental hip-hop into a raw, addictive, high-energy sound.",
       "image": "https://amamajazzroom.com/share/haringman-collective-da-da-da-2d75ecc313.jpg",
       "titleHe": "",
-      "aboutHe": "HARINGMAN COLLECTIVE היא חמישייה המשלבת אסיד ג'אז, R&B והיפ־הופ אינסטרומנטלי לצליל גולמי, ממכר ועתיר אנרגיה."
+      "aboutHe": "HARINGMAN COLLECTIVE היא חמישייה המשלבת אסיד ג'אז, R&B והיפ־הופ אינסטרומנטלי לצליל גולמי, ממכר ועתיר אנרגיה.",
+      "status": ""
     },
     {
       "date": "2027-01-15",
@@ -2452,7 +2583,8 @@
       "about": "Pianist Orit Wolf and Doron Rafaeli move between Bach and Africa, Chopin and jazz.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b0d19b002f10419493355.png",
       "titleHe": "Orit Wolf + Doron Rafaeli (באך/אפריקה, שופן/ג'אז)",
-      "aboutHe": "הפסנתרנית Orit Wolf ו־Doron Rafaeli נעים בין באך לאפריקה, בין שופן לג'אז."
+      "aboutHe": "הפסנתרנית Orit Wolf ו־Doron Rafaeli נעים בין באך לאפריקה, בין שופן לג'אז.",
+      "status": ""
     },
     {
       "date": "2027-01-15",
@@ -2470,7 +2602,8 @@
       "about": "Anna Spitz pays tribute to Barbra Streisand, the voice of Broadway.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6570524bb75d8952865801.jpg",
       "titleHe": "אנה שפיץ — מחווה לסטרייסנד",
-      "aboutHe": "אנה שפיץ חולקת כבוד לברברה סטרייסנד, קולה של ברודוויי."
+      "aboutHe": "אנה שפיץ חולקת כבוד לברברה סטרייסנד, קולה של ברודוויי.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -2488,7 +2621,8 @@
       "titleHe": "ג'אם סוף שבוע בפרמטה",
       "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Saturday jam; check weekly schedule post",
-      "id": "dbb53124643e"
+      "id": "dbb53124643e",
+      "status": ""
     },
     {
       "date": "2027-01-16",
@@ -2506,7 +2640,8 @@
       "about": "Penta Drive is six musicians on one stage, playing groove-driven jazz.",
       "image": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/968954525_17919133659475715_6407049307212606903_n.jpg?stp=c144.0.432.432a_dst-jpg_e35_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=i2QDOzpJNFYQ7kNvwGAvz-c&_nc_oc=AdpdGD0fVrw51pGN_xjCQlIgMYiorsMzk0nOZ-OUd7_oZdoL_6464GY72MS6Bmsh5a1x0HgWy5HvXbw-dzONSGCf&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&_nc_gid=uqNzFmRgZCoLWLyrJ7DCLA&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYjun38ThPF7AH3PT_m6SFtMZc1OvhWdNOshK2DyY56jA&oe=6B39A907",
       "titleHe": "",
-      "aboutHe": "Penta Drive הם שישה מוזיקאים על במה אחת, המנגנים ג׳אז מונע־גרוב."
+      "aboutHe": "Penta Drive הם שישה מוזיקאים על במה אחת, המנגנים ג׳אז מונע־גרוב.",
+      "status": ""
     },
     {
       "date": "2027-01-16",
@@ -2524,7 +2659,8 @@
       "about": "Saxophonist, composer, and improviser Albert Beger – one of the most important and influential figures in Israeli jazz, head of the improvisation track at…",
       "image": "https://amamajazzroom.com/share/albert-beger-quartet-95049e6855.jpg",
       "titleHe": "רביעיית אלברט בגר",
-      "aboutHe": "הסקסופוניסט, המלחין והמאלתר אלברט בגר – מהדמויות החשובות והמשפיעות בג'אז הישראלי, ראש מסלול האלתור ב…"
+      "aboutHe": "הסקסופוניסט, המלחין והמאלתר אלברט בגר – מהדמויות החשובות והמשפיעות בג'אז הישראלי, ראש מסלול האלתור ב…",
+      "status": ""
     },
     {
       "date": "2027-01-16",
@@ -2542,7 +2678,8 @@
       "about": "Pianist Gabriel Palatchi’s trio plays Latin jazz and tango.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6891d3cd9f51e923309149.jpg",
       "titleHe": "",
-      "aboutHe": "שלישיית הפסנתרן Gabriel Palatchi מנגנת ג'אז לטיני וטנגו."
+      "aboutHe": "שלישיית הפסנתרן Gabriel Palatchi מנגנת ג'אז לטיני וטנגו.",
+      "status": ""
     },
     {
       "date": "2027-01-16",
@@ -2560,7 +2697,8 @@
       "about": "Nitsan Kolko is an Israeli jazz pianist and composer based in New York, a graduate of The New School who has played alongside Amit Friedman at festivals…",
       "image": "https://amamajazzroom.com/share/nitsan-kolko-trio-96d51b2214.jpg",
       "titleHe": "Nitsan Kolko Trio",
-      "aboutHe": "Nitsan Kolko הוא פסנתרן ג'אז ומלחין ישראלי המתגורר בניו יורק, בוגר The New School, שניגן לצד Amit Friedman בפסטיבלים…"
+      "aboutHe": "Nitsan Kolko הוא פסנתרן ג'אז ומלחין ישראלי המתגורר בניו יורק, בוגר The New School, שניגן לצד Amit Friedman בפסטיבלים…",
+      "status": ""
     },
     {
       "date": "2027-01-17",
@@ -2578,7 +2716,8 @@
       "aboutHe": "צילום והרכב ג'אז של 12 נגנים חוגגים את ניו אורלינס, המקום בו נולד הג'אז.",
       "titleHe": "ניו אורלינס- המקום בו נולד הג'אז",
       "image": "",
-      "id": "5fe36c4cc595"
+      "id": "5fe36c4cc595",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -2596,7 +2735,8 @@
       "titleHe": "ג'אם ג'אז בפרמטה",
       "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
-      "id": "cf81185da8ac"
+      "id": "cf81185da8ac",
+      "status": ""
     },
     {
       "date": "2027-01-17",
@@ -2614,7 +2754,8 @@
       "about": "A weekly Sunday residency — Adam Ben Amitay and rotating guests, late and loose.",
       "image": "https://amamajazzroom.com/share/adam-ben-amitai-residency-44cbf847d2.jpg",
       "titleHe": "אדם בן אמיתי וחברים + במה פתוחה",
-      "aboutHe": "רזידנסי שבועי בימי ראשון — אדם בן אמיתי ואורחים מתחלפים, מאוחר ומשוחרר."
+      "aboutHe": "רזידנסי שבועי בימי ראשון — אדם בן אמיתי ואורחים מתחלפים, מאוחר ומשוחרר.",
+      "status": ""
     },
     {
       "date": "2027-01-17",
@@ -2632,7 +2773,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6ab275ea93e55337434501.jpg",
       "titleHe": "התזמורת האנדלוסית הישראלית + שמעון בוסקילה",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה במופע \"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה במופע \"קרוב לבית\", קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "date": "2027-01-17",
@@ -2650,7 +2792,8 @@
       "about": "Saxophonist Yiftah Karia brings his New York hard-bop sextet to Shablul.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2e79e3120cf289274033.png",
       "titleHe": "Yiftah Karia Sextet (הארד בופ, מניו יורק)",
-      "aboutHe": "הסקסופוניסט Yiftah Karia מביא את שישיית ההארד־בופ הניו־יורקית שלו ל־Shablul."
+      "aboutHe": "הסקסופוניסט Yiftah Karia מביא את שישיית ההארד־בופ הניו־יורקית שלו ל־Shablul.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -2668,7 +2811,8 @@
       "titleHe": "תרבות יום ב׳ — פרמטה",
       "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
       "notes": "Recurring weekly Monday; check weekly schedule post",
-      "id": "8001ba4b17b7"
+      "id": "8001ba4b17b7",
+      "status": ""
     },
     {
       "date": "2027-01-18",
@@ -2686,7 +2830,8 @@
       "aboutHe": "סיפור וכליזמר עוקבים אחר המוזיקה היהודית מהשטעטל דרך אמריקה ועד ישראל, עם 11 נגני כליזמר.",
       "titleHe": "",
       "image": "",
-      "id": "5c16ca6e43c8"
+      "id": "5c16ca6e43c8",
+      "status": ""
     },
     {
       "date": "2027-01-18",
@@ -2704,7 +2849,8 @@
       "aboutHe": "תלמידי מחלקת הג'אז של האקדמיה עולים לבמת נוקטורנו לערב מחלקה.",
       "titleHe": "",
       "image": "",
-      "id": "21904413f7e5"
+      "id": "21904413f7e5",
+      "status": ""
     },
     {
       "date": "2027-01-18",
@@ -2722,7 +2868,8 @@
       "about": "Zoe Dagan comes to AMAMA for an acoustic show. On stage, songs from her debut EP \"Transition Season,\" which she created and produced herself, will meet…",
       "image": "https://amamajazzroom.com/share/zoe-dagan-acoustic-show-59edf62d06.jpg",
       "titleHe": "",
-      "aboutHe": "Zoe Dagan מגיעה ל־AMAMA למופע אקוסטי. על הבמה ייפגשו שירי מיני־אלבום הבכורה שלה ״Transition Season״, שיצרה והפיקה בעצמה, עם…"
+      "aboutHe": "Zoe Dagan מגיעה ל־AMAMA למופע אקוסטי. על הבמה ייפגשו שירי מיני־אלבום הבכורה שלה ״Transition Season״, שיצרה והפיקה בעצמה, עם…",
+      "status": ""
     },
     {
       "date": "2027-01-18",
@@ -2740,7 +2887,8 @@
       "about": "The Yitzhaki Franco Quintet mixes jazz with Arabic music, swing and Latin rhythms.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b0e8efd453e2864207835.jpg",
       "titleHe": "חמישיית יצחקי פרנקו (ג'אז/ערבית/סווינג/לטיני)",
-      "aboutHe": "חמישיית יצחקי פרנקו משלבת ג'אז עם מוזיקה ערבית, סווינג ומקצבים לטיניים."
+      "aboutHe": "חמישיית יצחקי פרנקו משלבת ג'אז עם מוזיקה ערבית, סווינג ומקצבים לטיניים.",
+      "status": ""
     },
     {
       "date": "2027-01-18",
@@ -2758,7 +2906,8 @@
       "about": "A jazz jam led by saxophonist and multi-instrumentalist Yuval Drabkin. Bring your instrument or just come to listen.",
       "image": "https://amamajazzroom.com/share/jazz-jam-darbukin-b9b2491fb9.jpg",
       "titleHe": "",
-      "aboutHe": "ג׳אם ג׳אז בהובלת הסקסופוניסט והרב־נגן Yuval Drabkin. הביאו כלי נגינה או פשוט בואו להקשיב."
+      "aboutHe": "ג׳אם ג׳אז בהובלת הסקסופוניסט והרב־נגן Yuval Drabkin. הביאו כלי נגינה או פשוט בואו להקשיב.",
+      "status": ""
     },
     {
       "date": "2027-01-19",
@@ -2776,7 +2925,8 @@
       "aboutHe": "מחווה לקנונבול אדרלי מהרביעייה של רוברט אנצ'יפולובסקי במועדון הג'אז של הקונסרבטוריון.",
       "titleHe": "",
       "image": "",
-      "id": "000d6dad347e"
+      "id": "000d6dad347e",
+      "status": ""
     },
     {
       "date": "2027-01-19",
@@ -2794,7 +2944,8 @@
       "about": "Adi Butbika comes to AMAMA with an acoustic trio to play new songs from the album they produced in France.",
       "image": "https://amamajazzroom.com/share/adi-butbika-third-album-preview-95e7ee56e6.jpg",
       "titleHe": "Adi Butbika — הצצה לאלבום השלישי",
-      "aboutHe": "Adi Butbika מגיע ל־AMAMA עם טריו אקוסטי לנגן שירים חדשים מהאלבום שהפיקו בצרפת."
+      "aboutHe": "Adi Butbika מגיע ל־AMAMA עם טריו אקוסטי לנגן שירים חדשים מהאלבום שהפיקו בצרפת.",
+      "status": ""
     },
     {
       "date": "2027-01-19",
@@ -2812,7 +2963,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6ab275ea93e55337434501.jpg",
       "titleHe": "התזמורת האנדלוסית + בוסקילה",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל״קרוב לבית״, קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל״קרוב לבית״, קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "date": "2027-01-19",
@@ -2830,7 +2982,8 @@
       "about": "Singer Shlomit Aharon performs her best-known songs live.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb671fcef3cfe5c099970547.jpg",
       "titleHe": "שלומית אהרון",
-      "aboutHe": "הזמרת שלומית אהרון מבצעת בהופעה חיה את שיריה המוכרים ביותר."
+      "aboutHe": "הזמרת שלומית אהרון מבצעת בהופעה חיה את שיריה המוכרים ביותר.",
+      "status": ""
     },
     {
       "date": "2027-01-19",
@@ -2848,7 +3001,8 @@
       "aboutHe": "האחיות ג'משיד בהרכב מלא במזקקה.",
       "titleHe": "האחיות ג'משיד",
       "image": "",
-      "id": "1e5a4fad0c02"
+      "id": "1e5a4fad0c02",
+      "status": ""
     },
     {
       "date": "2027-01-19",
@@ -2866,7 +3020,8 @@
       "about": "After a year that saw the release of his debut album, \"Lives Close By,\" and shows across the country, both with the band and solo with a guitar, Avishai…",
       "image": "https://amamajazzroom.com/share/avishai-malka-band-celebrating-30-f2ef2e5862.jpg",
       "titleHe": "",
-      "aboutHe": "אחרי שנה שבה יצא אלבום הבכורה שלו, ״Lives Close By״, והופעות ברחבי הארץ, עם הלהקה וגם סולו עם גיטרה, Avishai…"
+      "aboutHe": "אחרי שנה שבה יצא אלבום הבכורה שלו, ״Lives Close By״, והופעות ברחבי הארץ, עם הלהקה וגם סולו עם גיטרה, Avishai…",
+      "status": ""
     },
     {
       "date": "2027-01-20",
@@ -2884,7 +3039,8 @@
       "about": "Pianist Katia Toobool’s trio plays the Jazz at HaOgen series in Jaffa Port.",
       "image": "",
       "titleHe": "ג'אז בעוגן: Katia Toobool Trio",
-      "aboutHe": "הטריו של הפסנתרנית Katia Toobool מנגן בסדרת ג'אז בעוגן בנמל יפו."
+      "aboutHe": "הטריו של הפסנתרנית Katia Toobool מנגן בסדרת ג'אז בעוגן בנמל יפו.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -2902,7 +3058,8 @@
       "titleHe": "ערב לא ברור — שי נצר",
       "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
       "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
-      "id": "105cb2bc78f6"
+      "id": "105cb2bc78f6",
+      "status": ""
     },
     {
       "date": "2027-01-20",
@@ -2920,7 +3077,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6ab275ea93e55337434501.jpg",
       "titleHe": "התזמורת האנדלוסית + בוסקילה",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל״קרוב לבית״, קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל״קרוב לבית״, קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "date": "2027-01-20",
@@ -2938,7 +3096,8 @@
       "about": "Portman-T are back at AMAMA to set the place on fire and spread the love and the gospel. Funk that shakes the soul.",
       "image": "https://amamajazzroom.com/share/portman-t-1c691e50c6.jpg",
       "titleHe": "",
-      "aboutHe": "Portman-T חוזרים לאממה כדי להדליק את המקום ולהפיץ אהבה ובשורה. פאנק שמרעיד את הנשמה."
+      "aboutHe": "Portman-T חוזרים לאממה כדי להדליק את המקום ולהפיץ אהבה ובשורה. פאנק שמרעיד את הנשמה.",
+      "status": ""
     },
     {
       "date": "2027-01-20",
@@ -2956,7 +3115,8 @@
       "about": "A flamenco tablao night of guitar, singing and dance.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b211d80e9a67148511653.png",
       "titleHe": "טבלאו פלמנקו",
-      "aboutHe": "ערב טבלאו פלמנקו של גיטרה, שירה וריקוד."
+      "aboutHe": "ערב טבלאו פלמנקו של גיטרה, שירה וריקוד.",
+      "status": ""
     },
     {
       "date": "2027-01-20",
@@ -2974,7 +3134,8 @@
       "aboutHe": "נטלי אוריון שרה שירי אהבה ונדודים סביב הים התיכון, כולל מהמסורת היהודית־ספרדית.",
       "titleHe": "נטלי אוריון",
       "image": "",
-      "id": "658d0e920389"
+      "id": "658d0e920389",
+      "status": ""
     },
     {
       "date": "2027-01-21",
@@ -2992,7 +3153,8 @@
       "aboutHe": "ג'אז חי ביום חמישי עם ארוחה ויין במסעדת באבא יאגה.",
       "titleHe": "",
       "image": "https://babayaga.co.il/wp-content/uploads/2026/12/JazzJanuary2027-EN.webp",
-      "id": "67a02231df84"
+      "id": "67a02231df84",
+      "status": ""
     },
     {
       "date": "2027-01-21",
@@ -3010,7 +3172,8 @@
       "about": "A weekly Thursday jam session of Breslev nigunim and Hasidic melodies played as jazz.",
       "image": "https://scontent-lax7-1.cdninstagram.com/v/t51.2885-19/489377366_1061360969345549_3253102686981705757_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GFZOKx0Nao5bTcUDAB3QaXuoVyUtbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI3LkMzIn0%3D&_nc_ohc=fT5cihoGpX8Q7kNvwHGT2z0&_nc_oc=AdqUUR9stB2MBfCHhwJYDnwtSY4bTK-xgZtpiAVsi-I7D8pEbibcsW1uk8n4okcpQoBlZHrNoKQZ9qjZ5yaG0VRp&_nc_zt=24&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_ss=7970f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb_3cSgqZtw7VyXzwkmaJ6EWG5BJTNc8756lCLHypdvWw&oe=6B39C84D",
       "titleHe": "ג'אם Breslev Jazz",
-      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג'אז."
+      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג'אז.",
+      "status": ""
     },
     {
       "date": "2027-01-21",
@@ -3028,7 +3191,8 @@
       "aboutHe": "פסנתרן הג'אז המלודי ארי ערב חוזר מסיבוב באירופה ומארח את הסקסופוניסט קובי סלומון באולם המוזיאון.",
       "titleHe": "",
       "image": "",
-      "id": "197349ea22b1"
+      "id": "197349ea22b1",
+      "status": ""
     },
     {
       "date": "2027-01-21",
@@ -3046,7 +3210,8 @@
       "image": "https://katalog.co.il/show/image/360/87897.jpg?v=7",
       "titleHe": "אוי וואי, ג’אז יהודי",
       "aboutHe": "מוזיקה יהודית בלבוש ג׳אז — שירים בעברית, יידיש, אנגלית ורוסית, ניגונים וכליזמר, בהובלת האחים בריל.",
-      "id": "76022afd4984"
+      "id": "76022afd4984",
+      "status": ""
     },
     {
       "date": "2027-01-21",
@@ -3064,7 +3229,8 @@
       "about": "Meitarai comes to AMAMA with cello and bare vocals that weave together ancient and everyday Hebrew.",
       "image": "https://amamajazzroom.com/share/heartfelt-duo-cello-guitar-and-vocals-a7b932c0d1.jpg",
       "titleHe": "",
-      "aboutHe": "Meitarai מגיעה ל־AMAMA עם צ'לו ושירה חשופה השוזרים יחד עברית עתיקה ועברית יומיומית."
+      "aboutHe": "Meitarai מגיעה ל־AMAMA עם צ'לו ושירה חשופה השוזרים יחד עברית עתיקה ועברית יומיומית.",
+      "status": ""
     },
     {
       "date": "2027-01-21",
@@ -3082,7 +3248,8 @@
       "about": "Jason Rosenblatt’s Mississippi Rising plays blues and gospel.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b1ed6590746f074379378.png",
       "titleHe": "",
-      "aboutHe": "Mississippi Rising של Jason Rosenblatt מנגנת בלוז וגוספל."
+      "aboutHe": "Mississippi Rising של Jason Rosenblatt מנגנת בלוז וגוספל.",
+      "status": ""
     },
     {
       "date": "2027-01-21",
@@ -3100,7 +3267,8 @@
       "aboutHe": "שלמה בר והברירה הטבעית, חלוצי הפיוז'ן המזרחי, בבית הקונפדרציה.",
       "titleHe": "שלמה בר והברירה הטבעית",
       "image": "",
-      "id": "f4807cbe1da6"
+      "id": "f4807cbe1da6",
+      "status": ""
     },
     {
       "date": "2027-01-21",
@@ -3118,7 +3286,8 @@
       "about": "Daniel Ben Shimol first band show plays a live jazz set.",
       "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/937320676_18658779562043673_6376555735729460937_n.jpg?stp=c435.0.1305.1305a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZrODxft1fmgQ7kNvwF-o7jc&_nc_oc=AdoJq_FGhX1hXkBw9_Ou7BkNFgZle9Y50kqnywGUR7MSYEP9QXgE_NB1PegDBtScJA2_kLvATLPQNCv78QWTQHcO&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=AjMC3rH44-mehUbB1PWKdw&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZxWM9a1t1L6oS5fMDzR18621AM3bxggqIsjJ0kLDFaLA&oe=6B3995E2",
       "titleHe": "",
-      "aboutHe": "הופעת הלהקה הראשונה של Daniel Ben Shimol — סט ג׳אז חי."
+      "aboutHe": "הופעת הלהקה הראשונה של Daniel Ben Shimol — סט ג׳אז חי.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3136,7 +3305,8 @@
       "titleHe": "ג'אם בפרמטה",
       "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
       "notes": "Recurring weekly Thursday jam; check weekly schedule post",
-      "id": "ffabf8b61492"
+      "id": "ffabf8b61492",
+      "status": ""
     },
     {
       "date": "2027-01-22",
@@ -3154,7 +3324,8 @@
       "about": "Tahel Zweig and the band in concert, with songs from \"Staying Awake\" and \"Stay,\" plus a sneak peek at the new album on the way.",
       "image": "https://amamajazzroom.com/share/tahel-zweig-18af1f98fd.jpg",
       "titleHe": "Tahel Zweig והלהקה",
-      "aboutHe": "Tahel Zweig והלהקה בקונצרט, עם שירים מ\"Staying Awake\" ומ\"Stay\", וגם הצצה לאלבום החדש שבדרך."
+      "aboutHe": "Tahel Zweig והלהקה בקונצרט, עם שירים מ\"Staying Awake\" ומ\"Stay\", וגם הצצה לאלבום החדש שבדרך.",
+      "status": ""
     },
     {
       "date": "2027-01-22",
@@ -3172,7 +3343,8 @@
       "about": "Beatles Forever plays the Beatles songbook live.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb687f8e9c8e795822705778.png",
       "titleHe": "",
-      "aboutHe": "Beatles Forever מנגנים בהופעה חיה את שירי הביטלס."
+      "aboutHe": "Beatles Forever מנגנים בהופעה חיה את שירי הביטלס.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3190,7 +3362,8 @@
       "titleHe": "ג'אם סוף שבוע בפרמטה",
       "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Saturday jam; check weekly schedule post",
-      "id": "8f31441ab3d2"
+      "id": "8f31441ab3d2",
+      "status": ""
     },
     {
       "date": "2027-01-23",
@@ -3208,7 +3381,8 @@
       "about": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron plays a live jazz set.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b16e059d00be353480675.jpg",
       "titleHe": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron)",
-      "aboutHe": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron) בהופעת ג'אז חיה."
+      "aboutHe": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron) בהופעת ג'אז חיה.",
+      "status": ""
     },
     {
       "date": "2027-01-23",
@@ -3226,7 +3400,8 @@
       "about": "Oded Rabby launches a new album with a live band show.",
       "image": "",
       "titleHe": "",
-      "aboutHe": "Oded Rabby משיק אלבום חדש במופע להקה חי."
+      "aboutHe": "Oded Rabby משיק אלבום חדש במופע להקה חי.",
+      "status": ""
     },
     {
       "date": "2027-01-23",
@@ -3244,7 +3419,8 @@
       "about": "Brendy Duo, free plays a live jazz set.",
       "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/970936921_18141172330758401_3186071424581612461_n.jpg?stp=c320.0.960.960a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ftYg27FG_2AQ7kNvwH7NCBi&_nc_oc=Adq3dyI4x8RvMG5Rh-fOi0K5Oiax35TA87gZPzhUDEalIiqakGRDrFrLeCmTTnQjubM3DRe4GPv_Dq72vaga0f95&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=PWIlU8jbQ0tgZSde_bVRHw&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZ3mWPoZKvzFjr0fIZOT_UD_EOHthpWJlusc-dPjdoFXg&oe=6B399697",
       "titleHe": "",
-      "aboutHe": "Brendy Duo מופיעה בהופעת ג'אז חיה, הכניסה חופשית."
+      "aboutHe": "Brendy Duo מופיעה בהופעת ג'אז חיה, הכניסה חופשית.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3262,7 +3438,8 @@
       "titleHe": "ג'אם ג'אז בפרמטה",
       "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
-      "id": "d7aeaf489a02"
+      "id": "d7aeaf489a02",
+      "status": ""
     },
     {
       "date": "2027-01-24",
@@ -3280,7 +3457,8 @@
       "about": "A weekly Sunday residency — Adam Ben Amitay and rotating guests, late and loose.",
       "image": "https://amamajazzroom.com/share/adam-ben-amitai-residency-44cbf847d2.jpg",
       "titleHe": "אדם בן־אמיתי וחברים + במה פתוחה",
-      "aboutHe": "רזידנסי קבוע בימי ראשון — אדם בן־אמיתי ואורחים מתחלפים, מאוחר ומשוחרר."
+      "aboutHe": "רזידנסי קבוע בימי ראשון — אדם בן־אמיתי ואורחים מתחלפים, מאוחר ומשוחרר.",
+      "status": ""
     },
     {
       "date": "2027-01-24",
@@ -3298,7 +3476,8 @@
       "aboutHe": "תלמידי מחלקת הג'אז של האקדמיה עולים לבמת נוקטורנו לערב מחלקה.",
       "titleHe": "",
       "image": "",
-      "id": "c5381ab07180"
+      "id": "c5381ab07180",
+      "status": ""
     },
     {
       "date": "2027-01-25",
@@ -3316,7 +3495,8 @@
       "about": "The Israeli Andalusian Orchestra joins singer Shimon Buskila for “Karov LeBayit” (Close to Home), Andalusian and Mediterranean classics.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6b2d3bea64896918029304.jpg",
       "titleHe": "התזמורת האנדלוסית: ״עם הגב לקהל, הפנים למוזיקה״",
-      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל״קרוב לבית״, קלאסיקות אנדלוסיות וים־תיכוניות."
+      "aboutHe": "התזמורת האנדלוסית הישראלית מצטרפת לזמר שמעון בוסקילה ל״קרוב לבית״, קלאסיקות אנדלוסיות וים־תיכוניות.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3334,7 +3514,8 @@
       "titleHe": "תרבות יום ב׳ — פרמטה",
       "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
       "notes": "Recurring weekly Monday; check weekly schedule post",
-      "id": "4d05194664bd"
+      "id": "4d05194664bd",
+      "status": ""
     },
     {
       "date": "2027-01-25",
@@ -3352,7 +3533,8 @@
       "about": "Farewell Metro Boy Live – the neo-jazz/electro-jazz trio of Jonathan Levy comes to AMAMA.",
       "image": "https://amamajazzroom.com/share/farewell-metro-boy-live-7866e9e0cc.jpg",
       "titleHe": "יונתן לוי – \"Farewell Metro Boy\"",
-      "aboutHe": "Farewell Metro Boy Live – טריו הניאו־ג'אז/אלקטרו־ג'אז של יונתן לוי מגיע לאממא."
+      "aboutHe": "Farewell Metro Boy Live – טריו הניאו־ג'אז/אלקטרו־ג'אז של יונתן לוי מגיע לאממא.",
+      "status": ""
     },
     {
       "date": "2027-01-25",
@@ -3370,7 +3552,8 @@
       "about": "Pianist Guy Mintus’s trio reworks Bob Dylan songs as jazz.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2c2b4abd2f4252110229.png",
       "titleHe": "",
-      "aboutHe": "שלישיית הפסנתרן Guy Mintus מעבדת מחדש שירי בוב דילן כג'אז."
+      "aboutHe": "שלישיית הפסנתרן Guy Mintus מעבדת מחדש שירי בוב דילן כג'אז.",
+      "status": ""
     },
     {
       "date": "2027-01-25",
@@ -3388,7 +3571,8 @@
       "about": "A jazz jam led by saxophonist and multi-instrumentalist Yuval Drabkin. Bring your instrument or just come to listen.",
       "image": "https://amamajazzroom.com/share/jazz-jam-darbukin-b9b2491fb9.jpg",
       "titleHe": "ג'אם JAMAMA בהובלת Yuval Drabkin",
-      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והמולטי־אינסטרומנטליסט Yuval Drabkin. הביאו כלי נגינה או פשוט בואו להקשיב."
+      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והמולטי־אינסטרומנטליסט Yuval Drabkin. הביאו כלי נגינה או פשוט בואו להקשיב.",
+      "status": ""
     },
     {
       "date": "2027-01-25",
@@ -3406,7 +3590,8 @@
       "about": "Itzhak Ventura plays a live jazz set.",
       "image": "https://bonire.live/api/images/images/7d9f63b099fb059b3cb2893c1909190911eed564ea64f72ddef293cfd59a9c6e.jpg",
       "titleHe": "",
-      "aboutHe": "Itzhak Ventura בהופעת ג׳אז חיה."
+      "aboutHe": "Itzhak Ventura בהופעת ג׳אז חיה.",
+      "status": ""
     },
     {
       "date": "2027-01-26",
@@ -3424,7 +3609,8 @@
       "aboutHe": "הרביעייה של המתופף שי זלמן במחווה לאוסקר פיטרסון במועדון הג'אז של הקונסרבטוריון.",
       "titleHe": "",
       "image": "",
-      "id": "077e82519057"
+      "id": "077e82519057",
+      "status": ""
     },
     {
       "date": "2027-01-26",
@@ -3442,7 +3628,8 @@
       "about": "Yehonatan ben arosh takes the stage with a full band for a show of his second album. An intimate show of pleasant, upbeat indie pop.",
       "image": "https://amamajazzroom.com/share/yehonatan-ben-arosh-1f60099f6f.jpg",
       "titleHe": "יהונתן בן ארוש",
-      "aboutHe": "יהונתן בן ארוש עולה לבמה עם להקה מלאה למופע מאלבומו השני. מופע אינטימי של אינדי־פופ נעים ומרומם."
+      "aboutHe": "יהונתן בן ארוש עולה לבמה עם להקה מלאה למופע מאלבומו השני. מופע אינטימי של אינדי־פופ נעים ומרומם.",
+      "status": ""
     },
     {
       "date": "2027-01-26",
@@ -3460,7 +3647,8 @@
       "about": "Drummer Ahrele Kaminsky hosts his Friday tradition at Shablul with guest musicians.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b296f63e1fb7456116098.png",
       "titleHe": "Chanson & Jazz (Jacky/Jess Koren, Alek Katz, Ahrele Kaminsky)",
-      "aboutHe": "המתופף Ahrele Kaminsky מארח את מסורת יום שישי שלו ב־Shablul עם מוזיקאים אורחים."
+      "aboutHe": "המתופף Ahrele Kaminsky מארח את מסורת יום שישי שלו ב־Shablul עם מוזיקאים אורחים.",
+      "status": ""
     },
     {
       "date": "2027-01-27",
@@ -3478,7 +3666,8 @@
       "about": "The Nigun Quartet weaves Hasidic nigunim into contemporary jazz.",
       "image": "",
       "titleHe": "רביעיית ניגון (ניגונים חסידיים × ג'אז עכשווי), ג'אז בעוגן",
-      "aboutHe": "רביעיית ניגון שוזרת ניגונים חסידיים לתוך ג'אז עכשווי."
+      "aboutHe": "רביעיית ניגון שוזרת ניגונים חסידיים לתוך ג'אז עכשווי.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3496,7 +3685,8 @@
       "titleHe": "ערב לא ברור — שי נצר",
       "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
       "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
-      "id": "22618d4e0210"
+      "id": "22618d4e0210",
+      "status": ""
     },
     {
       "date": "2027-01-27",
@@ -3514,7 +3704,8 @@
       "about": "Nitzan Birnbaum, a full-scholarship Berklee graduate, composed and arranged an original soundtrack for the story of his grandfather, Holocaust survivor…",
       "image": "https://amamajazzroom.com/share/saba-project-5d0595515f.jpg",
       "titleHe": "ניצן בירנבאום – ״פרויקט סבא״",
-      "aboutHe": "ניצן בירנבאום, בוגר ברקלי במלגה מלאה, הלחין ועיבד פסקול מקורי לסיפורו של סבו, ניצול השואה…"
+      "aboutHe": "ניצן בירנבאום, בוגר ברקלי במלגה מלאה, הלחין ועיבד פסקול מקורי לסיפורו של סבו, ניצול השואה…",
+      "status": ""
     },
     {
       "date": "2027-01-27",
@@ -3532,7 +3723,8 @@
       "about": "A jazz quartet with strings plays the songs of Matti Caspi.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b3149e6d0902603274154.png",
       "titleHe": "ג'אז וכלי מיתר: שירי מתי כספי (רביעיית ג'אז + כלי מיתר)",
-      "aboutHe": "רביעיית ג'אז עם כלי מיתר מנגנת את שיריו של מתי כספי."
+      "aboutHe": "רביעיית ג'אז עם כלי מיתר מנגנת את שיריו של מתי כספי.",
+      "status": ""
     },
     {
       "date": "2027-01-27",
@@ -3550,7 +3742,8 @@
       "image": "",
       "titleHe": "ג'עלה",
       "aboutHe": "ג'עלה במוזיקה ארץ ישראלית חדשה.",
-      "id": "dfefd159128f"
+      "id": "dfefd159128f",
+      "status": ""
     },
     {
       "date": "2027-01-27",
@@ -3568,7 +3761,8 @@
       "about": "X.Eiot vinyl launch launches a new album with a live band show.",
       "image": "",
       "titleHe": "X.Eiot — השקת תקליט ויניל + יום הולדת לאלבום",
-      "aboutHe": "X.Eiot משיק אלבום חדש בהופעת להקה חיה לרגל השקת תקליט הוויניל."
+      "aboutHe": "X.Eiot משיק אלבום חדש בהופעת להקה חיה לרגל השקת תקליט הוויניל.",
+      "status": ""
     },
     {
       "date": "2027-01-27",
@@ -3586,7 +3780,8 @@
       "aboutHe": "הסקסופוניסט אלי דג׳יברי מוביל את הביג בנד שלו בערב בישיבת 360 במועדון סלע, בין מסורת הביג בנד הניו־יורקית לשורשים ישראליים.",
       "titleHe": "דג׳יברי ביג בנד – מועדון סלע",
       "image": "",
-      "id": "bafdd7d80f5c"
+      "id": "bafdd7d80f5c",
+      "status": ""
     },
     {
       "date": "2027-01-28",
@@ -3604,7 +3799,8 @@
       "aboutHe": "ג'אז חי ביום חמישי עם ארוחה ויין במסעדת באבא יאגה.",
       "titleHe": "",
       "image": "https://babayaga.co.il/wp-content/uploads/2026/12/JazzJanuary2027-EN.webp",
-      "id": "3604cc819072"
+      "id": "3604cc819072",
+      "status": ""
     },
     {
       "date": "2027-01-28",
@@ -3622,7 +3818,8 @@
       "about": "A weekly Thursday jam session of Breslev nigunim and Hasidic melodies played as jazz.",
       "image": "https://scontent-lax7-1.cdninstagram.com/v/t51.2885-19/489377366_1061360969345549_3253102686981705757_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GFZOKx0Nao5bTcUDAB3QaXuoVyUtbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI3LkMzIn0%3D&_nc_ohc=fT5cihoGpX8Q7kNvwHGT2z0&_nc_oc=AdqUUR9stB2MBfCHhwJYDnwtSY4bTK-xgZtpiAVsi-I7D8pEbibcsW1uk8n4okcpQoBlZHrNoKQZ9qjZ5yaG0VRp&_nc_zt=24&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_ss=7970f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb_3cSgqZtw7VyXzwkmaJ6EWG5BJTNc8756lCLHypdvWw&oe=6B39C84D",
       "titleHe": "ג'אם ג'אז ברסלב",
-      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות בנגינת ג'אז."
+      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות בנגינת ג'אז.",
+      "status": ""
     },
     {
       "date": "2027-01-28",
@@ -3640,7 +3837,8 @@
       "image": "https://katalog.co.il/show/image/360/88327.jpg?v=8",
       "titleHe": "כל צבעי הג’אז",
       "aboutHe": "חמישיית האחים בריל נפגשת עם רביעיית הא־קפלה The Vocal Circle לערב ג׳אז מגוון עם הרבה אלתור.",
-      "id": "fb14208aad00"
+      "id": "fb14208aad00",
+      "status": ""
     },
     {
       "date": "2027-01-28",
@@ -3658,7 +3856,8 @@
       "about": "Yehuda Eder plays a live jazz set.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb69d8299270c92248256859.jpg",
       "titleHe": "יהודה עדר ואנדי ווטס (מדילן ועד תמוז)",
-      "aboutHe": "יהודה עדר בהופעת ג׳אז חיה."
+      "aboutHe": "יהודה עדר בהופעת ג׳אז חיה.",
+      "status": ""
     },
     {
       "date": "2027-01-28",
@@ -3676,7 +3875,8 @@
       "image": "",
       "titleHe": "קבלת שבת לכבוד טו בשבט — חמישי בערב לקראת שבת",
       "aboutHe": "קבלת שבת מוזיקלית לכבוד ט\"ו בשבט, עם פיוטים מסורתיים, שירים ישראליים ושיחה.",
-      "id": "cf7b9c5e43df"
+      "id": "cf7b9c5e43df",
+      "status": ""
     },
     {
       "date": "2027-01-28",
@@ -3694,7 +3894,8 @@
       "aboutHe": "עשרה נגנים מנגנים את להיטי ג'מירוקוואי במחוות אסיד־ג'אז בנמל יפו.",
       "titleHe": "",
       "image": "",
-      "id": "00d889995ed1"
+      "id": "00d889995ed1",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3712,7 +3913,8 @@
       "titleHe": "ג'אם בפרמטה",
       "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
       "notes": "Recurring weekly Thursday jam; check weekly schedule post",
-      "id": "ebf6aefd6286"
+      "id": "ebf6aefd6286",
+      "status": ""
     },
     {
       "date": "2027-01-28",
@@ -3730,7 +3932,8 @@
       "aboutHe": "שי צברי מגיע עם הלהקה לגריי תל אביב למופע חמישי מאוחר של גרוב שורשי־פיוטי ופזמונים קהילתיים.",
       "titleHe": "שי צברי",
       "image": "",
-      "id": "d03ca7371adb"
+      "id": "d03ca7371adb",
+      "status": ""
     },
     {
       "date": "2027-01-29",
@@ -3748,7 +3951,8 @@
       "about": "A jazz quartet with strings plays the songs of Matti Caspi.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b314a96458ac117159599.png",
       "titleHe": "ג'אז וכלי מיתר: שירי מתי כספי (מופע נוסף)",
-      "aboutHe": "רביעיית ג'אז עם כלי מיתר מנגנת את שיריו של מתי כספי."
+      "aboutHe": "רביעיית ג'אז עם כלי מיתר מנגנת את שיריו של מתי כספי.",
+      "status": ""
     },
     {
       "date": "2027-01-29",
@@ -3766,7 +3970,8 @@
       "about": "Keren sings the seventies, from Joni Mitchell and Kate Bush to Carole King.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b33cc62a444e577983991.png",
       "titleHe": "Keren שרה שנות השבעים (Joni Mitchell, Kate Bush, Carole King…)",
-      "aboutHe": "Keren שרה את שנות השבעים, מ־Joni Mitchell ו־Kate Bush ועד Carole King."
+      "aboutHe": "Keren שרה את שנות השבעים, מ־Joni Mitchell ו־Kate Bush ועד Carole King.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3784,7 +3989,8 @@
       "titleHe": "ג'אם סוף שבוע בפרמטה",
       "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Saturday jam; check weekly schedule post",
-      "id": "7d0ac5d9d5e2"
+      "id": "7d0ac5d9d5e2",
+      "status": ""
     },
     {
       "date": "2027-01-30",
@@ -3802,7 +4008,8 @@
       "about": "\"Deconstruction & Reassembly 3\" – songs, piano, and guests. After a long and varied period of creating in different fields, Lee Gaon returns to the songs…",
       "image": "https://amamajazzroom.com/share/lee-gaon-48b5c7c6b3.jpg",
       "titleHe": "",
-      "aboutHe": "״פירוק והרכבה מחדש 3״ — שירים, פסנתר ואורחים. אחרי תקופה ארוכה ומגוונת של יצירה בתחומים שונים, Lee Gaon חוזרת לשירים…"
+      "aboutHe": "״פירוק והרכבה מחדש 3״ — שירים, פסנתר ואורחים. אחרי תקופה ארוכה ומגוונת של יצירה בתחומים שונים, Lee Gaon חוזרת לשירים…",
+      "status": ""
     },
     {
       "date": "2027-01-30",
@@ -3820,7 +4027,8 @@
       "about": "Australian jazz and blues singer Alma Zygier performs at Shablul.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2964b50ffc0747686218.png",
       "titleHe": "",
-      "aboutHe": "זמרת הג'אז והבלוז האוסטרלית Alma Zygier מופיעה בשבלול."
+      "aboutHe": "זמרת הג'אז והבלוז האוסטרלית Alma Zygier מופיעה בשבלול.",
+      "status": ""
     },
     {
       "date": "2027-01-30",
@@ -3838,7 +4046,8 @@
       "aboutHe": "להקת Barrelhouse Jazzband מברלין, הפעילה מאז 1953, חוגגת את הסווינג של ניו אורלינס בשנות ה-20 עם הזמרת קרוליין מלאנגה.",
       "titleHe": "חוגגים את ניו אורלינס של שנות ה-20",
       "image": "https://katalog.co.il/show/image/86693.jpg?v=5",
-      "id": "3e5258207d82"
+      "id": "3e5258207d82",
+      "status": ""
     },
     {
       "date": "2027-01-30",
@@ -3856,7 +4065,8 @@
       "about": "Toki Stern and Amalia Small, two musicians active in the Israeli indie scene, come together to play songs by Joni Mitchell.",
       "image": "https://amamajazzroom.com/share/joni-mitchell-tribute-784ed32ba2.jpg",
       "titleHe": "טוקי שטרן ו־Amalia Small, מחווה לג׳וני מיטשל",
-      "aboutHe": "טוקי שטרן ו־Amalia Small, שני מוזיקאים הפעילים בסצנת האינדי הישראלית, נפגשים לנגן שירים של ג׳וני מיטשל."
+      "aboutHe": "טוקי שטרן ו־Amalia Small, שני מוזיקאים הפעילים בסצנת האינדי הישראלית, נפגשים לנגן שירים של ג׳וני מיטשל.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3874,7 +4084,8 @@
       "titleHe": "ג'אם ג'אז בפרמטה",
       "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
-      "id": "1bddf0e5aa95"
+      "id": "1bddf0e5aa95",
+      "status": ""
     },
     {
       "date": "2027-01-31",
@@ -3892,7 +4103,8 @@
       "about": "A weekly Sunday residency — Adam Ben Amitay and rotating guests, late and loose.",
       "image": "https://amamajazzroom.com/share/adam-ben-amitai-residency-44cbf847d2.jpg",
       "titleHe": "Adam Ben Amitay & Friends + במה פתוחה",
-      "aboutHe": "רזידנסי שבועי בימי ראשון — Adam Ben Amitay ואורחים מתחלפים, מאוחר ומשוחרר."
+      "aboutHe": "רזידנסי שבועי בימי ראשון — Adam Ben Amitay ואורחים מתחלפים, מאוחר ומשוחרר.",
+      "status": ""
     },
     {
       "date": "2027-01-31",
@@ -3910,7 +4122,8 @@
       "about": "Hila Cohen Elazar launches her album with guest Hanan Yovel.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b338f25d129f375930123.png",
       "titleHe": "הילה כהן אלעזר — השקת אלבום, אורח: חנן יובל",
-      "aboutHe": "הילה כהן אלעזר משיקה את אלבומה עם האורח חנן יובל."
+      "aboutHe": "הילה כהן אלעזר משיקה את אלבומה עם האורח חנן יובל.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3928,7 +4141,8 @@
       "titleHe": "תרבות יום ב׳ — פרמטה",
       "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
       "notes": "Recurring weekly Monday; check weekly schedule post",
-      "id": "2ea4117f1c5a"
+      "id": "2ea4117f1c5a",
+      "status": ""
     },
     {
       "date": "2027-02-01",
@@ -3946,7 +4160,8 @@
       "aboutHe": "להקת Barrelhouse Jazzband מברלין, הפעילה מאז 1953, חוגגת את הסווינג של ניו אורלינס בשנות ה-20 עם הזמרת קרוליין מלאנגה.",
       "titleHe": "חוגגים את ניו אורלינס של שנות ה-20",
       "image": "https://katalog.co.il/show/image/86693.jpg?v=5",
-      "id": "7a2564218403"
+      "id": "7a2564218403",
+      "status": ""
     },
     {
       "date": "2027-02-01",
@@ -3964,7 +4179,8 @@
       "aboutHe": "פיוז'ן אקוסטי של מקאם, ג'אז, אפרו וסופי.",
       "titleHe": "",
       "image": "",
-      "id": "e95e8528305f"
+      "id": "e95e8528305f",
+      "status": ""
     },
     {
       "date": "2027-02-01",
@@ -3982,7 +4198,8 @@
       "about": "Pianist Kobi Arad’s sextet mixes piyutim, Jewish nigunim and Andalusian music with jazz improvisation.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2397872238a853418956.png",
       "titleHe": "שישיית קובי ארד (ניו יורק): פיוטים, ניגונים יהודיים ומוזיקה אנדלוסית × אלתור ג׳אז",
-      "aboutHe": "שישיית הפסנתרן קובי ארד מערבבת פיוטים, ניגונים יהודיים ומוזיקה אנדלוסית עם אלתור ג׳אז."
+      "aboutHe": "שישיית הפסנתרן קובי ארד מערבבת פיוטים, ניגונים יהודיים ומוזיקה אנדלוסית עם אלתור ג׳אז.",
+      "status": ""
     },
     {
       "date": "2027-02-01",
@@ -4000,7 +4217,8 @@
       "about": "A jazz jam led by saxophonist and multi-instrumentalist Yuval Drabkin. Bring your instrument or just come to listen.",
       "image": "https://amamajazzroom.com/share/jazz-jam-darbukin-b9b2491fb9.jpg",
       "titleHe": "ג'אם באממא בהובלת יובל דרבקין",
-      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והרב־נגן יובל דרבקין. הביאו כלי נגינה או פשוט בואו להקשיב."
+      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והרב־נגן יובל דרבקין. הביאו כלי נגינה או פשוט בואו להקשיב.",
+      "status": ""
     },
     {
       "date": "2027-02-02",
@@ -4018,7 +4236,8 @@
       "about": "The LIM-On Trio — Marcelo Nami, Ilya Magalnik and Lenny Sendersky — plays original jazz.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2aaa74c28c9589148896.png",
       "titleHe": "LIM-On Trio (Marcelo Nami, Ilya Magalnik, Lenny Sendersky)",
-      "aboutHe": "LIM-On Trio — Marcelo Nami, Ilya Magalnik ו־Lenny Sendersky — מנגן ג'אז מקורי."
+      "aboutHe": "LIM-On Trio — Marcelo Nami, Ilya Magalnik ו־Lenny Sendersky — מנגן ג'אז מקורי.",
+      "status": ""
     },
     {
       "date": "2027-02-02",
@@ -4036,7 +4255,8 @@
       "aboutHe": "שוברט לצד שירת מוואשחאת ערבית בבית הקונפדרציה.",
       "titleHe": "קומרדין ונור דרוויש — שוברט ומוואשחאת",
       "image": "",
-      "id": "88fca38fdfb3"
+      "id": "88fca38fdfb3",
+      "status": ""
     },
     {
       "date": "2027-02-02",
@@ -4054,7 +4274,8 @@
       "aboutHe": "להקת Barrelhouse Jazzband מברלין, הפעילה מאז 1953, חוגגת את הסווינג של ניו אורלינס בשנות ה-20 עם הזמרת קרוליין מלאנגה.",
       "titleHe": "חוגגים את ניו אורלינס של שנות ה-20",
       "image": "https://katalog.co.il/show/image/86693.jpg?v=5",
-      "id": "5387b3a45b15"
+      "id": "5387b3a45b15",
+      "status": ""
     },
     {
       "date": "2027-02-02",
@@ -4072,7 +4293,8 @@
       "image": "",
       "titleHe": "",
       "aboutHe": "ערב מוזיקה דבקית אקסטטית מהודו לצפון אפריקה, מפגש בין שי בן צור לאנסמבל הפיוט הירושלמי.",
-      "id": "c503133cc59a"
+      "id": "c503133cc59a",
+      "status": ""
     },
     {
       "date": "2027-02-02",
@@ -4090,7 +4312,8 @@
       "about": "Malli Yekutiel launches a new album with a live band show.",
       "image": "",
       "titleHe": "",
-      "aboutHe": "Malli Yekutiel משיקה אלבום חדש במופע להקה חי."
+      "aboutHe": "Malli Yekutiel משיקה אלבום חדש במופע להקה חי.",
+      "status": ""
     },
     {
       "date": "2027-02-03",
@@ -4108,7 +4331,8 @@
       "about": "Maayan Linik blends Middle-Eastern roots, neo-soul, jazz and piyut.",
       "image": "",
       "titleHe": "ג׳אז בעוגן: מעיין ליניק (שורשים מזרח־תיכוניים, נאו־סול, ג׳אז, פיוט)",
-      "aboutHe": "מעיין ליניק משלבת שורשים מזרח־תיכוניים, נאו־סול, ג׳אז ופיוט."
+      "aboutHe": "מעיין ליניק משלבת שורשים מזרח־תיכוניים, נאו־סול, ג׳אז ופיוט.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -4126,7 +4350,8 @@
       "titleHe": "ערב לא ברור — שי נצר",
       "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
       "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
-      "id": "63d1e5cbf0ba"
+      "id": "63d1e5cbf0ba",
+      "status": ""
     },
     {
       "date": "2027-02-03",
@@ -4144,7 +4369,8 @@
       "about": "HaPolanim pays tribute to Paul McCartney.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b322a869643a081965795.png",
       "titleHe": "HaPolanim — מחווה ל־McCartney",
-      "aboutHe": "HaPolanim במחווה ל־Paul McCartney."
+      "aboutHe": "HaPolanim במחווה ל־Paul McCartney.",
+      "status": ""
     },
     {
       "date": "2027-02-03",
@@ -4162,7 +4388,8 @@
       "aboutHe": "להקת Barrelhouse Jazzband מברלין, הפעילה מאז 1953, חוגגת את הסווינג של ניו אורלינס בשנות ה-20 עם הזמרת קרוליין מלאנגה.",
       "titleHe": "חוגגים את ניו אורלינס של שנות ה-20",
       "image": "https://katalog.co.il/show/image/86693.jpg?v=5",
-      "id": "6bc47dad0f63"
+      "id": "6bc47dad0f63",
+      "status": ""
     },
     {
       "date": "2027-02-03",
@@ -4180,7 +4407,8 @@
       "about": "Arkady Duchin joins the Israeli Andalusian Orchestra for Andalusi Sessions, reworking his songs in Andalusian and Mediterranean arrangements.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6b2b9f99ad7d0167459770.jpg",
       "titleHe": "ארקדי דוכין והתזמורת האנדלוסית הישראלית — \"דוכין במקאם אחר\"",
-      "aboutHe": "ארקדי דוכין מצטרף לתזמורת האנדלוסית הישראלית למופע בעיבודים אנדלוסיים וים־תיכוניים לשיריו."
+      "aboutHe": "ארקדי דוכין מצטרף לתזמורת האנדלוסית הישראלית למופע בעיבודים אנדלוסיים וים־תיכוניים לשיריו.",
+      "status": ""
     },
     {
       "date": "2027-02-03",
@@ -4198,7 +4426,8 @@
       "aboutHe": "ערב המועדון של גיא מינטוס, ג'אז פוגש תזמורת, עם לני סנדרסקי וסימפונט רעננה.",
       "titleHe": "",
       "image": "",
-      "id": "e68e0d82228a"
+      "id": "e68e0d82228a",
+      "status": ""
     },
     {
       "date": "2027-02-04",
@@ -4216,7 +4445,8 @@
       "about": "A weekly Thursday jam session of Breslev nigunim and Hasidic melodies played as jazz.",
       "image": "https://scontent-lax7-1.cdninstagram.com/v/t51.2885-19/489377366_1061360969345549_3253102686981705757_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GFZOKx0Nao5bTcUDAB3QaXuoVyUtbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI3LkMzIn0%3D&_nc_ohc=fT5cihoGpX8Q7kNvwHGT2z0&_nc_oc=AdqUUR9stB2MBfCHhwJYDnwtSY4bTK-xgZtpiAVsi-I7D8pEbibcsW1uk8n4okcpQoBlZHrNoKQZ9qjZ5yaG0VRp&_nc_zt=24&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_ss=7970f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb_3cSgqZtw7VyXzwkmaJ6EWG5BJTNc8756lCLHypdvWw&oe=6B39C84D",
       "titleHe": "ג'אם ג'אז ברסלב",
-      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות בנגינת ג'אז."
+      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות בנגינת ג'אז.",
+      "status": ""
     },
     {
       "date": "2027-02-04",
@@ -4234,7 +4464,8 @@
       "aboutHe": "הפסנתרנית דינה קיטרוסקי משלבת פסנתר רבעי טון, מקאמים מזרח-תיכוניים וג'אז.",
       "titleHe": "",
       "image": "",
-      "id": "97ca8071fa45"
+      "id": "97ca8071fa45",
+      "status": ""
     },
     {
       "date": "2027-02-04",
@@ -4252,7 +4483,8 @@
       "aboutHe": "להקת Barrelhouse Jazzband מברלין, הפעילה מאז 1953, חוגגת את הסווינג של ניו אורלינס בשנות ה-20 עם הזמרת קרוליין מלאנגה.",
       "titleHe": "חוגגים את ניו אורלינס של שנות ה-20",
       "image": "https://katalog.co.il/show/image/86693.jpg?v=5",
-      "id": "1cb8414b7cf1"
+      "id": "1cb8414b7cf1",
+      "status": ""
     },
     {
       "date": "2027-02-04",
@@ -4270,7 +4502,8 @@
       "about": "Shani Milo, one of the most promising and intriguing voices in the new generation of Israeli music, is a songwriter, producer, arranger, and keyboardist…",
       "image": "https://amamajazzroom.com/share/shani-milo-new-music-showcase-12b98f3eac.jpg",
       "titleHe": "",
-      "aboutHe": "Shani Milo, אחד הקולות המבטיחים והמסקרנים בדור החדש של המוזיקה הישראלית, היא כותבת שירים, מפיקה, מעבדת וקלידנית…"
+      "aboutHe": "Shani Milo, אחד הקולות המבטיחים והמסקרנים בדור החדש של המוזיקה הישראלית, היא כותבת שירים, מפיקה, מעבדת וקלידנית…",
+      "status": ""
     },
     {
       "date": "2027-02-04",
@@ -4288,7 +4521,8 @@
       "about": "Eyal Hai’s quintet, featuring Omri Mor, pays tribute to Wayne Shorter’s Speak No Evil.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2024b682a91630633905.png",
       "titleHe": "Speak No Evil: מחווה לוויין שורטר, חמישיית אייל חי מארחת את עומרי מור",
-      "aboutHe": "חמישיית אייל חי, בהשתתפות עומרי מור, במחווה ל־Speak No Evil של וויין שורטר."
+      "aboutHe": "חמישיית אייל חי, בהשתתפות עומרי מור, במחווה ל־Speak No Evil של וויין שורטר.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -4306,7 +4540,8 @@
       "titleHe": "ג'אם בפרמטה",
       "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
       "notes": "Recurring weekly Thursday jam; check weekly schedule post",
-      "id": "eca4efa8762e"
+      "id": "eca4efa8762e",
+      "status": ""
     },
     {
       "date": "2027-02-05",
@@ -4324,7 +4559,8 @@
       "about": "Drummer Ahrele Kaminsky hosts his Friday tradition at Shablul with guest musicians.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6a8216b915018505998734.jpg",
       "titleHe": "Ahrele Kaminsky מארח (מסורת יום שישי)",
-      "aboutHe": "המתופף Ahrele Kaminsky מארח את מסורת יום שישי שלו ב־Shablul עם מוזיקאים אורחים."
+      "aboutHe": "המתופף Ahrele Kaminsky מארח את מסורת יום שישי שלו ב־Shablul עם מוזיקאים אורחים.",
+      "status": ""
     },
     {
       "date": "2027-02-05",
@@ -4342,7 +4578,8 @@
       "about": "The Blues Messengers play an acoustic blues set.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb65943b65edf2e115338713.jpg",
       "titleHe": "",
-      "aboutHe": "Blues Messengers מנגנים סט בלוז אקוסטי."
+      "aboutHe": "Blues Messengers מנגנים סט בלוז אקוסטי.",
+      "status": ""
     },
     {
       "date": "2027-02-05",
@@ -4360,7 +4597,8 @@
       "image": "",
       "titleHe": "הכינור של מיכאל גריילסאמר",
       "aboutHe": "מופע טריו אינטימי של מיכאל גריילסאמר, מג׳אז ואלתור ברוח סטפן גרפלי ועד שיריו המקוריים.",
-      "id": "ffcf015eb18c"
+      "id": "ffcf015eb18c",
+      "status": ""
     },
     {
       "date": "2027-02-05",
@@ -4378,7 +4616,8 @@
       "aboutHe": "להקת Barrelhouse Jazzband מברלין, הפעילה מאז 1953, חוגגת את הסווינג של ניו אורלינס בשנות ה-20 עם הזמרת קרוליין מלאנגה.",
       "titleHe": "חוגגים את ניו אורלינס של שנות ה-20",
       "image": "https://katalog.co.il/show/image/86693.jpg?v=5",
-      "id": "6c968dadca61"
+      "id": "6c968dadca61",
+      "status": ""
     },
     {
       "date": "2027-02-05",
@@ -4396,7 +4635,8 @@
       "about": "Plaster, a sweet new indie band, comes to AMAMA to celebrate winter and the upcoming album. An evening of new indie ahead of the album's release.",
       "image": "https://amamajazzroom.com/share/unplugged-11177b7e46.jpg",
       "titleHe": "",
-      "aboutHe": "Plaster, להקת אינדי חדשה ומתוקה, מגיעה לאממה לחגוג את החורף ואת האלבום הקרוב. ערב אינדי חדש לקראת יציאת האלבום."
+      "aboutHe": "Plaster, להקת אינדי חדשה ומתוקה, מגיעה לאממה לחגוג את החורף ואת האלבום הקרוב. ערב אינדי חדש לקראת יציאת האלבום.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -4414,7 +4654,8 @@
       "titleHe": "ג'אם סוף שבוע בפרמטה",
       "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Saturday jam; check weekly schedule post",
-      "id": "ea1d78118db7"
+      "id": "ea1d78118db7",
+      "status": ""
     },
     {
       "date": "2027-02-06",
@@ -4432,7 +4673,8 @@
       "about": "Alon Oleartchik – one of the most beloved and moving musicians in Israeli music – is setting out on an intimate show featuring his all-time hits.",
       "image": "https://amamajazzroom.com/share/alon-oleartchik-cb9323934d.jpg",
       "titleHe": "אלון אולארצ'יק",
-      "aboutHe": "אלון אולארצ'יק – מהמוזיקאים האהובים והמרגשים במוזיקה הישראלית – יוצא במופע אינטימי עם מיטב להיטיו מכל הזמנים."
+      "aboutHe": "אלון אולארצ'יק – מהמוזיקאים האהובים והמרגשים במוזיקה הישראלית – יוצא במופע אינטימי עם מיטב להיטיו מכל הזמנים.",
+      "status": ""
     },
     {
       "date": "2027-02-06",
@@ -4450,7 +4692,8 @@
       "aboutHe": "שירים ישראליים ורוחניות בפורמט הטיש הגדול של משה להב.",
       "titleHe": "",
       "image": "",
-      "id": "d6a0655077ea"
+      "id": "d6a0655077ea",
+      "status": ""
     },
     {
       "date": "2027-02-06",
@@ -4468,7 +4711,8 @@
       "aboutHe": "להקת Barrelhouse Jazzband מברלין, הפעילה מאז 1953, חוגגת את הסווינג של ניו אורלינס בשנות ה-20 עם הזמרת קרוליין מלאנגה.",
       "titleHe": "חוגגים את ניו אורלינס של שנות ה-20",
       "image": "https://katalog.co.il/show/image/86693.jpg?v=5",
-      "id": "c24a9ff3ca22"
+      "id": "c24a9ff3ca22",
+      "status": ""
     },
     {
       "date": "2027-02-07",
@@ -4486,7 +4730,8 @@
       "about": "An early-evening set with Eran Weitz before the night's main programme.",
       "image": "https://amamajazzroom.com/share/early-set-eran-weitz-80155ddf17.jpg",
       "titleHe": "Eran Weitz Trio — סט מוקדם, אורח סודי",
-      "aboutHe": "סט מוקדם בערב עם Eran Weitz לפני התוכנית המרכזית של הלילה."
+      "aboutHe": "סט מוקדם בערב עם Eran Weitz לפני התוכנית המרכזית של הלילה.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -4504,7 +4749,8 @@
       "titleHe": "ג'אם ג'אז בפרמטה",
       "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
-      "id": "85882df1a9e1"
+      "id": "85882df1a9e1",
+      "status": ""
     },
     {
       "date": "2027-02-07",
@@ -4522,7 +4768,8 @@
       "about": "A weekly Sunday residency — Adam Ben Amitay and rotating guests, late and loose.",
       "image": "https://amamajazzroom.com/share/adam-ben-amitai-residency-44cbf847d2.jpg",
       "titleHe": "אדם בן־אמיתי וחברים + במה פתוחה",
-      "aboutHe": "רזידנסי קבוע בימי ראשון — אדם בן־אמיתי ואורחים מתחלפים, מאוחר ומשוחרר."
+      "aboutHe": "רזידנסי קבוע בימי ראשון — אדם בן־אמיתי ואורחים מתחלפים, מאוחר ומשוחרר.",
+      "status": ""
     },
     {
       "date": "2027-02-07",
@@ -4540,7 +4787,8 @@
       "about": "British jazz singer Emma Smith performs with her band on her Israel tour.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b0074c288ffd982634749.jpeg",
       "titleHe": "אמה סמית",
-      "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל."
+      "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -4558,7 +4806,8 @@
       "titleHe": "תרבות יום ב׳ — פרמטה",
       "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
       "notes": "Recurring weekly Monday; check weekly schedule post",
-      "id": "84dce69b4646"
+      "id": "84dce69b4646",
+      "status": ""
     },
     {
       "date": "2027-02-08",
@@ -4576,7 +4825,8 @@
       "about": "A jazz jam led by saxophonist and multi-instrumentalist Yuval Drabkin. Bring your instrument or just come to listen.",
       "image": "https://amamajazzroom.com/share/jazz-jam-darbukin-b9b2491fb9.jpg",
       "titleHe": "ג'אם באממא בהובלת יובל דרבקין",
-      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והרב־נגן יובל דרבקין. הביאו כלי נגינה או פשוט בואו להקשיב."
+      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והרב־נגן יובל דרבקין. הביאו כלי נגינה או פשוט בואו להקשיב.",
+      "status": ""
     },
     {
       "date": "2027-02-08",
@@ -4594,7 +4844,8 @@
       "aboutHe": "הדר מעוז מביאה שורשים פרסיים ובוכריים להילולא מוזיקלית לאסתר המלכה בנמל יפו.",
       "titleHe": "הדר מעוז – הגרוב הפרסי: הילולא לאסתר המלכה",
       "image": "",
-      "id": "58a4517ee570"
+      "id": "58a4517ee570",
+      "status": ""
     },
     {
       "date": "2027-02-08",
@@ -4612,7 +4863,8 @@
       "about": "British jazz singer Emma Smith performs with her band on her Israel tour.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b0074c288ffd982634749.jpeg",
       "titleHe": "Emma Smith",
-      "aboutHe": "זמרת הג'אז הבריטית Emma Smith מופיעה עם הלהקה שלה במסגרת סיבוב ההופעות שלה בישראל."
+      "aboutHe": "זמרת הג'אז הבריטית Emma Smith מופיעה עם הלהקה שלה במסגרת סיבוב ההופעות שלה בישראל.",
+      "status": ""
     },
     {
       "date": "2027-02-08",
@@ -4630,7 +4882,8 @@
       "image": "",
       "titleHe": "נדב הבר וסמואל יירגה — Ethiopian Sketches",
       "aboutHe": "סקיצות אתיופיות עם נדב הבר והפסנתרן סמואל יירגה בבית הקונפדרציה.",
-      "id": "6a7e4391e2c5"
+      "id": "6a7e4391e2c5",
+      "status": ""
     },
     {
       "date": "2027-02-08",
@@ -4648,7 +4901,8 @@
       "aboutHe": "טריו הכוח האינסטרומנטלי טטרן משלב ג'אז ניסיוני, רוק ואלקטרוניקה בברבי.",
       "titleHe": "",
       "image": "",
-      "id": "d7c45f09563b"
+      "id": "d7c45f09563b",
+      "status": ""
     },
     {
       "date": "2027-02-09",
@@ -4666,7 +4920,8 @@
       "about": "Jadźka Kłapa and Yotam Silberstein meet for the first time in a winter collaboration in Israel, brought together by a shared passion for South American…",
       "image": "https://amamajazzroom.com/share/the-good-spirit-583cda6434.jpg",
       "titleHe": "",
-      "aboutHe": "Jadźka Kłapa ו־Yotam Silberstein נפגשים לראשונה בשיתוף פעולה חורפי בישראל, שחיברה ביניהם אהבה משותפת לדרום אמריקה…"
+      "aboutHe": "Jadźka Kłapa ו־Yotam Silberstein נפגשים לראשונה בשיתוף פעולה חורפי בישראל, שחיברה ביניהם אהבה משותפת לדרום אמריקה…",
+      "status": ""
     },
     {
       "date": "2027-02-10",
@@ -4684,7 +4939,8 @@
       "aboutHe": "וירטואוז הכינור ההונגרי רובי לקטוש משלב מוזיקה צוענית, ג'אז, קלאסיקה וכליזמר יהודי.",
       "titleHe": "",
       "image": "",
-      "id": "926105b0001c"
+      "id": "926105b0001c",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -4702,7 +4958,8 @@
       "titleHe": "ערב לא ברור — שי נצר",
       "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
       "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
-      "id": "bdfb115824fc"
+      "id": "bdfb115824fc",
+      "status": ""
     },
     {
       "date": "2027-02-10",
@@ -4720,7 +4977,8 @@
       "image": "https://katalog.co.il/show/image/360/88327.jpg?v=8",
       "titleHe": "כל צבעי הג’אז",
       "aboutHe": "חמישיית האחים בריל נפגשת עם רביעיית הא־קפלה The Vocal Circle לערב ג׳אז מגוון עם הרבה אלתור.",
-      "id": "b12eb38d5c97"
+      "id": "b12eb38d5c97",
+      "status": ""
     },
     {
       "date": "2027-02-10",
@@ -4738,7 +4996,8 @@
       "about": "British jazz singer Emma Smith performs with her band on her Israel tour.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b046ef5c923e060659113.png",
       "titleHe": "אמה סמית",
-      "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל."
+      "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל.",
+      "status": ""
     },
     {
       "date": "2027-02-10",
@@ -4756,7 +5015,8 @@
       "aboutHe": "שירי לאונרד כהן בעיבודים עם פיוט, ניגון והשראות מהמקורות היהודיים.",
       "titleHe": "תפילה שבורה",
       "image": "",
-      "id": "0aa202c5766b"
+      "id": "0aa202c5766b",
+      "status": ""
     },
     {
       "date": "2027-02-10",
@@ -4774,7 +5034,8 @@
       "about": "Amit Dagan comes to AMAMA with the band, in a show combining songs from his debut album, \"Ground Floor,\" with new songs that have yet to be released.",
       "image": "https://amamajazzroom.com/share/amit-dagan-full-band-show-204cc7497a.jpg",
       "titleHe": "עמית דגן – מופע להקה",
-      "aboutHe": "עמית דגן מגיע לאממא עם הלהקה, במופע המשלב שירים מאלבום הבכורה שלו, \"קומת קרקע\", לצד שירים חדשים שטרם יצאו לאור."
+      "aboutHe": "עמית דגן מגיע לאממא עם הלהקה, במופע המשלב שירים מאלבום הבכורה שלו, \"קומת קרקע\", לצד שירים חדשים שטרם יצאו לאור.",
+      "status": ""
     },
     {
       "date": "2027-02-10",
@@ -4792,7 +5053,8 @@
       "about": "Electric Zoo plays a live set with Gagi, back from a period in England.",
       "image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/948790920_18647761102028277_6583438467775078248_n.jpg?stp=c435.0.1305.1305a_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ecrpWOTU2iUQ7kNvwGkAHgm&_nc_oc=AdppNCJV8-4MuNnlJFkuz2hIPSshkh3l9Ca23PPD6hR3banE3zgouR8zAEHnSwMhHLdFamXCaxr5RaYuH_8Pg-1j&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=0FtJVDybUGt_XYdqe5ea1g&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZDqL0bjFb3mqF5e55WzNd43rd_EI-f_uQvX1PWqVZOog&oe=6B39A563",
       "titleHe": "Electric Zoo + Gagi",
-      "aboutHe": "Electric Zoo בהופעה חיה עם Gagi, שחזר מתקופה באנגליה."
+      "aboutHe": "Electric Zoo בהופעה חיה עם Gagi, שחזר מתקופה באנגליה.",
+      "status": ""
     },
     {
       "date": "2027-02-11",
@@ -4810,7 +5072,8 @@
       "about": "The Blackbirds play a New Year’s Eve show with guest singer Diana Golbi.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6a2fda2e95e20529430127.jpg",
       "titleHe": "",
-      "aboutHe": "Blackbirds מנגנים מופע ערב השנה החדשה עם הזמרת האורחת Diana Golbi."
+      "aboutHe": "Blackbirds מנגנים מופע ערב השנה החדשה עם הזמרת האורחת Diana Golbi.",
+      "status": ""
     },
     {
       "date": "2027-02-11",
@@ -4828,7 +5091,8 @@
       "about": "A weekly Thursday jam session of Breslev nigunim and Hasidic melodies played as jazz.",
       "image": "https://scontent-lax7-1.cdninstagram.com/v/t51.2885-19/489377366_1061360969345549_3253102686981705757_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GFZOKx0Nao5bTcUDAB3QaXuoVyUtbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI3LkMzIn0%3D&_nc_ohc=fT5cihoGpX8Q7kNvwHGT2z0&_nc_oc=AdqUUR9stB2MBfCHhwJYDnwtSY4bTK-xgZtpiAVsi-I7D8pEbibcsW1uk8n4okcpQoBlZHrNoKQZ9qjZ5yaG0VRp&_nc_zt=24&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_ss=7970f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb_3cSgqZtw7VyXzwkmaJ6EWG5BJTNc8756lCLHypdvWw&oe=6B39C84D",
       "titleHe": "",
-      "aboutHe": "ג׳אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג׳אז."
+      "aboutHe": "ג׳אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג׳אז.",
+      "status": ""
     },
     {
       "date": "2027-02-11",
@@ -4846,7 +5110,8 @@
       "aboutHe": "וירטואוז הכינור ההונגרי רובי לקטוש משלב מוזיקה צוענית, ג'אז, קלאסיקה וכליזמר יהודי.",
       "titleHe": "",
       "image": "",
-      "id": "2b31318aba8f"
+      "id": "2b31318aba8f",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -4864,7 +5129,8 @@
       "titleHe": "ג'אם בפרמטה",
       "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
       "notes": "Recurring weekly Thursday jam; check weekly schedule post",
-      "id": "5ceebf0049d2"
+      "id": "5ceebf0049d2",
+      "status": ""
     },
     {
       "date": "2027-02-11",
@@ -4882,7 +5148,8 @@
       "about": "Amir Atias plays a live jazz set.",
       "image": "https://amamajazzroom.com/share/acoustic-winter-51dfde773b.jpg",
       "titleHe": "אמיר אטיאס – חורף אקוסטי",
-      "aboutHe": "אמיר אטיאס מופיע בהופעת ג'אז חיה."
+      "aboutHe": "אמיר אטיאס מופיע בהופעת ג'אז חיה.",
+      "status": ""
     },
     {
       "date": "2027-02-11",
@@ -4900,7 +5167,8 @@
       "aboutHe": "הופעת ג'אז לילית בפסטיבל המוזיקה הקאמרית באילת.",
       "titleHe": "",
       "image": "",
-      "id": "a0f1cbe3e947"
+      "id": "a0f1cbe3e947",
+      "status": ""
     },
     {
       "date": "2027-02-12",
@@ -4918,7 +5186,8 @@
       "about": "Saxophonist Daniel Zamir’s trio plays Jewish jazz, nigunim and originals.",
       "image": "",
       "titleHe": "דניאל זמיר + Omer Ben Ruby מארחים את שלומי שבן, קבלת שבת",
-      "aboutHe": "הטריו של הסקסופוניסט דניאל זמיר מנגן ג'אז יהודי, ניגונים ויצירות מקוריות."
+      "aboutHe": "הטריו של הסקסופוניסט דניאל זמיר מנגן ג'אז יהודי, ניגונים ויצירות מקוריות.",
+      "status": ""
     },
     {
       "date": "2027-02-12",
@@ -4936,7 +5205,8 @@
       "about": "Pianist Hila Kulik’s trio, featuring singer Ania Tabachnik, plays original jazz.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2d5f61a84ed844650246.png",
       "titleHe": "",
-      "aboutHe": "שלישיית הפסנתרנית הילה קוליק, עם הזמרת Ania Tabachnik, מנגנת ג'אז מקורי."
+      "aboutHe": "שלישיית הפסנתרנית הילה קוליק, עם הזמרת Ania Tabachnik, מנגנת ג'אז מקורי.",
+      "status": ""
     },
     {
       "date": "2027-02-12",
@@ -4954,7 +5224,8 @@
       "aboutHe": "\"טרופי־קאמר\" של נגן כלי ההקשה הברזילאי ז'וקה פרפיניאן.",
       "titleHe": "",
       "image": "",
-      "id": "9b21ed41249d"
+      "id": "9b21ed41249d",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -4972,7 +5243,8 @@
       "titleHe": "ג'אם סוף שבוע בפרמטה",
       "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Saturday jam; check weekly schedule post",
-      "id": "deec2ed89621"
+      "id": "deec2ed89621",
+      "status": ""
     },
     {
       "date": "2027-02-13",
@@ -4990,7 +5262,8 @@
       "aboutHe": "סולן בית הבובות אמיר עטיאס בהופעה אקוסטית אינטימית באממא.",
       "titleHe": "",
       "image": "",
-      "id": "b656bc2430a1"
+      "id": "b656bc2430a1",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5008,7 +5281,8 @@
       "titleHe": "ג'אם ג'אז בפרמטה",
       "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
-      "id": "bc99db978ea6"
+      "id": "bc99db978ea6",
+      "status": ""
     },
     {
       "date": "2027-02-14",
@@ -5026,7 +5300,8 @@
       "about": "A weekly Sunday residency — Adam Ben Amitay and rotating guests, late and loose.",
       "image": "https://amamajazzroom.com/share/adam-ben-amitai-residency-44cbf847d2.jpg",
       "titleHe": "אדם בן אמיתי וחברים + במה פתוחה",
-      "aboutHe": "רזידנסי שבועי בימי ראשון — אדם בן אמיתי ואורחים מתחלפים, מאוחר ומשוחרר."
+      "aboutHe": "רזידנסי שבועי בימי ראשון — אדם בן אמיתי ואורחים מתחלפים, מאוחר ומשוחרר.",
+      "status": ""
     },
     {
       "date": "2027-02-14",
@@ -5044,7 +5319,8 @@
       "about": "British jazz singer Emma Smith performs with her band on her Israel tour.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b03426a705b7073185346.png",
       "titleHe": "אמה סמית'",
-      "aboutHe": "זמרת הג'אז הבריטית אמה סמית' מופיעה עם להקתה במסגרת סיבוב ההופעות שלה בישראל."
+      "aboutHe": "זמרת הג'אז הבריטית אמה סמית' מופיעה עם להקתה במסגרת סיבוב ההופעות שלה בישראל.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5062,7 +5338,8 @@
       "titleHe": "תרבות יום ב׳ — פרמטה",
       "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
       "notes": "Recurring weekly Monday; check weekly schedule post",
-      "id": "8d2b66da862d"
+      "id": "8d2b66da862d",
+      "status": ""
     },
     {
       "date": "2027-02-15",
@@ -5080,7 +5357,8 @@
       "about": "A jazz jam led by saxophonist and multi-instrumentalist Yuval Drabkin. Bring your instrument or just come to listen.",
       "image": "https://amamajazzroom.com/share/jazz-jam-darbukin-b9b2491fb9.jpg",
       "titleHe": "ג'אם JAMAMA בהובלת Yuval Drabkin",
-      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והמולטי־אינסטרומנטליסט Yuval Drabkin. הביאו כלי נגינה או פשוט בואו להקשיב."
+      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והמולטי־אינסטרומנטליסט Yuval Drabkin. הביאו כלי נגינה או פשוט בואו להקשיב.",
+      "status": ""
     },
     {
       "date": "2027-02-15",
@@ -5098,7 +5376,8 @@
       "about": "British jazz singer Emma Smith performs with her band on her Israel tour.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b03426a705b7073185346.png",
       "titleHe": "",
-      "aboutHe": "זמרת הג'אז הבריטית Emma Smith מופיעה עם להקתה בסיבוב ההופעות שלה בישראל."
+      "aboutHe": "זמרת הג'אז הבריטית Emma Smith מופיעה עם להקתה בסיבוב ההופעות שלה בישראל.",
+      "status": ""
     },
     {
       "date": "2027-02-16",
@@ -5116,7 +5395,8 @@
       "aboutHe": "יקיר ששון ורבע לאפריקה חוגגים מוזיקה חוצת גבולות בנוקטורנו.",
       "titleHe": "",
       "image": "",
-      "id": "cb2de66b573b"
+      "id": "cb2de66b573b",
+      "status": ""
     },
     {
       "date": "2027-02-16",
@@ -5134,7 +5414,8 @@
       "about": "British jazz singer Emma Smith performs with her band on her Israel tour.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b046e57b7b05977297655.png",
       "titleHe": "אמה סמית",
-      "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל."
+      "aboutHe": "זמרת הג׳אז הבריטית אמה סמית מופיעה עם להקתה בסיבוב ההופעות שלה בישראל.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5152,7 +5433,8 @@
       "titleHe": "ערב לא ברור — שי נצר",
       "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
       "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
-      "id": "75735b505212"
+      "id": "75735b505212",
+      "status": ""
     },
     {
       "date": "2027-02-17",
@@ -5170,7 +5452,8 @@
       "about": "Amiel May comes to AMAMA for the first time. A sweeping, moving band show celebrating the new album \"Back Home to You.\"",
       "image": "https://amamajazzroom.com/share/amiel-may-9b04161f9e.jpg",
       "titleHe": "עמיאל מאי",
-      "aboutHe": "עמיאל מאי מגיע לאממא לראשונה. מופע להקה סוחף ומרגש החוגג את האלבום החדש \"Back Home to You\"."
+      "aboutHe": "עמיאל מאי מגיע לאממא לראשונה. מופע להקה סוחף ומרגש החוגג את האלבום החדש \"Back Home to You\".",
+      "status": ""
     },
     {
       "date": "2027-02-17",
@@ -5188,7 +5471,8 @@
       "aboutHe": "שירי ארקדי דוכין בעיבודי התזמורת האנדלוסית, מפגש שני.",
       "titleHe": "",
       "image": "",
-      "id": "7973897f9155"
+      "id": "7973897f9155",
+      "status": ""
     },
     {
       "date": "2027-02-18",
@@ -5206,7 +5490,8 @@
       "about": "Saxophonist Daniel Zamir’s trio plays Jewish jazz, nigunim and originals.",
       "image": "",
       "titleHe": "דניאל זמיר מארח את אסתר רדא, KaspiJazz (מחווה למתי כספי), פתיחת פסטיבל הג'אז החורפי בים האדום",
-      "aboutHe": "הטריו של הסקסופוניסט דניאל זמיר מנגן ג'אז יהודי, ניגונים ויצירות מקוריות."
+      "aboutHe": "הטריו של הסקסופוניסט דניאל זמיר מנגן ג'אז יהודי, ניגונים ויצירות מקוריות.",
+      "status": ""
     },
     {
       "date": "2027-02-18",
@@ -5224,7 +5509,8 @@
       "about": "A weekly Thursday jam session of Breslev nigunim and Hasidic melodies played as jazz.",
       "image": "https://scontent-lax7-1.cdninstagram.com/v/t51.2885-19/489377366_1061360969345549_3253102686981705757_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GFZOKx0Nao5bTcUDAB3QaXuoVyUtbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI3LkMzIn0%3D&_nc_ohc=fT5cihoGpX8Q7kNvwHGT2z0&_nc_oc=AdqUUR9stB2MBfCHhwJYDnwtSY4bTK-xgZtpiAVsi-I7D8pEbibcsW1uk8n4okcpQoBlZHrNoKQZ9qjZ5yaG0VRp&_nc_zt=24&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_ss=7970f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb_3cSgqZtw7VyXzwkmaJ6EWG5BJTNc8756lCLHypdvWw&oe=6B39C84D",
       "titleHe": "ג'אם ג'אז ברסלב",
-      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות בנגינת ג'אז."
+      "aboutHe": "ג'אם שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות בנגינת ג'אז.",
+      "status": ""
     },
     {
       "date": "2027-02-18",
@@ -5242,7 +5528,8 @@
       "image": "",
       "titleHe": "בס וג'אז - לב אלגרדט עם דבורה בנאסולי ועדן הולן - סדרת עולם הג'אז ברחובות",
       "aboutHe": "לב אלגרדט עם דבורה בנאסולי ועדן הולן ולהקת ג׳אז, בסדרת עולם הג׳אז ברחובות.",
-      "id": "2b0ec926f49b"
+      "id": "2b0ec926f49b",
+      "status": ""
     },
     {
       "date": "2027-02-18",
@@ -5260,7 +5547,8 @@
       "about": "The Ariel Lazarus Ensemble marks 50 years with Ladino and Mediterranean jazz, guest Shir Yifrah.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b311993f118c137705628.png",
       "titleHe": "אריאל לזרוס והאנסמבל – 50 (לאדינו, ג'אז ים־תיכוני), אורחת: שיר יפרח",
-      "aboutHe": "אריאל לזרוס והאנסמבל מציינים 50 שנה עם לאדינו וג'אז ים־תיכוני, בהשתתפות האורחת שיר יפרח."
+      "aboutHe": "אריאל לזרוס והאנסמבל מציינים 50 שנה עם לאדינו וג'אז ים־תיכוני, בהשתתפות האורחת שיר יפרח.",
+      "status": ""
     },
     {
       "date": "2027-02-18",
@@ -5278,7 +5566,8 @@
       "aboutHe": "נגן הקמנצ'ה מארק אליהו מארח את אהוד בנאי בפסטיבל החורף.",
       "titleHe": "",
       "image": "",
-      "id": "19df5309b94b"
+      "id": "19df5309b94b",
+      "status": ""
     },
     {
       "date": "2027-02-18",
@@ -5296,7 +5585,8 @@
       "aboutHe": "גון הלוי מצטרף לסימפונט רעננה לתוכנית גוספל.",
       "titleHe": "",
       "image": "",
-      "id": "79d9fc0d48d5"
+      "id": "79d9fc0d48d5",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5314,7 +5604,8 @@
       "titleHe": "ג'אם בפרמטה",
       "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
       "notes": "Recurring weekly Thursday jam; check weekly schedule post",
-      "id": "bdc23ded5c2c"
+      "id": "bdc23ded5c2c",
+      "status": ""
     },
     {
       "date": "2027-02-18",
@@ -5332,7 +5623,8 @@
       "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958292503_18164880595509573_8130700556670842814_n.webp?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-sn__osOnjgQ7kNvwG-T120&_nc_oc=AdoDsPbucGoN2H8EijW2zkKVkQPRB_kZWqYVLXzEC6N32wFaTedtgq3TPdIY8tU4_spUcfoTP6sxl9Q6w_EjbVe1&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=gnifAzzPouN9wTJpjtnwhA&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY5hKwUVeu6t2umZtqTGa01Wm_--2T2FCn-25JWB0dmJw&oe=6B39CAA6",
       "id": "27054ba945c8",
       "titleHe": "יונתן וולצ׳וק Latin Connection — ג׳אז בים האדום, מהדורת חורף",
-      "aboutHe": "הרכב ה־Latin Connection של החצוצרן יונתן וולצ׳וק מנגן שירים קובניים וג׳אז בעיבודים לטיניים, עם Dan Pratt, Adrián Estévez, Gastón Joya ו־Rodrigo Ballesteros."
+      "aboutHe": "הרכב ה־Latin Connection של החצוצרן יונתן וולצ׳וק מנגן שירים קובניים וג׳אז בעיבודים לטיניים, עם Dan Pratt, Adrián Estévez, Gastón Joya ו־Rodrigo Ballesteros.",
+      "status": ""
     },
     {
       "date": "2027-02-18",
@@ -5350,7 +5642,8 @@
       "about": "The winter edition of the Red Sea Jazz Festival brings three days of jazz to Eilat, with Daniel Zamir, Ester Rada, Avishai Cohen, Emma Smith and more.",
       "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/983041483_18480047839187277_860926418496224633_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5tWQ5P_eSOQQ7kNvwE32ve_&_nc_oc=Adq9ZKCGxU8fI7taE1IFBcRD0xYoeWt_ndrO4_wrOsy5FBOqkmSRUOi0C2TB75typRaVe5H2ijae7QzJEGZs-KgN&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Q-5muiTX2w8xZT5vlvhdMg&_nc_ss=7970f&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQa11eZ5HPatjn1tW7REowcdNN4PFhP5dRx7_6g2M0Fnxw&oe=6B39A2EB",
       "titleHe": "פסטיבל הג'אז בים האדום — מהדורת חורף (18–20 בפברואר)",
-      "aboutHe": "מהדורת החורף של פסטיבל הג'אז בים האדום מביאה שלושה ימי ג'אז לאילת, עם דניאל זמיר, אסתר רדא, Avishai Cohen, Emma Smith ועוד."
+      "aboutHe": "מהדורת החורף של פסטיבל הג'אז בים האדום מביאה שלושה ימי ג'אז לאילת, עם דניאל זמיר, אסתר רדא, Avishai Cohen, Emma Smith ועוד.",
+      "status": ""
     },
     {
       "date": "2027-02-18",
@@ -5368,7 +5661,8 @@
       "image": "",
       "id": "8510120c4eaa",
       "titleHe": "ברי סחרוף אקוסטי — פסטיבל הג'אז בים האדום, חורף",
-      "aboutHe": "מופע החורף האקוסטי של ברי סחרוף עם עמרי מור, איתמר דוארי וגלעד אברו, בערב הפתיחה של הפסטיבל."
+      "aboutHe": "מופע החורף האקוסטי של ברי סחרוף עם עמרי מור, איתמר דוארי וגלעד אברו, בערב הפתיחה של הפסטיבל.",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5386,7 +5680,8 @@
       "aboutHe": "זמרת הג'אז הבריטית אמה סמית' מגיעה עם הרביעייה שלה למהדורת החורף של פסטיבל הג'אז בים האדום.",
       "titleHe": "Emma Smith Quartet – פסטיבל הג׳אז בים האדום, מהדורת החורף",
       "image": "",
-      "id": "c8fc97098a4b"
+      "id": "c8fc97098a4b",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5404,7 +5699,8 @@
       "aboutHe": "רביעיית החצוצרן איתמר בורוכוב מבצעת חומרים מ־IMANU במהדורת החורף של פסטיבל הג'אז בים האדום.",
       "titleHe": "רביעיית איתמר בורוכוב - פסטיבל הג'אז בים האדום, מהדורת החורף",
       "image": "",
-      "id": "99c8676852b5"
+      "id": "99c8676852b5",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5422,7 +5718,8 @@
       "image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/983041745_18508894774107797_6403171205121608594_n.webp?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mwljhLLbXfUQ7kNvwGJ0N3B&_nc_oc=AdprVg1AhsHwU4IZlAbmKwOw1W-Cd_BOrHZ8BAofnPMFzPq6oKyO2TCTCF43RRbOWUOeb_kOe7LFhVsykSNrggcp&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=d3XkEXBQxdTRY9zLD2KtNA&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYQt9TnbgnI1olDH96CfK7xwQ4dcn5XfAl4-Vy4sd6uTA&oe=6B39C31F",
       "id": "aeb25dea896c",
       "titleHe": "",
-      "aboutHe": "הפסנתרן הוונצואלי Benito Gonzalez נפגש עם המתופף נועם דוד והבסיסט אלון ניר, במפגש בין ג׳אז עכשווי למקצבים אפרו־לטיניים."
+      "aboutHe": "הפסנתרן הוונצואלי Benito Gonzalez נפגש עם המתופף נועם דוד והבסיסט אלון ניר, במפגש בין ג׳אז עכשווי למקצבים אפרו־לטיניים.",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5440,7 +5737,8 @@
       "aboutHe": "החלילנים סלעית להב ומתן קליין מובילים חמישייה במוזיקה ברזילאית ובשיר ישראלי במועדון Jasper 08 של הפסטיבל.",
       "titleHe": "חמישיית סלעית להב ומתן קליין - פסטיבל הג'אז בים האדום",
       "image": "",
-      "id": "5d3ee274d2df"
+      "id": "5d3ee274d2df",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5458,7 +5756,8 @@
       "aboutHe": "הבסיסט אבישי כהן מציג בבכורה חומרים חדשים עם החמישייה החדשה שלו במהדורת החורף של פסטיבל הג'אז בים האדום.",
       "titleHe": "אבישי כהן - New Quintet - פסטיבל הג'אז בים האדום, מהדורת החורף",
       "image": "",
-      "id": "a6bb10f33121"
+      "id": "a6bb10f33121",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5476,7 +5775,8 @@
       "about": "A tribute to the music of the sixties.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2801d298224676338891.png",
       "titleHe": "מחווה לשנות השישים",
-      "aboutHe": "מחווה למוזיקה של שנות השישים."
+      "aboutHe": "מחווה למוזיקה של שנות השישים.",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5494,7 +5794,8 @@
       "image": "",
       "titleHe": "דואו MAO מארח את הכנר אלעד לוי",
       "aboutHe": "דואו MAO חוגג EP שני עם הכנר אלעד לוי, במפגש בין מוזיקת עולם למסורת יהודית ירושלמית.",
-      "id": "083161c20071"
+      "id": "083161c20071",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5512,7 +5813,8 @@
       "aboutHe": "סטנדרטים בסגנון לאס וגאס עם מאור כהן ותזמורת הג'אז הישראלית.",
       "titleHe": "",
       "image": "",
-      "id": "ae570e34114d"
+      "id": "ae570e34114d",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5530,7 +5832,8 @@
       "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/983041514_18356943436282644_2477758040689090331_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=P_l1kbua4NIQ7kNvwFPmijy&_nc_oc=AdrLyhhyzFG6A-alcwnYKa3ds3QEoBmCT9AV1BAmWPO_b0TK4T5F8d_BaPrOG_Wtam6x9TC2I9hNr47hfkp2E1Xk&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=aSHHPUclMovdV8ev-8r68g&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYSaMD8XmBFU-nHK1xtp8P6WMIn68TAmtyclCG_ENa8-Q&oe=6B39C68D",
       "id": "d919ad226563",
       "titleHe": "",
-      "aboutHe": "הטריו החדש של יותם זילברשטיין, Bad Nomads, עם Brian Charette ו־Steve Pruitt, משיק את אלבום הבכורה שלו עם ג'אז עתיר גרוב וחופשי."
+      "aboutHe": "הטריו החדש של יותם זילברשטיין, Bad Nomads, עם Brian Charette ו־Steve Pruitt, משיק את אלבום הבכורה שלו עם ג'אז עתיר גרוב וחופשי.",
+      "status": ""
     },
     {
       "date": "2027-02-19",
@@ -5548,7 +5851,8 @@
       "image": "",
       "id": "2142f302e40b",
       "titleHe": "יסמין מועלם — פסטיבל הג'אז בים האדום, חורף",
-      "aboutHe": "יסמין מועלם עם להקתה המלאה, ובהצטרפות הצ'לנית יעל שפירא לעיבודים אקוסטיים אינטימיים."
+      "aboutHe": "יסמין מועלם עם להקתה המלאה, ובהצטרפות הצ'לנית יעל שפירא לעיבודים אקוסטיים אינטימיים.",
+      "status": ""
     },
     {
       "date": "2027-02-20",
@@ -5566,7 +5870,8 @@
       "aboutHe": "הגיטריסט גלעד הקסלמן מגיע עם הטריו שלו ליום הסיום של הפסטיבל.",
       "titleHe": "Gilad Hekselman Trio - פסטיבל הג'אז בים האדום, מהדורת החורף",
       "image": "",
-      "id": "668297e9ac63"
+      "id": "668297e9ac63",
+      "status": ""
     },
     {
       "date": "2027-02-20",
@@ -5584,7 +5889,8 @@
       "aboutHe": "שלישיית הפסנתרן ערן ויץ מארחת את הסקסופוניסט יובל כהן להופעת צהריים במועדון Jasper 08.",
       "titleHe": "שלישיית ערן ויץ עם יובל כהן - פסטיבל הג'אז בים האדום",
       "image": "",
-      "id": "3d1714d7c729"
+      "id": "3d1714d7c729",
+      "status": ""
     },
     {
       "date": "2027-02-20",
@@ -5602,7 +5908,8 @@
       "image": "",
       "id": "149a3eb12f3f",
       "titleHe": "מופע הנעילה ארבעתנו: אולארצ׳יק, דג׳יברי, רכטר ולוי — ג׳אז בים האדום, מהדורת חורף",
-      "aboutHe": "ארבעה ענקי מוזיקה ישראלית חולקים במה אחת לנעילת הפסטיבל, כל אחד מוביל את שיריו בעוד האחרים הופכים ללהקתו, עם עופרי נחמיה בתופים."
+      "aboutHe": "ארבעה ענקי מוזיקה ישראלית חולקים במה אחת לנעילת הפסטיבל, כל אחד מוביל את שיריו בעוד האחרים הופכים ללהקתו, עם עופרי נחמיה בתופים.",
+      "status": ""
     },
     {
       "date": "2027-02-20",
@@ -5620,7 +5927,8 @@
       "aboutHe": "רביעיית חגי ביליצקי מחברת בין טרב ערבי לסווינג בהופעת אחר־צהריים בפסטיבל.",
       "titleHe": "רביעיית חגי ביליצקי - The Tarab of Swing - פסטיבל הג'אז בים האדום",
       "image": "",
-      "id": "2f923aceb6d9"
+      "id": "2f923aceb6d9",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5638,7 +5946,8 @@
       "titleHe": "ג'אם סוף שבוע בפרמטה",
       "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Saturday jam; check weekly schedule post",
-      "id": "ea614dec6e6d"
+      "id": "ea614dec6e6d",
+      "status": ""
     },
     {
       "date": "2027-02-20",
@@ -5656,7 +5965,8 @@
       "about": "Launch night for \"Sfinot,\" the second album by Yahel Paleiov, a songwriter, singer, and pianist from the north, with a full band and guests on stage.",
       "image": "https://amamajazzroom.com/share/sfinot-album-launch-218bbcb28f.jpg",
       "titleHe": "יהל פליוב – השקת האלבום \"ספינות\"",
-      "aboutHe": "ערב השקה ל\"ספינות\", אלבומו השני של יהל פליוב, כותב שירים, זמר ופסנתרן מהצפון, עם להקה מלאה ואורחים על הבמה."
+      "aboutHe": "ערב השקה ל\"ספינות\", אלבומו השני של יהל פליוב, כותב שירים, זמר ופסנתרן מהצפון, עם להקה מלאה ואורחים על הבמה.",
+      "status": ""
     },
     {
       "date": "2027-02-20",
@@ -5674,7 +5984,8 @@
       "about": "Efrat Kal pays tribute to the Yemenite divas, from Shoshana Damari to Ofra Haza.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2c4cc0df257831390975.png",
       "titleHe": "התימניות: Efrat Kal במחווה לדיוות תימניות (שושנה דמארי, עפרה חזה…)",
-      "aboutHe": "Efrat Kal במחווה לדיוות התימניות, משושנה דמארי ועד עפרה חזה."
+      "aboutHe": "Efrat Kal במחווה לדיוות התימניות, משושנה דמארי ועד עפרה חזה.",
+      "status": ""
     },
     {
       "date": "2027-02-20",
@@ -5692,7 +6003,8 @@
       "aboutHe": "\"אהבת בלוז\" של יאיר דלאל במועדון סלע של פסטיבל החורף.",
       "titleHe": "",
       "image": "",
-      "id": "02092e3e236c"
+      "id": "02092e3e236c",
+      "status": ""
     },
     {
       "date": "2027-02-20",
@@ -5710,7 +6022,8 @@
       "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/985192441_18480520972190947_3014750541077216378_n.webp?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rkIG6NxzPWoQ7kNvwEkL0ZK&_nc_oc=Adotmpp60k4F9F8eRS7XzSph2IT-ZgJ18B6LvBO91zQD1_dMAKaqlilHGlRyHdIkGvACcCuEk-XmajRWq838A0ed&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=FIw23aIJhw24TPvL1oCVAg&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYRfhW8yzxj9UgsD0Mrk0Pq44m9e5mVC8BdeHRG7qZmew&oe=6B39A352",
       "id": "e4510aa8b144",
       "titleHe": "מאיה בלזיצמן ומתן אפרת: Crazy He Calls Me Vol. 2 — פסטיבל הג'אז בים האדום, חורף",
-      "aboutHe": "הצ'לנית־זמרת מאיה בלזיצמן והמתופף מתן אפרת משיקים בבכורה את Crazy He Calls Me Vol. 2 עם שלישיית כלי קשת, המוקדש למייסד הפסטיבל דובי לנץ."
+      "aboutHe": "הצ'לנית־זמרת מאיה בלזיצמן והמתופף מתן אפרת משיקים בבכורה את Crazy He Calls Me Vol. 2 עם שלישיית כלי קשת, המוקדש למייסד הפסטיבל דובי לנץ.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5728,7 +6041,8 @@
       "titleHe": "ג'אם ג'אז בפרמטה",
       "aboutHe": "ג'אם ג'אז ביום ראשון בפרמטה ביפו, פתיחת שבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Sunday jazz jam; check weekly schedule post",
-      "id": "c61dfb76069e"
+      "id": "c61dfb76069e",
+      "status": ""
     },
     {
       "date": "2027-02-21",
@@ -5746,7 +6060,8 @@
       "about": "A weekly Sunday residency — Adam Ben Amitay and rotating guests, late and loose.",
       "image": "https://amamajazzroom.com/share/adam-ben-amitai-residency-44cbf847d2.jpg",
       "titleHe": "אדם בן אמיתי וחברים + במה פתוחה",
-      "aboutHe": "רזידנסי שבועי בימי ראשון — אדם בן אמיתי ואורחים מתחלפים, מאוחר ומשוחרר."
+      "aboutHe": "רזידנסי שבועי בימי ראשון — אדם בן אמיתי ואורחים מתחלפים, מאוחר ומשוחרר.",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5764,7 +6079,8 @@
       "titleHe": "תרבות יום ב׳ — פרמטה",
       "aboutHe": "ערב תרבות ביום שני בפרמטה ביפו, עם מוזיקה חיה ומפגש קהילתי.",
       "notes": "Recurring weekly Monday; check weekly schedule post",
-      "id": "6ae9d80ed34f"
+      "id": "6ae9d80ed34f",
+      "status": ""
     },
     {
       "date": "2027-02-22",
@@ -5782,7 +6098,8 @@
       "about": "A jazz jam led by saxophonist and multi-instrumentalist Yuval Drabkin. Bring your instrument or just come to listen.",
       "image": "https://amamajazzroom.com/share/jazz-jam-darbukin-b9b2491fb9.jpg",
       "titleHe": "ג'אם באממא בהובלת יובל דרבקין",
-      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והרב־נגן יובל דרבקין. הביאו כלי נגינה או פשוט בואו להקשיב."
+      "aboutHe": "ג'אם ג'אז בהובלת הסקסופוניסט והרב־נגן יובל דרבקין. הביאו כלי נגינה או פשוט בואו להקשיב.",
+      "status": ""
     },
     {
       "date": "2027-02-22",
@@ -5800,7 +6117,8 @@
       "about": "Pianist Guy Mintus’s trio reworks country songs as jazz.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2c2b4abd2f4252110229.png",
       "titleHe": "Guy Mintus Trio \"Mintus Plays Country\"",
-      "aboutHe": "הטריו של הפסנתרן Guy Mintus מעבד מחדש שירי קאנטרי כג'אז."
+      "aboutHe": "הטריו של הפסנתרן Guy Mintus מעבד מחדש שירי קאנטרי כג'אז.",
+      "status": ""
     },
     {
       "date": "2027-02-23",
@@ -5818,7 +6136,8 @@
       "about": "Ori Coltov, one of the most prominent voices among Israel's new generation of artists and a nominee for \"Breakthrough of the Year\" and \"Song of the Year\"…",
       "image": "https://amamajazzroom.com/share/ori-coltov-pre-album-show-c5615fbf84.jpg",
       "titleHe": "",
-      "aboutHe": "Ori Coltov, אחד הקולות הבולטים בדור האמנים החדש בישראל ומועמד ל״פריצת השנה״ ול״שיר השנה״…"
+      "aboutHe": "Ori Coltov, אחד הקולות הבולטים בדור האמנים החדש בישראל ומועמד ל״פריצת השנה״ ול״שיר השנה״…",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5836,7 +6155,8 @@
       "titleHe": "ערב לא ברור — שי נצר",
       "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
       "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
-      "id": "d21c286410fe"
+      "id": "d21c286410fe",
+      "status": ""
     },
     {
       "date": "2027-02-24",
@@ -5854,7 +6174,8 @@
       "about": "Gur Volner plays a live jazz set.",
       "image": "",
       "titleHe": "",
-      "aboutHe": "Gur Volner בהופעת ג׳אז חיה."
+      "aboutHe": "Gur Volner בהופעת ג׳אז חיה.",
+      "status": ""
     },
     {
       "date": "2027-02-25",
@@ -5872,7 +6193,8 @@
       "about": "A weekly Thursday jam session of Breslev nigunim and Hasidic melodies played as jazz.",
       "image": "https://scontent-lax7-1.cdninstagram.com/v/t51.2885-19/489377366_1061360969345549_3253102686981705757_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GFZOKx0Nao5bTcUDAB3QaXuoVyUtbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI3LkMzIn0%3D&_nc_ohc=fT5cihoGpX8Q7kNvwHGT2z0&_nc_oc=AdqUUR9stB2MBfCHhwJYDnwtSY4bTK-xgZtpiAVsi-I7D8pEbibcsW1uk8n4okcpQoBlZHrNoKQZ9qjZ5yaG0VRp&_nc_zt=24&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_ss=7970f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb_3cSgqZtw7VyXzwkmaJ6EWG5BJTNc8756lCLHypdvWw&oe=6B39C84D",
       "titleHe": "ג'אם ג'אז ברסלב",
-      "aboutHe": "ג'אם סשן שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג'אז."
+      "aboutHe": "ג'אם סשן שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג'אז.",
+      "status": ""
     },
     {
       "date": "2027-02-25",
@@ -5890,7 +6212,8 @@
       "image": "",
       "titleHe": "חמישי בערב לקראת שבת",
       "aboutHe": "סדרת קבלת השבת המוזיקלית של בית אבי חי בימי חמישי בערב, עם פיוטים ושירים ישראליים.",
-      "id": "fd5ec472a3db"
+      "id": "fd5ec472a3db",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5908,7 +6231,8 @@
       "titleHe": "ג'אם בפרמטה",
       "aboutHe": "ג'אם פתוח שבועי בפרמטה, סטודיו למוזיקה חיה בשוק הפשפשים ביפו.",
       "notes": "Recurring weekly Thursday jam; check weekly schedule post",
-      "id": "dcd28ef5b3e3"
+      "id": "dcd28ef5b3e3",
+      "status": ""
     },
     {
       "date": "2027-02-25",
@@ -5926,7 +6250,8 @@
       "aboutHe": "שירת הפיוט והתפילה של שי צברי על ביטים, רוק, מזרחית וגרוב.",
       "titleHe": "",
       "image": "",
-      "id": "88ba7583eb23"
+      "id": "88ba7583eb23",
+      "status": ""
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5944,7 +6269,8 @@
       "titleHe": "ג'אם סוף שבוע בפרמטה",
       "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Saturday jam; check weekly schedule post",
-      "id": "97cebe4eb6cf"
+      "id": "97cebe4eb6cf",
+      "status": ""
     },
     {
       "date": "2027-02-28",
@@ -5962,7 +6288,8 @@
       "aboutHe": "הופעת יום ראשון הקבועה ולאחריה במה פתוחה באממא.",
       "titleHe": "",
       "image": "",
-      "id": "ec358a98281c"
+      "id": "ec358a98281c",
+      "status": ""
     },
     {
       "date": "2027-03-01",
@@ -5980,7 +6307,8 @@
       "aboutHe": "אנסמבל ווקאלי של נשים שר את שירת הנשים התימנית בעיבודים עכשוויים, במחווה לעפרה חזה.",
       "titleHe": "בנאת אל ימן – הילולא לעפרה חזה ומחווה לשירת הנשים בתימן",
       "image": "",
-      "id": "a0dfca3f629b"
+      "id": "a0dfca3f629b",
+      "status": ""
     },
     {
       "date": "2027-03-01",
@@ -5998,7 +6326,8 @@
       "aboutHe": "ג'אם יום שני בהובלת יובל דרבקין באממא.",
       "titleHe": "",
       "image": "",
-      "id": "74d0417ef769"
+      "id": "74d0417ef769",
+      "status": ""
     },
     {
       "date": "2027-03-02",
@@ -6016,7 +6345,8 @@
       "aboutHe": "תומר אפרון מציג את \"different people\" באממא.",
       "titleHe": "",
       "image": "",
-      "id": "be456e3eabc4"
+      "id": "be456e3eabc4",
+      "status": ""
     },
     {
       "date": "2027-03-03",
@@ -6034,7 +6364,8 @@
       "aboutHe": "ליהי עם בהופעת להקה באממא.",
       "titleHe": "",
       "image": "",
-      "id": "327b67fe03c3"
+      "id": "327b67fe03c3",
+      "status": ""
     },
     {
       "date": "2027-03-03",
@@ -6052,7 +6383,8 @@
       "aboutHe": "הפקת \"מפגשים אנדלוסיים\" מגיעה למודיעין.",
       "titleHe": "",
       "image": "",
-      "id": "22357eac43e7"
+      "id": "22357eac43e7",
+      "status": ""
     },
     {
       "date": "2027-03-04",
@@ -6070,7 +6402,8 @@
       "image": "",
       "titleHe": "דויד מיכאלי — בין תקווה לייאוש",
       "aboutHe": "הקונטרבסיסט דויד מיכאלי בהשקת אלבום חדש, בין ג׳אז למוזיקה אפריקאית ומזרח־תיכונית.",
-      "id": "b1c18482efb8"
+      "id": "b1c18482efb8",
+      "status": ""
     },
     {
       "date": "2027-03-05",
@@ -6088,7 +6421,8 @@
       "aboutHe": "קבלת שבת בצהרי שישי עם דניאל זמיר, עומר בן רובי והאורחת לאה שבת.",
       "titleHe": "",
       "image": "",
-      "id": "241cea23bf9b"
+      "id": "241cea23bf9b",
+      "status": ""
     },
     {
       "date": "2027-03-05",
@@ -6106,7 +6440,8 @@
       "aboutHe": "מסורת \"אהרלה קמינסקי מארח\" בימי שישי אחר־הצהריים נמשכת למרץ.",
       "titleHe": "אהרלה קמינסקי מארח",
       "image": "",
-      "id": "c3f807654a02"
+      "id": "c3f807654a02",
+      "status": ""
     },
     {
       "date": "2027-03-05",
@@ -6124,7 +6459,8 @@
       "aboutHe": "שלוש זמרות והרכב חי עם הרמוניות וינטג' וסווינג מלא נשמה.",
       "titleHe": "",
       "image": "",
-      "id": "c696ecc72030"
+      "id": "c696ecc72030",
+      "status": ""
     },
     {
       "date": "2027-03-06",
@@ -6142,7 +6478,8 @@
       "aboutHe": "הפסנתרן הקובני צ'וצ'יטו ולדס פוגש את באך עם הכנר קוסטל ניטסקו והחלילן עומר אקוסטה.",
       "titleHe": "באך קופץ לקובה — ג'אז חם 2026-2027",
       "image": "",
-      "id": "7fbf3f9119f7"
+      "id": "7fbf3f9119f7",
+      "status": ""
     },
     {
       "date": "2027-03-07",
@@ -6160,7 +6497,8 @@
       "aboutHe": "סט מוקדם עם הפסנתרן ערן ויץ באממא.",
       "titleHe": "",
       "image": "",
-      "id": "946ae8fce749"
+      "id": "946ae8fce749",
+      "status": ""
     },
     {
       "date": "2027-03-07",
@@ -6178,7 +6516,8 @@
       "aboutHe": "הופעת יום ראשון הקבועה ולאחריה במה פתוחה באממא.",
       "titleHe": "",
       "image": "",
-      "id": "6b8da0561971"
+      "id": "6b8da0561971",
+      "status": ""
     },
     {
       "date": "2027-03-07",
@@ -6196,7 +6535,8 @@
       "aboutHe": "הפסנתרן הקובני צ'וצ'יטו ולדס פוגש את באך עם הכנר קוסטל ניטסקו והחלילן עומר אקוסטה.",
       "titleHe": "באך קופץ לקובה — ג'אז חם 2026-2027",
       "image": "",
-      "id": "e4e15f419bd1"
+      "id": "e4e15f419bd1",
+      "status": ""
     },
     {
       "date": "2027-03-08",
@@ -6214,7 +6554,8 @@
       "aboutHe": "מחווה לדיוות הנשמה הגדולות, בהופעה חיה בנוקטורנו בירושלים.",
       "titleHe": "",
       "image": "",
-      "id": "6e6f65dd7cdd"
+      "id": "6e6f65dd7cdd",
+      "status": ""
     },
     {
       "date": "2027-03-08",
@@ -6232,7 +6573,8 @@
       "aboutHe": "הפסנתרן הקובני צ'וצ'יטו ולדס פוגש את באך עם הכנר קוסטל ניטסקו והחלילן עומר אקוסטה.",
       "titleHe": "באך קופץ לקובה — ג'אז חם 2026-2027",
       "image": "",
-      "id": "ffb45a6e58fb"
+      "id": "ffb45a6e58fb",
+      "status": ""
     },
     {
       "date": "2027-03-08",
@@ -6250,7 +6592,8 @@
       "aboutHe": "ג'אם יום שני בהובלת יובל דרבקין באממא.",
       "titleHe": "",
       "image": "",
-      "id": "e31c0e97cadb"
+      "id": "e31c0e97cadb",
+      "status": ""
     },
     {
       "date": "2027-03-09",
@@ -6268,7 +6611,8 @@
       "aboutHe": "הפסנתרן הקובני צ'וצ'יטו ולדס פוגש את באך עם הכנר קוסטל ניטסקו והחלילן עומר אקוסטה.",
       "titleHe": "באך קופץ לקובה — ג'אז חם 2026-2027",
       "image": "",
-      "id": "58109019c7a6"
+      "id": "58109019c7a6",
+      "status": ""
     },
     {
       "date": "2027-03-10",
@@ -6286,7 +6630,8 @@
       "aboutHe": "הפסנתרן הקובני צ'וצ'יטו ולדס פוגש את באך עם הכנר קוסטל ניטסקו והחלילן עומר אקוסטה.",
       "titleHe": "באך קופץ לקובה — ג'אז חם 2026-2027",
       "image": "",
-      "id": "54a424eb64f0"
+      "id": "54a424eb64f0",
+      "status": ""
     },
     {
       "date": "2027-03-11",
@@ -6304,7 +6649,8 @@
       "aboutHe": "הפסנתרן הקובני צ'וצ'יטו ולדס פוגש את באך עם הכנר קוסטל ניטסקו והחלילן עומר אקוסטה.",
       "titleHe": "באך קופץ לקובה — ג'אז חם 2026-2027",
       "image": "",
-      "id": "6c9a1b8ebe9e"
+      "id": "6c9a1b8ebe9e",
+      "status": ""
     },
     {
       "date": "2027-03-11",
@@ -6322,7 +6668,8 @@
       "aboutHe": "סשן האזנה של Koevary באממא.",
       "titleHe": "",
       "image": "",
-      "id": "98f6a8f7f0df"
+      "id": "98f6a8f7f0df",
+      "status": ""
     },
     {
       "date": "2027-03-12",
@@ -6340,7 +6687,8 @@
       "aboutHe": "הפסנתרן הקובני צ'וצ'יטו ולדס פוגש את באך עם הכנר קוסטל ניטסקו והחלילן עומר אקוסטה.",
       "titleHe": "באך קופץ לקובה — ג'אז חם 2026-2027",
       "image": "",
-      "id": "4efd93afc726"
+      "id": "4efd93afc726",
+      "status": ""
     },
     {
       "date": "2027-03-16",
@@ -6358,7 +6706,8 @@
       "aboutHe": "שירה בלדינו מהבית ומהמסורת הספרדית בבית הקונפדרציה.",
       "titleHe": "",
       "image": "",
-      "id": "404f70c5b6f6"
+      "id": "404f70c5b6f6",
+      "status": ""
     },
     {
       "date": "2027-03-18",
@@ -6376,7 +6725,8 @@
       "image": "",
       "titleHe": "רביעיית חגי ביליצקי",
       "aboutHe": "הקונטרבסיסט חגי ביליצקי מוביל רביעייה עם עמית פרידמן, אסא קוק ואלמר קדוש בג׳אז, פיוז׳ן וגרוב.",
-      "id": "46d89b783ec0"
+      "id": "46d89b783ec0",
+      "status": ""
     },
     {
       "date": "2027-03-18",
@@ -6394,7 +6744,8 @@
       "aboutHe": "תוכנית \"שמחת עולם\" של התזמורת האנדלוסית ברעננה.",
       "titleHe": "שמחת עולם",
       "image": "",
-      "id": "dcc8f00e0c83"
+      "id": "dcc8f00e0c83",
+      "status": ""
     },
     {
       "date": "2027-03-24",
@@ -6412,7 +6763,8 @@
       "image": "",
       "titleHe": "שלישיית שרון מנסור +JAZZ",
       "aboutHe": "סדרת +Jazz של אלי דג׳יברי במועדון סלע מארחת את שלישיית שרון מנסור.",
-      "id": "22caefe964f8"
+      "id": "22caefe964f8",
+      "status": ""
     },
     {
       "date": "2027-03-28",
@@ -6430,7 +6782,8 @@
       "aboutHe": "\"שמחת עולם\" מפגישה פיוט ממזרח ומהמגרב עם ניגון חסידי, בהשתתפות נאור כרמי, ארז לב ארי, שיר דוד גדסי ודניאל סעדון.",
       "titleHe": "שמחת עולם",
       "image": "",
-      "id": "b35b95118236"
+      "id": "b35b95118236",
+      "status": ""
     },
     {
       "date": "2027-03-29",
@@ -6448,7 +6801,8 @@
       "aboutHe": "שירי לאונרד כהן פוגשים פיוט וניגון בהילולא המסיימת בנמל יפו.",
       "titleHe": "\"תפילה שבורה\" – הילולא ללאונרד כהן",
       "image": "",
-      "id": "5954a8b43cef"
+      "id": "5954a8b43cef",
+      "status": ""
     },
     {
       "date": "2027-03-29",
@@ -6466,7 +6820,8 @@
       "aboutHe": "\"שמחת עולם\" מפגישה פיוט ממזרח ומהמגרב עם ניגון חסידי, בהשתתפות נאור כרמי, ארז לב ארי, שיר דוד גדסי ודניאל סעדון.",
       "titleHe": "שמחת עולם",
       "image": "",
-      "id": "5ba44d3c5093"
+      "id": "5ba44d3c5093",
+      "status": ""
     },
     {
       "date": "2027-04-03",
@@ -6484,7 +6839,8 @@
       "aboutHe": "להקת Hot Jazz Band מבודפשט מחיה את הדיקסילנד המוקדם בווירטואוזיות הונגרית.",
       "titleHe": "הטירוף הצועני — בלקני — ג'אז חם 2026-2027",
       "image": "",
-      "id": "60322132044e"
+      "id": "60322132044e",
+      "status": ""
     },
     {
       "date": "2027-04-04",
@@ -6502,7 +6858,8 @@
       "aboutHe": "להקת Hot Jazz Band מבודפשט מחיה את הדיקסילנד המוקדם בווירטואוזיות הונגרית.",
       "titleHe": "הטירוף הצועני — בלקני — ג'אז חם 2026-2027",
       "image": "",
-      "id": "44e7bf1fa6c6"
+      "id": "44e7bf1fa6c6",
+      "status": ""
     },
     {
       "date": "2027-04-05",
@@ -6520,7 +6877,8 @@
       "aboutHe": "להקת Hot Jazz Band מבודפשט מחיה את הדיקסילנד המוקדם בווירטואוזיות הונגרית.",
       "titleHe": "הטירוף הצועני — בלקני — ג'אז חם 2026-2027",
       "image": "",
-      "id": "2d303d1b4880"
+      "id": "2d303d1b4880",
+      "status": ""
     },
     {
       "date": "2027-04-05",
@@ -6538,7 +6896,8 @@
       "aboutHe": "סדרת Crossroads של שלישיית גיא מינטוס מגיעה ללאונרד כהן.",
       "titleHe": "",
       "image": "",
-      "id": "26684c79ee98"
+      "id": "26684c79ee98",
+      "status": ""
     },
     {
       "date": "2027-04-06",
@@ -6556,7 +6915,8 @@
       "aboutHe": "להקת Hot Jazz Band מבודפשט מחיה את הדיקסילנד המוקדם בווירטואוזיות הונגרית.",
       "titleHe": "הטירוף הצועני — בלקני — ג'אז חם 2026-2027",
       "image": "",
-      "id": "00802c53c23f"
+      "id": "00802c53c23f",
+      "status": ""
     },
     {
       "date": "2027-04-07",
@@ -6574,7 +6934,8 @@
       "aboutHe": "להקת Hot Jazz Band מבודפשט מחיה את הדיקסילנד המוקדם בווירטואוזיות הונגרית.",
       "titleHe": "הטירוף הצועני — בלקני — ג'אז חם 2026-2027",
       "image": "",
-      "id": "6d18d5c66541"
+      "id": "6d18d5c66541",
+      "status": ""
     },
     {
       "date": "2027-04-08",
@@ -6592,7 +6953,8 @@
       "aboutHe": "להקת Hot Jazz Band מבודפשט מחיה את הדיקסילנד המוקדם בווירטואוזיות הונגרית.",
       "titleHe": "הטירוף הצועני — בלקני — ג'אז חם 2026-2027",
       "image": "",
-      "id": "35e90578c837"
+      "id": "35e90578c837",
+      "status": ""
     },
     {
       "date": "2027-04-09",
@@ -6610,7 +6972,8 @@
       "aboutHe": "להקת Hot Jazz Band מבודפשט מחיה את הדיקסילנד המוקדם בווירטואוזיות הונגרית.",
       "titleHe": "הטירוף הצועני — בלקני — ג'אז חם 2026-2027",
       "image": "",
-      "id": "e864ee214045"
+      "id": "e864ee214045",
+      "status": ""
     },
     {
       "date": "2027-04-10",
@@ -6628,7 +6991,8 @@
       "aboutHe": "להקת Hot Jazz Band מבודפשט מחיה את הדיקסילנד המוקדם בווירטואוזיות הונגרית.",
       "titleHe": "הטירוף הצועני — בלקני — ג'אז חם 2026-2027",
       "image": "",
-      "id": "4db29ba9aef5"
+      "id": "4db29ba9aef5",
+      "status": ""
     },
     {
       "date": "2027-04-13",
@@ -6646,7 +7010,8 @@
       "aboutHe": "פסנתרן הג'אז הצרפתי־אמריקאי פרנק אמסלם מופיע במרכז המוסיקה תל אביב־יפו.",
       "titleHe": "",
       "image": "",
-      "id": "35e75a73f5a9"
+      "id": "35e75a73f5a9",
+      "status": ""
     },
     {
       "date": "2027-05-19",
@@ -6664,7 +7029,8 @@
       "image": "",
       "titleHe": "",
       "aboutHe": "סדרת +Jazz של אלי דג׳יברי במועדון סלע מארחת את יוני רכטר במופע סולו.",
-      "id": "86bfeecb35d8"
+      "id": "86bfeecb35d8",
+      "status": ""
     },
     {
       "date": "2027-05-22",
@@ -6682,7 +7048,8 @@
       "aboutHe": "משפחת הרמלין מברלין משחזרת את סווינג תור הזהב של גלן מילר, בני גודמן ודיוק אלינגטון.",
       "titleHe": "הסווינג הלוהט של שנות ה-30' וה-40' — ג'אז חם 2026-2027",
       "image": "",
-      "id": "1bcf18d6db9b"
+      "id": "1bcf18d6db9b",
+      "status": ""
     },
     {
       "date": "2027-05-24",
@@ -6700,7 +7067,8 @@
       "aboutHe": "משפחת הרמלין מברלין משחזרת את סווינג תור הזהב של גלן מילר, בני גודמן ודיוק אלינגטון.",
       "titleHe": "הסווינג הלוהט של שנות ה-30' וה-40' — ג'אז חם 2026-2027",
       "image": "",
-      "id": "0e1113b5b6c1"
+      "id": "0e1113b5b6c1",
+      "status": ""
     },
     {
       "date": "2027-05-24",
@@ -6718,7 +7086,8 @@
       "aboutHe": "שלישיית גיא מינטוס מנגנת בלוז וסול בשבלול.",
       "titleHe": "",
       "image": "",
-      "id": "d83930ad8236"
+      "id": "d83930ad8236",
+      "status": ""
     },
     {
       "date": "2027-05-25",
@@ -6736,7 +7105,8 @@
       "aboutHe": "משפחת הרמלין מברלין משחזרת את סווינג תור הזהב של גלן מילר, בני גודמן ודיוק אלינגטון.",
       "titleHe": "הסווינג הלוהט של שנות ה-30' וה-40' — ג'אז חם 2026-2027",
       "image": "",
-      "id": "16d3ac0acd3b"
+      "id": "16d3ac0acd3b",
+      "status": ""
     },
     {
       "date": "2027-05-26",
@@ -6754,7 +7124,8 @@
       "aboutHe": "משפחת הרמלין מברלין משחזרת את סווינג תור הזהב של גלן מילר, בני גודמן ודיוק אלינגטון.",
       "titleHe": "הסווינג הלוהט של שנות ה-30' וה-40' — ג'אז חם 2026-2027",
       "image": "",
-      "id": "422fa699d973"
+      "id": "422fa699d973",
+      "status": ""
     },
     {
       "date": "2027-05-27",
@@ -6772,7 +7143,8 @@
       "aboutHe": "משפחת הרמלין מברלין משחזרת את סווינג תור הזהב של גלן מילר, בני גודמן ודיוק אלינגטון.",
       "titleHe": "הסווינג הלוהט של שנות ה-30' וה-40' — ג'אז חם 2026-2027",
       "image": "",
-      "id": "487ea2ad37f6"
+      "id": "487ea2ad37f6",
+      "status": ""
     },
     {
       "date": "2027-05-28",
@@ -6790,7 +7162,8 @@
       "aboutHe": "משפחת הרמלין מברלין משחזרת את סווינג תור הזהב של גלן מילר, בני גודמן ודיוק אלינגטון.",
       "titleHe": "הסווינג הלוהט של שנות ה-30' וה-40' — ג'אז חם 2026-2027",
       "image": "",
-      "id": "cc47792abe9b"
+      "id": "cc47792abe9b",
+      "status": ""
     },
     {
       "date": "2027-06-06",
@@ -6808,7 +7181,8 @@
       "aboutHe": "מסורת אנדלוסית בין פיוט לפלמנקו עם התזמורת האנדלוסית הישראלית.",
       "titleHe": "הד אנדלוסי",
       "image": "",
-      "id": "c0a6724f268b"
+      "id": "c0a6724f268b",
+      "status": ""
     },
     {
       "date": "2027-06-07",
@@ -6826,7 +7200,8 @@
       "aboutHe": "תוכנית \"הד אנדלוסי\" של התזמורת האנדלוסית ברעננה.",
       "titleHe": "הד אנדלוסי",
       "image": "",
-      "id": "1f913e7301a2"
+      "id": "1f913e7301a2",
+      "status": ""
     },
     {
       "date": "2027-06-12",
@@ -6844,7 +7219,8 @@
       "aboutHe": "מחווה קובנית לשירי בואנה ויסטה סושיאל קלאב.",
       "titleHe": "מחווה לבואנה ויסטה סושיאל קלאב — ג'אז חם 2026-2027",
       "image": "",
-      "id": "8e55577805ae"
+      "id": "8e55577805ae",
+      "status": ""
     },
     {
       "date": "2027-06-13",
@@ -6862,7 +7238,8 @@
       "aboutHe": "מחווה קובנית לשירי בואנה ויסטה סושיאל קלאב.",
       "titleHe": "מחווה לבואנה ויסטה סושיאל קלאב — ג'אז חם 2026-2027",
       "image": "",
-      "id": "1306ff9247a6"
+      "id": "1306ff9247a6",
+      "status": ""
     },
     {
       "date": "2027-06-14",
@@ -6880,7 +7257,8 @@
       "aboutHe": "מחווה קובנית לשירי בואנה ויסטה סושיאל קלאב.",
       "titleHe": "מחווה לבואנה ויסטה סושיאל קלאב — ג'אז חם 2026-2027",
       "image": "",
-      "id": "2ce69a1782f3"
+      "id": "2ce69a1782f3",
+      "status": ""
     },
     {
       "date": "2027-06-15",
@@ -6898,7 +7276,8 @@
       "aboutHe": "מחווה קובנית לשירי בואנה ויסטה סושיאל קלאב.",
       "titleHe": "מחווה לבואנה ויסטה סושיאל קלאב — ג'אז חם 2026-2027",
       "image": "",
-      "id": "1a2e0461e6b9"
+      "id": "1a2e0461e6b9",
+      "status": ""
     },
     {
       "date": "2027-06-16",
@@ -6916,7 +7295,8 @@
       "aboutHe": "מחווה קובנית לשירי בואנה ויסטה סושיאל קלאב.",
       "titleHe": "מחווה לבואנה ויסטה סושיאל קלאב — ג'אז חם 2026-2027",
       "image": "",
-      "id": "8a8bde4df928"
+      "id": "8a8bde4df928",
+      "status": ""
     },
     {
       "date": "2027-06-17",
@@ -6934,7 +7314,8 @@
       "aboutHe": "מחווה קובנית לשירי בואנה ויסטה סושיאל קלאב.",
       "titleHe": "מחווה לבואנה ויסטה סושיאל קלאב — ג'אז חם 2026-2027",
       "image": "",
-      "id": "cc789fded04b"
+      "id": "cc789fded04b",
+      "status": ""
     },
     {
       "date": "2027-06-18",
@@ -6952,7 +7333,8 @@
       "aboutHe": "מחווה קובנית לשירי בואנה ויסטה סושיאל קלאב.",
       "titleHe": "מחווה לבואנה ויסטה סושיאל קלאב — ג'אז חם 2026-2027",
       "image": "",
-      "id": "b8bc4233193f"
+      "id": "b8bc4233193f",
+      "status": ""
     },
     {
       "date": "2027-06-19",
@@ -6970,7 +7352,8 @@
       "aboutHe": "מחווה קובנית לשירי בואנה ויסטה סושיאל קלאב.",
       "titleHe": "מחווה לבואנה ויסטה סושיאל קלאב — ג'אז חם 2026-2027",
       "image": "",
-      "id": "a81b74e88606"
+      "id": "a81b74e88606",
+      "status": ""
     },
     {
       "date": "2027-07-10",
@@ -6988,7 +7371,8 @@
       "aboutHe": "הזמרת דון טיילר ווטסון במחווה לבילי הולידיי, שרה ווהן, אלה פיצג'רלד, נינה סימון ודיינה וושינגטון.",
       "titleHe": "הדיוות הגדולות של הג'אז — מופע סיום חגיגי — ג'אז חם 2026-2027",
       "image": "",
-      "id": "ddaa1d108bf5"
+      "id": "ddaa1d108bf5",
+      "status": ""
     },
     {
       "date": "2027-07-12",
@@ -7006,7 +7390,8 @@
       "aboutHe": "הזמרת דון טיילר ווטסון במחווה לבילי הולידיי, שרה ווהן, אלה פיצג'רלד, נינה סימון ודיינה וושינגטון.",
       "titleHe": "הדיוות הגדולות של הג'אז — מופע סיום חגיגי — ג'אז חם 2026-2027",
       "image": "",
-      "id": "e08e941e5fd2"
+      "id": "e08e941e5fd2",
+      "status": ""
     },
     {
       "date": "2027-07-13",
@@ -7024,7 +7409,8 @@
       "aboutHe": "הזמרת דון טיילר ווטסון במחווה לבילי הולידיי, שרה ווהן, אלה פיצג'רלד, נינה סימון ודיינה וושינגטון.",
       "titleHe": "הדיוות הגדולות של הג'אז — מופע סיום חגיגי — ג'אז חם 2026-2027",
       "image": "",
-      "id": "a85ec3bb317d"
+      "id": "a85ec3bb317d",
+      "status": ""
     },
     {
       "date": "2027-07-14",
@@ -7042,7 +7428,8 @@
       "aboutHe": "הזמרת דון טיילר ווטסון במחווה לבילי הולידיי, שרה ווהן, אלה פיצג'רלד, נינה סימון ודיינה וושינגטון.",
       "titleHe": "הדיוות הגדולות של הג'אז — מופע סיום חגיגי — ג'אז חם 2026-2027",
       "image": "",
-      "id": "8004a88bf433"
+      "id": "8004a88bf433",
+      "status": ""
     },
     {
       "date": "2027-07-15",
@@ -7060,7 +7447,8 @@
       "aboutHe": "הזמרת דון טיילר ווטסון במחווה לבילי הולידיי, שרה ווהן, אלה פיצג'רלד, נינה סימון ודיינה וושינגטון.",
       "titleHe": "הדיוות הגדולות של הג'אז — מופע סיום חגיגי — ג'אז חם 2026-2027",
       "image": "",
-      "id": "d956b7ff6f13"
+      "id": "d956b7ff6f13",
+      "status": ""
     },
     {
       "date": "2027-07-16",
@@ -7078,7 +7466,8 @@
       "aboutHe": "הזמרת דון טיילר ווטסון במחווה לבילי הולידיי, שרה ווהן, אלה פיצג'רלד, נינה סימון ודיינה וושינגטון.",
       "titleHe": "הדיוות הגדולות של הג'אז — מופע סיום חגיגי — ג'אז חם 2026-2027",
       "image": "",
-      "id": "070759a51dda"
+      "id": "070759a51dda",
+      "status": ""
     },
     {
       "date": "2027-07-17",
@@ -7096,7 +7485,8 @@
       "aboutHe": "הזמרת דון טיילר ווטסון במחווה לבילי הולידיי, שרה ווהן, אלה פיצג'רלד, נינה סימון ודיינה וושינגטון.",
       "titleHe": "הדיוות הגדולות של הג'אז — מופע סיום חגיגי — ג'אז חם 2026-2027",
       "image": "",
-      "id": "84677d8c370c"
+      "id": "84677d8c370c",
+      "status": ""
     }
   ],
   "musicians": [
