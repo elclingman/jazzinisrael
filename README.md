@@ -79,3 +79,8 @@ slide clearly matches, leave `image` empty. `noPoster` in `data/about.json` list
 `?lang=he` shows the Hebrew site. Hebrew text lives in `data/he.json`: `names` (short card title or musician -> Hebrew),
 `venues`, `cities`, `notes`, and `about` (English about line -> Hebrew). Anything missing shows in English.
 For a new show the scan can add `titleHe` (short name, only as the artist or venue spells it) and `aboutHe` to the event itself.
+
+## Tag form
+
+"Tag an artist or venue" (`tag.js`, dialog in `index.html`) emails the Instagram name to the curator through FormSubmit, subject
+`jazzinisrael tag: @name`. Nothing is added to the scan by itself: the scan has to read those emails. Keep its look in `styles.css`.

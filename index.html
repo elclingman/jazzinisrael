@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261229w">
+<link rel="stylesheet" href="styles.css?v=20261230a">
 </head>
 <body>
 <script>/* language: ?lang=he or ?lang=en, then the last choice, then English */
@@ -30,7 +30,8 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
   <div class="hero-copy">
     <h1 data-he="לוח הופעות&lt;br&gt;הג׳אז&lt;br&gt;של ישראל">Israel’s<br>live jazz<br>calendar</h1>
     <p class="lede" data-he="קיסות בתל אביב, פיוטים בירושלים, פסטיבלים במדבר.">Kissas in Tel Aviv, piyutim in Jerusalem, festivals in the desert.</p>
-    <p class="lang" role="group" aria-label="Language"><a href="?lang=en" lang="en" hreflang="en">English</a><a href="?lang=he" lang="he" hreflang="he">עברית</a></p>
+    <p class="lang" role="group" aria-label="Language"><a href="?lang=en" lang="en" hreflang="en">English</a><a href="?lang=he" lang="he" hreflang="he">עברית</a>
+      <button class="tag-open" type="button" data-tag data-he="תיוג אמן או מקום">Tag an artist or venue</button></p>
   </div>
 </section>
 <nav class="controls" id="shows" aria-label="Filters">
@@ -55,25 +56,21 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
 <footer>
   <a class="logo" href="#top" aria-label="Back to top">jazz<span>in</span>israel<span>.</span></a>
   <p data-he="הופעות ממקומות וממוזיקאים בכל הארץ. כדאי תמיד לבדוק את הפוסט או את קישור הכרטיסים לפני שיוצאים.">Shows from venues and musicians across Israel. Always check the post or ticket link before heading out.</p>
+  <p><button class="tag-link" type="button" data-tag data-he="חסר לכם מישהו? תייגו אותו.">Missing someone? Tag them.</button></p>
 </footer>
-<script src="app.js?v=20261229w"></script>
+<dialog class="tag" id="tagDialog" aria-labelledby="tagTitle">
+  <button class="tag-close" type="button" aria-label="Close" data-he-label="סגירה"></button>
+  <h2 id="tagTitle" data-he="מי חסר לנו?">Who are we missing?</h2>
+  <p data-he="תייגו מוזיקאי, הרכב או מקום באינסטגרם, ונחפש את ההופעות שלהם.">Tag a musician, band or venue on Instagram and we’ll look for their shows.</p>
+  <form id="tagForm" novalidate>
+    <label class="tag-field"><span aria-hidden="true">@</span><input id="tagHandle" name="handle" placeholder="name" aria-label="Instagram name" data-he-label="שם באינסטגרם" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="120"></label>
+    <input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="tag-honey">
+    <button class="tag-send" type="submit" data-he="שליחה">Send</button>
+  </form>
+  <p class="tag-msg" id="tagMsg" role="status"></p>
+</dialog>
+<script src="app.js?v=20261230a"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
-<div id="tagChat" style="position:fixed;top:14px;right:14px;z-index:999;font-family:inherit">
-<button id="tagBtn" aria-label="Tag an artist or venue" style="background:#111827;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25)">+ Tag @</button>
-<form id="tagForm" hidden style="margin-top:8px;background:#fff;color:#111;border-radius:16px;padding:14px;width:260px;box-shadow:0 8px 30px rgba(0,0,0,.25)">
-<p style="margin:0 0 8px;font-weight:700">Missing someone?</p>
-<p style="margin:0 0 10px;font-size:14px">Tag an artist or venue Instagram and we'll add them to the scan.</p>
-<input id="tagHandle" required placeholder="@handle" style="width:100%;box-sizing:border-box;padding:10px;border:1px solid #ccc;border-radius:10px;margin-bottom:8px">
-<button style="width:100%;background:#111827;color:#fff;border:0;border-radius:10px;padding:10px;font-weight:700;cursor:pointer">Add to scan</button>
-<p id="tagMsg" style="margin:8px 0 0;font-size:13px"></p>
-</form></div>
-<script>
-const b=document.getElementById('tagBtn'),f=document.getElementById('tagForm');
-b.onclick=()=>f.hidden=!f.hidden;
-f.onsubmit=async e=>{e.preventDefault();const h=document.getElementById('tagHandle').value.trim(),m=document.getElementById('tagMsg');m.textContent='Sending…';
-try{const r=await fetch('https://formsubmit.co/ajax/elclingman@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'jazzinisrael tag',handle:h})});
-m.textContent=r.ok?'Added to the scan. Thanks!':'Could not send — try again.';if(r.ok)f.reset();}
-catch{m.textContent='Could not send — try again.'}};
-</script>
+<script src="tag.js?v=20261230a"></script>
 </body>
 </html>

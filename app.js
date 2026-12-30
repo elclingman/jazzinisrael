@@ -94,7 +94,7 @@ function shortTitle(e){
 }
 const priceHe=p=>p.replace(/^free/i,'חינם').replace(/^from\s*/i,'החל מ-').replace(/^on sale soon$/i,'בקרוב במכירה').replace(/^sold out$/i,'אזלו הכרטיסים').replace(/\bNIS\b/,'₪').replace('door','בכניסה').replace('with drink','עם משקה').replace('Digitell','דיגיתל').replace(/₪\s*([\d–-]+)/,'$1 ₪').replace(/^~/,'בערך ');
 function card(e){
-  const m=musByName()[e.musician],en=shortTitle(e),name=HE&&e.titleHe||nm(en);
+  const m=musByName()[e.musician],en=shortTitle(e),name=HE?HEB.names[en]||e.titleHe||en:en;
   const cc=cityClass(e.city);
   const go=[e.ticketUrl?`<a class="btn"${tab(e.ticketUrl)} rel="noopener" href="${link(e.ticketUrl)}">${T('Tickets &amp; details','כרטיסים ופרטים')}</a>`:'',
     e.postUrl&&e.postUrl!==e.ticketUrl?`<a class="btn"${tab(e.postUrl)} rel="noopener" href="${link(e.postUrl)}">${/instagram\.com/.test(e.postUrl)?T('See the post on Instagram','לפוסט באינסטגרם'):T('Event page','לעמוד האירוע')}</a>`:''].join('');
