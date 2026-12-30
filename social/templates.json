@@ -1,0 +1,56 @@
+{
+  "colors": {
+    "navy": "#161a25", "paper": "#faf1e0", "gold": "#d98a2b", "teal": "#2a5357", "coral": "#e2644d",
+    "accent": "#ecb244", "soft": "#6a6356"
+  },
+  "ground": {
+    "jerusalem": {"bg": "gold", "ink": "navy"},
+    "tel-aviv": {"bg": "teal", "ink": "paper"},
+    "festival": {"bg": "coral", "ink": "navy"},
+    "rest": {"bg": "coral", "ink": "navy"}
+  },
+  "sizes": {
+    "4x5": {"w": 1080, "h": 1350, "mx": 64, "my": 64},
+    "1x1": {"w": 1080, "h": 1080, "mx": 144, "my": 72}
+  },
+  "wordmark": {"font": "newsreader-700", "size": 34, "tracking": -0.025},
+  "venue_line": {"font": "dmsans-italic", "size": 38, "min": 30, "tracking": 0},
+  "image": {"gap_below": 48, "min_width": 600, "max_upscale": 1.6},
+
+  "artist": {
+    "date": {"font": "josefin-600", "size": 40, "tracking": -0.02},
+    "title_with_image": {"font": "josefin-600", "sizes": [88, 80, 72, 64, 56, 48], "lines": 2, "leading": 1.04, "tracking": -0.02},
+    "title_alone": {"font": "josefin-600", "sizes": [168, 152, 136, 120, 108, 96, 84, 72], "lines": 4, "leading": 1.0, "tracking": -0.03},
+    "gap_date_title": 30, "gap_title_venue": 34
+  },
+  "venue": {
+    "name": {"font": "newsreader-500", "sizes": [176, 160, 144, 128, 112, 96, 80], "lines": 2, "leading": 0.95, "tracking": -0.035},
+    "row": {"height": 100, "rule": 3, "date_width": 172, "font": "josefin-600", "size": 40, "min": 32, "tracking": -0.02},
+    "rows": 3
+  },
+  "list": {
+    "headline": {"font": "newsreader-500", "sizes": [168, 152, 136, 120, 104], "lines": 1, "leading": 0.95, "tracking": -0.035},
+    "date": {"font": "newsreader-500", "size": 46, "tracking": -0.015},
+    "card": {"height": {"4x5": 148, "1x1": 132}, "gap": 14, "radius": 28, "pad": 30, "time_width": 142},
+    "time": {"font": "josefin-600", "size": 42, "tracking": -0.02},
+    "day": {"font": "josefin-600", "size": 30, "tracking": -0.01},
+    "title": {"font": "josefin-600", "size": 44, "min": 34, "tracking": -0.02},
+    "place": {"font": "dmsans-italic", "size": 31, "min": 26, "tracking": 0},
+    "rows": {"4x5": 5, "1x1": 4}
+  },
+  "sacred": {
+    "hebrew": {"font": "frank-500", "sizes": [176, 156, 136, 120, 104, 88, 76], "lines": 3, "leading": 1.0, "tracking": -0.015},
+    "hebrew_with_image": {"font": "frank-500", "sizes": [96, 88, 80, 72, 64, 56], "lines": 2, "leading": 1.02, "tracking": -0.01},
+    "english": {"font": "newsreader-500", "sizes": [64, 58, 52, 46, 40], "lines": 2, "leading": 1.08, "tracking": -0.02},
+    "band": 24
+  },
+  "listen": {
+    "headline": {"font": "newsreader-500", "sizes": [152, 136, 120, 104], "lines": 1, "leading": 0.95, "tracking": -0.035},
+    "name_alone": {"font": "josefin-600", "sizes": [168, 152, 136, 120, 104, 92, 80, 68], "lines": 3, "leading": 1.0, "tracking": -0.03}
+  },
+  "tag": {
+    "at": {"font": "newsreader-500", "size": 560},
+    "line": {"font": "newsreader-500", "sizes": [152, 140, 128, 116, 104], "lines": 2, "leading": 0.98, "tracking": -0.035},
+    "handle": {"font": "josefin-600", "size": 48, "tracking": -0.02}
+  }
+}

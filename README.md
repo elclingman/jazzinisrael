@@ -84,3 +84,7 @@ For a new show the scan can add `titleHe` (short name, only as the artist or ven
 
 The form is saved on the branch `add-form` (`tag.js`, the dialog in `index.html`, styles at the end of `styles.css`). It comes back
 once a Cloudflare address can receive the names; in `tag.js`, replace the FormSubmit address with that one.
+
+## Design and social posts
+
+`STYLE.md` is the style guide. Instagram posts are drawn by `social/make_post.py` (sizes and colors in `social/templates.json`).
