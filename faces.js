@@ -1,10 +1,11 @@
 // Header photos. Each entry: the act as written in events.json, the part of its picture with no lettering
-// on it [left, top, width, height] as fractions, and the point to keep in view inside that part.
+// on it [left, top, width, height] as fractions, the point to keep in view inside that part,
+// and the photographer's name when the picture carries one (English, Hebrew).
 const FACES=[
   ['Maya Belsitzman & Matan Ephrat',[0,.27,1,.73],[.5,.35]],
   ['Itay Dalumi',[0,.33,1,.67],[.5,.4]],
   ['Rimon Jam with Anat Cohen',[0,0,.79,1],[.55,.3]],
-  ['Itzhak Ventura',[.12,.03,.72,.94],[.5,.4]],
+  ['Itzhak Ventura',[.12,.03,.72,.94],[.5,.4],'Or Saadi','אור סעדי'],
   ['Yemen Blues',[0,.3,1,.7],[.5,.5]],
   ['Benito Gonzalez & Noam David Trio',[0,.25,1,.75],[.5,.4]],
   ['Ariel Lazarus Ensemble',[0,0,1,1],[.55,.7]],
@@ -38,9 +39,9 @@ async function go(){
     if(!await load(f)){list.splice(n,1);if(n<=at)at--;continue} // a picture that no longer loads is skipped
     at=n;f.el.offsetWidth;
     list.forEach(o=>o.el?.classList.toggle('on',o===f));
-    hero.dataset.c=cityClass(f.e.city);
+    hero.dataset.c=['rest','jerusalem','tel-aviv'][n%3]; // the three city colors take turns
     const en=f.name,d=new Date(f.e.date+'T12:00:00').toLocaleDateString(L,{weekday:'short',day:'numeric',month:'short'}),v=venueName(f.e);
-    show.innerHTML=`<b dir="auto">${esc(nm(en))}</b> <span>${esc([d,v?vn(v):ct(f.e.city)].filter(Boolean).join(', '))}</span>`;
+    show.innerHTML=`<b dir="auto">${esc(nm(en))}</b> <span>${esc([d,v?vn(v):ct(f.e.city)].filter(Boolean).join(', ')+(f.by?T('. Photo: ','. צילום: ')+f.by:''))}</span>`;
     show.onclick=()=>open(f.e);
     now.hidden=false;
     if(list.length>1)load(list[(at+1)%list.length]);
@@ -61,9 +62,9 @@ setStill(still);
 new ResizeObserver(()=>list.forEach(f=>f.el&&fit(f))).observe(box);
 document.addEventListener('visibilitychange',()=>{clearTimeout(timer);if(!document.hidden&&!still&&at>=0)timer=setTimeout(go,3000)});
 document.addEventListener('shows',()=>{
-  for(const [m,part,keep] of FACES){
+  for(const [m,part,keep,by,byHe] of FACES){
     const e=DATA.events.find(e=>e.date>=today()&&e.musician===m&&/^https:/.test(e.image||''));
-    if(e)list.push({e,part,keep,name:actName(e)});
+    if(e)list.push({e,part,keep,by:HE?byHe:by,name:actName(e)});
   }
   const p=new URLSearchParams(location.search).get('face');
   at=(p!==null?+p:Math.floor(Math.random()*list.length))-1; // a different one first on each visit
