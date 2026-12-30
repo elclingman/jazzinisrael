@@ -6,6 +6,14 @@ const say=(text,bad)=>{msg.textContent=text;msg.classList.toggle('bad',!!bad)};
 document.querySelectorAll('[data-tag]').forEach(b=>b.onclick=()=>{say('');box.showModal()});
 box.querySelector('.tag-close').onclick=()=>box.close();
 box.onclick=e=>{if(e.target===box)box.close()}; // a tap outside closes it
+const card=document.getElementById('tagCard');let sel='';
+input.oninput=()=>{const h=input.value.trim().replace(/^@/,'');sel='';card.style.opacity=.55;
+ if(h.length<2){card.hidden=true;return}
+ const img=document.getElementById('tagAvatar');
+ img.onload=()=>{document.getElementById('tagName').textContent='@'+h;card.hidden=false};
+ img.onerror=()=>card.hidden=true;
+ img.src='https://unavatar.io/instagram/'+encodeURIComponent(h)};
+card.onclick=()=>{sel=input.value.trim().replace(/^@/,'');card.style.opacity=1};
 form.onsubmit=async e=>{
   e.preventDefault();
   // accepts a name, @name or a pasted Instagram link

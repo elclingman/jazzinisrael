@@ -64,6 +64,7 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
   <p data-he="כתבו את השם שלהם באינסטגרם, ונחפש את ההופעות.">Give us their Instagram name and we’ll look for their shows.</p>
   <form id="tagForm" novalidate>
     <label class="tag-field"><span aria-hidden="true">@</span><input id="tagHandle" name="handle" placeholder="name" aria-label="Instagram name" data-he-label="שם באינסטגרם" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="120"></label>
+    <div id="tagCard" hidden style="display:flex;gap:10px;align-items:center;border:2px solid currentColor;border-radius:12px;padding:8px;margin:8px 0;cursor:pointer"><img id="tagAvatar" width="44" height="44" style="border-radius:50%"><b id="tagName"></b><span>✓</span></div>
     <input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="tag-honey">
     <button class="tag-send" type="submit" data-he="שליחה">Send</button>
   </form>
@@ -71,6 +72,6 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
 </dialog>
 <script src="app.js?v=20261230c"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
-<script src="tag.js?v=20261230c"></script>
+<script src="tag.js?v=20261230d"></script>
 </body>
 </html>
