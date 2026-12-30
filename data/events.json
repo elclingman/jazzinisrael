@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T05:58:12.076Z",
+  "updatedAt": "2026-12-30T12:14:52.740Z",
   "events": [
     {
       "date": "2026-12-30",
@@ -333,7 +333,7 @@
       "venue": "Amama",
       "city": "Tel Aviv",
       "category": "jazz",
-      "price": "",
+      "price": "₪150",
       "postUrl": "https://www.instagram.com/p/DhXTGIGmiJU/",
       "ticketUrl": null,
       "notes": "Aviv Cohen drums, Yonatan Albalak guitar, Yonatan Levy bass; 18+",
@@ -595,6 +595,24 @@
       "ticketUrl": "https://www.instagram.com/fermata.jaffa/",
       "image": "",
       "id": "a33f072b4598"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:00",
+      "title": "From Poland with Love — Jazz on the Edge closing",
+      "venue": "Rehem Club",
+      "city": "Mitzpe Ramon",
+      "category": "jazz",
+      "price": "₪100 / ₪50 (age 12 and under)",
+      "postUrl": null,
+      "ticketUrl": "https://concertsinisrael.com/tag/jazz-on-the-edge/",
+      "notes": "",
+      "musician": "Adam Zagórski & Kuba Skowroński",
+      "about": "Polish jazz duo Adam Zagórski and Kuba Skowroński play From Poland with Love on the closing night of the Bach edition of Jazz on the Edge in Mitzpe Ramon.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "הצמד הפולני אדם זגורסקי וקובה סקובורונסקי בהופעת הסיום של פסטיבל Jazz on the Edge במצפה רמון.",
+      "id": "1d0397c6ca71"
     },
     {
       "date": "2027-01-02",
@@ -1030,6 +1048,24 @@
     },
     {
       "date": "2027-01-05",
+      "time": "20:00",
+      "title": "Meir Banai tribute — National Library Winter Festival",
+      "venue": "National Library of Israel, David Geffen Auditorium",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪199",
+      "postUrl": null,
+      "ticketUrl": "https://www.nli.org.il/he/visit/events/concerts/meir-banai-tribute",
+      "notes": "",
+      "musician": "Alon Eder, Arkadi Duchin, Yogev Glusman, Maayan Linik, Noam Banai, Rona Kenan, Shuli Rand",
+      "about": "Ten years after Meir Banai died, leading Israeli singers revisit his songs — rock, prayer and piyut — in a special Winter Festival production at the National Library.",
+      "image": "",
+      "titleHe": "אצלךָ בעולם | מופע מחווה למאיר בנאי",
+      "aboutHe": "עשור למותו של מאיר בנאי: אלון עדר, ארקדי דוכין, יוגב גלוסמן, מעיין ליניק, נעם בנאי, רונה קינן ושולי רנד חוזרים לשיריו בספרייה הלאומית.",
+      "id": "98169d3efc1e"
+    },
+    {
+      "date": "2027-01-05",
       "time": "20:30",
       "title": "Andalusian Orchestra + Buskila",
       "venue": "Recanati Hall (Tel Aviv Museum)",
@@ -1099,6 +1135,24 @@
       "image": "https://shamayim.smarticket.co.il/uploads/thumbs/thmb6a8891e12f9fa086699445.jpg",
       "titleHe": "",
       "aboutHe": "זמרת הבלוז והנשמה Sugar Queen מצטרפת לחצוצרן Michael Varekamp ולסקסופוניסט Alexander Beets למסע מניו אורלינס לניו יורק."
+    },
+    {
+      "date": "2027-01-05",
+      "time": "21:30",
+      "title": "A Tribute to Meir Banai — How Much Love",
+      "venue": "Nocturno Live",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "",
+      "postUrl": "https://www.instagram.com/p/DhkVFddKIV3/",
+      "ticketUrl": "https://nocturno.co.il/live/?lang=en",
+      "notes": "",
+      "musician": "Meir Banai tribute",
+      "about": "An evening of live music and memory marking ten years without Meir Banai, with his beloved songs at Nocturno Live.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "ערב מחווה למאיר בנאי, עשר שנים למותו, עם השירים האהובים בנוקטורנו LIVE בירושלים.",
+      "id": "042259d7ba0c"
     },
     {
       "date": "2027-01-05",
@@ -1498,6 +1552,24 @@
     },
     {
       "date": "2027-01-08",
+      "time": "11:00",
+      "title": "Orchestras in the Hall: Rehovot Jazz Big Band",
+      "venue": "Beit Ha'am",
+      "city": "Rehovot",
+      "category": "jazz",
+      "price": "from ₪20",
+      "postUrl": null,
+      "ticketUrl": "https://sababa.events/en/category/concert/",
+      "notes": "Conducted by Guri Agmon, with singer Noa Blumer",
+      "musician": "Rehovot Jazz Big Band",
+      "about": "A Friday-morning big-band concert in Rehovot, conducted by Guri Agmon with singer Noa Blumer, in the Orchestras in the Hall series.",
+      "image": "",
+      "titleHe": "תזמורות בהיכל - תזמורת הג'אז ביג בנד רחובות",
+      "aboutHe": "קונצרט ביג בנד בבית העם רחובות, בניצוח גורי אגמון ועם הזמרת נועה בלומר.",
+      "id": "75820ff68c7c"
+    },
+    {
+      "date": "2027-01-08",
       "time": "13:30",
       "title": "Gali Mesika acoustic",
       "venue": "Amama",
@@ -1873,6 +1945,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b06f5c3a8b84862405090.jpg",
       "titleHe": "",
       "aboutHe": "Second Opinion הוא נונט ג׳אז־פיוז׳ן המנגן מוזיקה מקורית מונעת־גרוב."
+    },
+    {
+      "date": "2027-01-11",
+      "time": "21:00",
+      "title": "Tamir Friedrich — Lashon HaEsh (full band)",
+      "venue": "HaTeiva",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "",
+      "postUrl": "https://www.instagram.com/reel/DhkZuV1g8gH/",
+      "ticketUrl": "https://www.instagram.com/hateiva_musichall/",
+      "notes": "Bar open 20:00",
+      "musician": "Tamir Friedrich",
+      "about": "Composer, pianist and singer Tamir Friedrich brings his debut album Lashon HaEsh to HaTeiva with a full band.",
+      "image": "",
+      "titleHe": "תמיר פרידריך — לשון האש",
+      "aboutHe": "תמיר פרידריך מגיע לתיבה בהרכב מלא לנגן שירים מאלבום הבכורה שלו, לשון האש.",
+      "id": "807329887afd"
     },
     {
       "date": "2027-01-11",
@@ -2938,6 +3028,24 @@
     },
     {
       "date": "2027-01-21",
+      "time": "20:00",
+      "title": "Oy Vey, Jewish Jazz",
+      "venue": "International Convention Center",
+      "city": "Ashkelon",
+      "category": "sacred",
+      "price": "₪116–146",
+      "postUrl": null,
+      "ticketUrl": "https://18.kassa.co.il/announce/buy/215620",
+      "notes": "",
+      "musician": "Bril Brothers",
+      "about": "Jewish music in jazz dress — songs in Hebrew, Yiddish, English and Russian, nigunim and klezmer led by the Bril brothers.",
+      "image": "https://katalog.co.il/show/image/360/87897.jpg?v=7",
+      "titleHe": "אוי וואי, ג’אז יהודי",
+      "aboutHe": "מוזיקה יהודית בלבוש ג׳אז — שירים בעברית, יידיש, אנגלית ורוסית, ניגונים וכליזמר, בהובלת האחים בריל.",
+      "id": "76022afd4984"
+    },
+    {
+      "date": "2027-01-21",
       "time": "20:30",
       "title": "Meitarai duo (cello/guitar/vocals)",
       "venue": "Amama",
@@ -3514,6 +3622,24 @@
     },
     {
       "date": "2027-01-28",
+      "time": "20:00",
+      "title": "All the Colors of Jazz — Bril Brothers & The Vocal Circle",
+      "venue": "Arik Einstein Auditorium",
+      "city": "Netanya",
+      "category": "jazz",
+      "price": "₪106–146",
+      "postUrl": null,
+      "ticketUrl": "https://64.kassa.co.il/announce/88327",
+      "notes": "",
+      "musician": "Bril Brothers & The Vocal Circle",
+      "about": "The Bril Brothers jazz quintet meets the a-cappella quartet The Vocal Circle for varied, much-loved jazz with strong improvisation.",
+      "image": "https://katalog.co.il/show/image/360/88327.jpg?v=8",
+      "titleHe": "כל צבעי הג’אז",
+      "aboutHe": "חמישיית האחים בריל נפגשת עם רביעיית הא־קפלה The Vocal Circle לערב ג׳אז מגוון עם הרבה אלתור.",
+      "id": "fb14208aad00"
+    },
+    {
+      "date": "2027-01-28",
       "time": "20:30",
       "title": "Yehuda Eder + Andy Watts (Dylan to Tamuz)",
       "venue": "Shablul",
@@ -3529,6 +3655,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb69d8299270c92248256859.jpg",
       "titleHe": "יהודה עדר ואנדי ווטס (מדילן ועד תמוז)",
       "aboutHe": "יהודה עדר בהופעת ג׳אז חיה."
+    },
+    {
+      "date": "2027-01-28",
+      "time": "20:30",
+      "title": "Kabbalat Shabbat Celebration for Tu B'Shevat",
+      "venue": "Beit Avi Chai",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪60",
+      "postUrl": null,
+      "ticketUrl": "https://livejlm.com/en/events/קבלת-שבת-לכבוד-טו-בשבט-חמישי-בערב-לקראת-שבת-dpgsnk",
+      "notes": "",
+      "musician": "Yagel Harush Ensemble, Rona Kenan, Aviv Bachar",
+      "about": "A musical Kabbalat Shabbat for Tu B'Shevat mixing traditional piyutim, Israeli songs and conversation.",
+      "image": "",
+      "titleHe": "קבלת שבת לכבוד טו בשבט — חמישי בערב לקראת שבת",
+      "aboutHe": "קבלת שבת מוזיקלית לכבוד ט\"ו בשבט, עם פיוטים מסורתיים, שירים ישראליים ושיחה.",
+      "id": "cf7b9c5e43df"
     },
     {
       "date": "2027-01-28",
@@ -3910,6 +4054,24 @@
     },
     {
       "date": "2027-02-02",
+      "time": "21:30",
+      "title": "Jerusalem Piyut Ensemble hosts Shay Ben Tzur",
+      "venue": "Yellow Submarine",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://yellowsubmarine.org.il/en/event/piyut-2/",
+      "notes": "Doors 20:30",
+      "musician": "Jerusalem Piyut Ensemble / Shay Ben Tzur",
+      "about": "Ecstatic devotional music from India to North Africa, meeting Shay Ben Tzur's Sufi-rooted language with the Jerusalem Piyut Ensemble.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "ערב מוזיקה דבקית אקסטטית מהודו לצפון אפריקה, מפגש בין שי בן צור לאנסמבל הפיוט הירושלמי.",
+      "id": "c503133cc59a"
+    },
+    {
+      "date": "2027-02-02",
       "time": null,
       "title": "Malli Yekutiel album launch",
       "venue": "venue TBC in bio [verify]",
@@ -4180,6 +4342,24 @@
     },
     {
       "date": "2027-02-05",
+      "time": "20:30",
+      "title": "Michael Greilsammer Trio",
+      "venue": "Confederation House",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.photour.co.il/index2.php?id=2856&lang=HEB",
+      "notes": "",
+      "musician": "Michael Greilsammer Trio",
+      "about": "Violinist-singer Michael Greilsammer in an intimate trio, from jazz and improvisation in the spirit of Stéphane Grappelli to his own songs.",
+      "image": "",
+      "titleHe": "הכינור של מיכאל גריילסאמר",
+      "aboutHe": "מופע טריו אינטימי של מיכאל גריילסאמר, מג׳אז ואלתור ברוח סטפן גרפלי ועד שיריו המקוריים.",
+      "id": "ffcf015eb18c"
+    },
+    {
+      "date": "2027-02-05",
       "time": "21:00",
       "title": "Barrelhouse Jazzband feat. Caroline Mhlanga — Celebrating 1920s New Orleans",
       "musician": "Barrelhouse Jazzband",
@@ -4432,6 +4612,24 @@
     },
     {
       "date": "2027-02-08",
+      "time": "20:30",
+      "title": "Nadav HaBar & Samuel Yirga: Ethiopian Sketches",
+      "venue": "Confederation House",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "₪80",
+      "postUrl": null,
+      "ticketUrl": "https://livejlm.com/en/events/נדב-הבר-וסמואל-יירגה-ethiopian-sketches-rbme11",
+      "notes": "",
+      "musician": "Nadav HaBar & Samuel Yirga",
+      "about": "Ethiopian sketches from Nadav HaBar with Ethiopian pianist Samuel Yirga at Confederation House.",
+      "image": "",
+      "titleHe": "נדב הבר וסמואל יירגה — Ethiopian Sketches",
+      "aboutHe": "סקיצות אתיופיות עם נדב הבר והפסנתרן סמואל יירגה בבית הקונפדרציה.",
+      "id": "6a7e4391e2c5"
+    },
+    {
+      "date": "2027-02-08",
       "time": "",
       "title": "Tatran",
       "musician": "Tatran",
@@ -4501,6 +4699,24 @@
       "aboutHe": "הערב השבועי של שי נצר בפרמטה ביפו: הופעות בוטיק, חומרים מקוריים ומוזיקה חיה בחלל אינטימי.",
       "notes": "Recurring weekly Wednesday; lineup in Fermata weekly schedule post",
       "id": "bdfb115824fc"
+    },
+    {
+      "date": "2027-02-10",
+      "time": "20:00",
+      "title": "All the Colors of Jazz — Bril Brothers & The Vocal Circle",
+      "venue": "Matnas Diona",
+      "city": "Ashdod",
+      "category": "jazz",
+      "price": "₪106–146",
+      "postUrl": null,
+      "ticketUrl": "https://64.kassa.co.il/announce/88327",
+      "notes": "",
+      "musician": "Bril Brothers & The Vocal Circle",
+      "about": "The Bril Brothers jazz quintet meets the a-cappella quartet The Vocal Circle for varied, much-loved jazz with strong improvisation.",
+      "image": "https://katalog.co.il/show/image/360/88327.jpg?v=8",
+      "titleHe": "כל צבעי הג’אז",
+      "aboutHe": "חמישיית האחים בריל נפגשת עם רביעיית הא־קפלה The Vocal Circle לערב ג׳אז מגוון עם הרבה אלתור.",
+      "id": "b12eb38d5c97"
     },
     {
       "date": "2027-02-10",
@@ -5008,6 +5224,24 @@
     },
     {
       "date": "2027-02-18",
+      "time": "20:00",
+      "title": "Bass & Jazz: Lev Elgardt with Debora Bensouli & Eden Holan",
+      "venue": "Rehovot Municipal Conservatory, Jazz Hall",
+      "city": "Rehovot",
+      "category": "jazz",
+      "price": "₪95",
+      "postUrl": null,
+      "ticketUrl": "https://www.maariv.co.il/shows/87214",
+      "notes": "",
+      "musician": "Lev Elgardt, Debora Bensouli & Eden Holan",
+      "about": "Bass profundo Lev Elgardt joins jazz singers Debora Bensouli and Eden Holan with a four-piece jazz band in Rehovot's World of Jazz series.",
+      "image": "",
+      "titleHe": "בס וג'אז - לב אלגרדט עם דבורה בנאסולי ועדן הולן - סדרת עולם הג'אז ברחובות",
+      "aboutHe": "לב אלגרדט עם דבורה בנאסולי ועדן הולן ולהקת ג׳אז, בסדרת עולם הג׳אז ברחובות.",
+      "id": "2b0ec926f49b"
+    },
+    {
+      "date": "2027-02-18",
       "time": "20:30",
       "title": "Ariel Lazarus Ensemble 50th (Ladino, Mediterranean jazz), guest Shir Yifrah",
       "venue": "Shablul",
@@ -5239,6 +5473,24 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b2801d298224676338891.png",
       "titleHe": "מחווה לשנות השישים",
       "aboutHe": "מחווה למוזיקה של שנות השישים."
+    },
+    {
+      "date": "2027-02-19",
+      "time": "20:30",
+      "title": "Duo MAO hosts Elad Levy",
+      "venue": "Confederation House",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.photour.co.il/index2.php?id=2863&lang=HEB",
+      "notes": "",
+      "musician": "Duo MAO & Elad Levy",
+      "about": "Piano-and-percussion duo MAO celebrate their second EP with violinist Elad Levy, in a meeting of world music and traditional Jerusalem Jewish influences.",
+      "image": "",
+      "titleHe": "דואו MAO מארח את הכנר אלעד לוי",
+      "aboutHe": "דואו MAO חוגג EP שני עם הכנר אלעד לוי, במפגש בין מוזיקת עולם למסורת יהודית ירושלמית.",
+      "id": "083161c20071"
     },
     {
       "date": "2027-02-19",
@@ -5619,6 +5871,24 @@
       "aboutHe": "ג'אם סשן שבועי בימי חמישי של ניגוני ברסלב ומנגינות חסידיות המנוגנים כג'אז."
     },
     {
+      "date": "2027-02-25",
+      "time": "20:30",
+      "title": "Kabbalat Shabbat — Thursday series",
+      "venue": "Beit Avi Chai",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://livejlm.com/en/events/קבלת-שבת-לכבוד-טו-בשבט-חמישי-בערב-לקראת-שבת-dpgsnk",
+      "notes": "Weekly Thursday series; lineup to be announced",
+      "musician": "Beit Avi Chai Kabbalat Shabbat series",
+      "about": "Beit Avi Chai's Thursday-evening musical Kabbalat Shabbat series, with piyutim, Israeli songs and conversation.",
+      "image": "",
+      "titleHe": "חמישי בערב לקראת שבת",
+      "aboutHe": "סדרת קבלת השבת המוזיקלית של בית אבי חי בימי חמישי בערב, עם פיוטים ושירים ישראליים.",
+      "id": "fd5ec472a3db"
+    },
+    {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
       "city": "Tel Aviv",
       "category": "jazz",
@@ -5779,6 +6049,24 @@
       "titleHe": "",
       "image": "",
       "id": "22357eac43e7"
+    },
+    {
+      "date": "2027-03-04",
+      "time": "20:30",
+      "title": "David Michaeli Quintet — Between Hope and Despair",
+      "venue": "Confederation House",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "₪80",
+      "postUrl": null,
+      "ticketUrl": "https://livejlm.com/en/events/דויד-מיכאלי-בין-תקווה-לייאוש-6809sl",
+      "notes": "",
+      "musician": "David Michaeli Quintet",
+      "about": "Double bassist David Michaeli (SHALOSH) premieres his new album, moving between jazz, African and Middle Eastern music.",
+      "image": "",
+      "titleHe": "דויד מיכאלי — בין תקווה לייאוש",
+      "aboutHe": "הקונטרבסיסט דויד מיכאלי בהשקת אלבום חדש, בין ג׳אז למוזיקה אפריקאית ומזרח־תיכונית.",
+      "id": "b1c18482efb8"
     },
     {
       "date": "2027-03-05",
@@ -6070,6 +6358,24 @@
     },
     {
       "date": "2027-03-18",
+      "time": "20:00",
+      "title": "Hagai Bilitzky Quartet",
+      "venue": "BYU Jerusalem Center",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/organizer/brigham-young-university",
+      "notes": "",
+      "musician": "Hagai Bilitzky Quartet",
+      "about": "Double bassist Hagai Bilitzky leads a quartet with Amit Friedman, Asa Cook and Elamar Kadosh in jazz, fusion and groove.",
+      "image": "",
+      "titleHe": "רביעיית חגי ביליצקי",
+      "aboutHe": "הקונטרבסיסט חגי ביליצקי מוביל רביעייה עם עמית פרידמן, אסא קוק ואלמר קדוש בג׳אז, פיוז׳ן וגרוב.",
+      "id": "46d89b783ec0"
+    },
+    {
+      "date": "2027-03-18",
       "time": "20:30",
       "title": "Israeli Andalusian Orchestra — Simchat Olam",
       "musician": "Israeli Andalusian Orchestra",
@@ -6085,6 +6391,24 @@
       "titleHe": "שמחת עולם",
       "image": "",
       "id": "dcc8f00e0c83"
+    },
+    {
+      "date": "2027-03-24",
+      "time": "21:00",
+      "title": "Jazz+ with Eli Degibri hosting Sharon Mansour Trio",
+      "venue": "Heichal HaTarbut, Sela Club",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.bandsintown.com/c/tel-aviv-israel/all-dates/genre/jazz",
+      "notes": "",
+      "musician": "Eli Degibri / Sharon Mansour Trio",
+      "about": "Eli Degibri's Jazz+ series at Sela Club hosts the Sharon Mansour trio.",
+      "image": "",
+      "titleHe": "שלישיית שרון מנסור +JAZZ",
+      "aboutHe": "סדרת +Jazz של אלי דג׳יברי במועדון סלע מארחת את שלישיית שרון מנסור.",
+      "id": "22caefe964f8"
     },
     {
       "date": "2027-03-28",
@@ -6319,6 +6643,24 @@
       "titleHe": "",
       "image": "",
       "id": "35e75a73f5a9"
+    },
+    {
+      "date": "2027-05-19",
+      "time": "21:00",
+      "title": "Jazz+ with Eli Degibri hosting Yoni Rechter solo",
+      "venue": "Heichal HaTarbut, Sela Club",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.bandsintown.com/c/tel-aviv-israel/all-dates/genre/jazz",
+      "notes": "",
+      "musician": "Eli Degibri / Yoni Rechter",
+      "about": "Eli Degibri's Jazz+ series at Sela Club hosts Yoni Rechter in a solo performance.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "סדרת +Jazz של אלי דג׳יברי במועדון סלע מארחת את יוני רכטר במופע סולו.",
+      "id": "86bfeecb35d8"
     },
     {
       "date": "2027-05-22",
@@ -6761,6 +7103,12 @@
       "youtube": null
     },
     {
+      "name": "Adam Zagórski & Kuba Skowroński",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Adi Butbika third-album preview",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/7LLG6OApleAxujTNx0vQKL",
@@ -6788,6 +7136,12 @@
       "name": "Alma Zygier",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/2DGbPPUtdkUKGWz6eFkdNh",
+      "youtube": null
+    },
+    {
+      "name": "Alon Eder, Arkadi Duchin, Yogev Glusman, Maayan Linik, Noam Banai, Rona Kenan, Shuli Rand",
+      "category": "sacred",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -6953,6 +7307,12 @@
       "youtube": null
     },
     {
+      "name": "Beit Avi Chai Kabbalat Shabbat series",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Ben Levi & Lee Shai,",
       "category": "jazz",
       "spotify": null,
@@ -7003,6 +7363,18 @@
     {
       "name": "Breslev Jazz jam session",
       "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Bril Brothers",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Bril Brothers & The Vocal Circle",
+      "category": "jazz",
       "spotify": null,
       "youtube": null
     },
@@ -7073,6 +7445,12 @@
       "youtube": null
     },
     {
+      "name": "David Michaeli Quintet",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Dawn Tyler Watson",
       "category": "jazz",
       "spotify": null,
@@ -7115,6 +7493,12 @@
       "youtube": null
     },
     {
+      "name": "Duo MAO & Elad Levy",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Elad Gabai",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/1OxHb1EM1VoFhIX5y5JTp4",
@@ -7142,6 +7526,18 @@
       "name": "Eli Degibri",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/4cCIVFWGl8IyHt4twwD6Aw",
+      "youtube": null
+    },
+    {
+      "name": "Eli Degibri / Sharon Mansour Trio",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Eli Degibri / Yoni Rechter",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -7326,6 +7722,12 @@
     },
     {
       "name": "Hagai Bilitsky Quartet",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Hagai Bilitzky Quartet",
       "category": "jazz",
       "spotify": null,
       "youtube": null
@@ -7529,6 +7931,12 @@
       "youtube": "https://www.youtube.com/watch?v=DjNKbWNE1Y0"
     },
     {
+      "name": "Jerusalem Piyut Ensemble / Shay Ben Tzur",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Jerusalem Piyut Ensemble Baba Sali",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/2MtNOBa67b5UB8FHA6Guhl",
@@ -7613,6 +8021,12 @@
       "youtube": null
     },
     {
+      "name": "Lev Elgardt, Debora Bensouli & Eden Holan",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Lihi Am",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/1u6kzEObjhkSTRTRzSyiX3",
@@ -7685,9 +8099,21 @@
       "youtube": null
     },
     {
+      "name": "Meir Banai tribute",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Meitarai",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/0SMvdea31RR8aP5HNOoRzq",
+      "youtube": null
+    },
+    {
+      "name": "Michael Greilsammer Trio",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -7711,6 +8137,12 @@
     {
       "name": "Moshe Lahav",
       "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Nadav HaBar & Samuel Yirga",
+      "category": "jazz",
       "spotify": null,
       "youtube": null
     },
@@ -7871,6 +8303,12 @@
       "youtube": null
     },
     {
+      "name": "Rehovot Jazz Big Band",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Rimon Jam with Anat Cohen",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/64uVMGwRMxvNbymPIveiZH",
@@ -8027,6 +8465,12 @@
       "youtube": null
     },
     {
+      "name": "Tamir Friedrich",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Tarbut Yom B",
       "category": "jazz",
       "spotify": null,
@@ -8078,6 +8522,12 @@
       "name": "X.Eiot vinyl launch",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/31R2nxIYdh4TsiAo05Zlkl",
+      "youtube": null
+    },
+    {
+      "name": "Yagel Harush Ensemble, Rona Kenan, Aviv Bachar",
+      "category": "sacred",
+      "spotify": null,
       "youtube": null
     },
     {
