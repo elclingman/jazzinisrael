@@ -243,7 +243,7 @@ html:not([lang=he]) .lang a[lang=en],[lang=he] .lang a[lang=he]{color:var(--acce
 .tag-field:focus-within{outline:3px solid var(--red);outline-offset:2px}
 .tag-field input{flex:1;min-width:0;height:46px;padding:0;border:0;outline:0;background:none;color:inherit;font:inherit}
 .tag-field input::placeholder{color:#6a6356}
-.tag-honey{position:absolute;left:-9999px}
+.tag-honey{position:absolute;inset-block-start:0;inset-inline-start:0;width:1px;height:1px;padding:0;border:0;opacity:0;pointer-events:none;clip-path:inset(50%)}
 .tag-send{flex:none;min-height:50px;padding:0 20px;border:2px solid var(--navy);border-radius:10px;background:var(--navy);color:var(--paper);font:500 17px/1 var(--sans);cursor:pointer}
 .tag-send:disabled{opacity:.6}
 .tag .tag-msg{min-height:24px;font-size:16px}.tag .bad{color:#b02a1c}
