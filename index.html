@@ -20,7 +20,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261230f">
+<link rel="stylesheet" href="styles.css?v=20261230g">
 </head>
 <body>
 <script>/* language: ?lang=he or ?lang=en, then the last choice, then English */
@@ -63,18 +63,25 @@ if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rt
   <p class="credit"><span data-he="אוצר:">curated by</span> <a href="https://www.instagram.com/elclingman/" id="ig" rel="noopener" aria-label="@elclingman on Instagram">@elclingman</a></p>
 </footer>
 <dialog class="tag" id="tagDialog" aria-labelledby="tagTitle">
-  <button class="tag-close" type="button" aria-label="Close" data-he-label="סגירה"></button>
+  <button class="tag-close" type="button" data-close aria-label="Close" data-he-label="סגירה"></button>
   <h2 id="tagTitle" data-he="הוספת מקום או אמן">Add a venue or artist</h2>
-  <p data-he="כתבו את השם שלהם באינסטגרם, ונחפש את ההופעות.">Give us their Instagram name and we’ll look for their shows.</p>
+  <p id="tagIntro" data-he="כתבו את השם שלהם באינסטגרם ונמצא אותם.">Type their Instagram name and we’ll find them.</p>
   <form id="tagForm" novalidate>
-    <label class="tag-field"><span aria-hidden="true">@</span><input id="tagHandle" name="handle" placeholder="name" aria-label="Instagram name" data-he-label="שם באינסטגרם" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="120"></label>
+    <label class="tag-field"><span aria-hidden="true">@</span><input id="tagHandle" name="handle" placeholder="holybar" aria-label="Instagram name" data-he-label="שם באינסטגרם" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search" maxlength="120"></label>
     <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="tag-honey">
-    <button class="tag-send" type="submit" data-he="שליחה">Send</button>
+    <button class="tag-send" type="submit" data-he="חיפוש">Find</button>
   </form>
+  <div id="tagKnown" class="tag-known" hidden></div>
+  <div id="tagFound" class="tag-found" hidden></div>
   <p class="tag-msg" id="tagMsg" role="status"></p>
+  <div id="tagDone" class="tag-done" tabindex="-1" hidden>
+    <p><b data-he="תודה!">Thank you!</b> <span id="tagDoneText"></span></p>
+    <button type="button" class="tag-yes" id="tagAgain" data-he="להוסיף עוד">Add another</button>
+    <button type="button" class="tag-back" data-close data-he="חזרה ללוח">Back to the calendar</button>
+  </div>
 </dialog>
-<script src="app.js?v=20261230e"></script>
-<script src="tag.js?v=20261230e"></script>
+<script src="app.js?v=20261230g"></script>
+<script src="tag.js?v=20261230g"></script>
 <script>if(!touch)document.getElementById('ig').target='_blank'</script>
 </body>
 </html>
