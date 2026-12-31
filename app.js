@@ -27,7 +27,7 @@ function whenRange(key){
 function fmtDate(d){return new Date(d+'T12:00:00').toLocaleDateString(L,{weekday:'long',day:'numeric',month:'long'})}
 function listenBtn(m){
   if(!m)return'';
-  if(m.spotify)return`<a class="btn spotify"${tab(m.spotify)} rel="noopener" href="${link(m.spotify)}">Spotify</a>`;
+  if(m.spotify)return`<a class="btn spotify"${tab(m.spotify)} rel="noopener" href="${link(m.spotify)}"><i class="play" aria-hidden="true"></i>${T('Listen on Spotify','להאזנה בספוטיפיי')}</a>`;
   if(m.youtube)return`<a class="btn youtube"${tab(m.youtube)} rel="noopener" href="${link(m.youtube)}">YouTube</a>`;
   return'';
 }
@@ -107,8 +107,8 @@ function card(e){
   const info=[notes,e.category==='sacred'?T('Sacred & Jewish music','מוזיקה יהודית ופיוט'):''].filter(Boolean).map(t=>`<p dir="auto">${esc(t)}</p>`).join('');
   const row=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
   return`<details class="card card-${cc}${sold?' is-sold':low?' is-low':''}"><summary><span class="time${e.time?'':' tbc'}">${esc(e.time||T('TBC','יפורסם'))}</span>
-  <span class="what"><h3 dir="auto">${esc(name)}</h3>${stock?`<span class="under"><span class="stock">${stock}</span>`:''}<span class="place" dir="auto">${esc(whereLine(e))}</span>${stock?'</span>':''}</span><span class="more"><span class="more-label">${T('More info','פרטים')}</span><span class="plus" aria-hidden="true"></span></span></summary>
-  <dl class="info">${e.image&&/^https:/.test(e.image)&&!ABOUT.noPoster?.includes(e.title)?`<div class="poster"><img src="${esc(e.image)}" alt="${T('Poster for','כרזה של')} ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}${about?`<div class="about"><dt>${T('About','תיאור')}</dt><dd dir="auto">${esc(about)}</dd></div>`:''}${!HE&&name!==e.title?row('Show',`<span dir="auto">${esc(e.title.replace(/;?[^;()]*per listings/i,''))}</span>`):''}${row(T('Venue','מקום'),esc(place))}${row(T('Info','מידע'),info)}${sold&&/^(sold[ -]?out)?$/i.test(price)?'':row(T('Cost','מחיר'),esc(HE?priceHe(price):price)||T('Not listed','לא פורסם'))}${row(T('Listen','האזנה'),listenBtn(m))}${row(T('Links','קישורים'),go||T('No link yet, check with the venue','עוד אין קישור, כדאי לבדוק מול המקום'))}</dl></details>`;
+  <span class="what"><h3 dir="auto">${esc(name)}</h3>${stock?`<span class="under"><span class="stock">${stock}</span>`:''}<span class="place" dir="auto">${esc(whereLine(e))}</span>${stock?'</span>':''}</span><span class="more">${m?.spotify?`<a class="hear"${tab(m.spotify)} rel="noopener" href="${link(m.spotify)}" aria-label="${T('Listen to','האזנה ל')}${HE?'־':' '}${esc(nm(m.name))}${T(' on Spotify',' בספוטיפיי')}" title="Spotify"><i class="play" aria-hidden="true"></i></a>`:''}<span class="more-label">${T('More info','פרטים')}</span><span class="plus" aria-hidden="true"></span></span></summary>
+  <dl class="info">${e.image&&/^https:/.test(e.image)&&!ABOUT.noPoster?.includes(e.title)?`<div class="poster"><img src="${esc(e.image)}" alt="${T('Poster for','כרזה של')} ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}${row(T('Listen','האזנה'),listenBtn(m))}${about?`<div class="about"><dt>${T('About','תיאור')}</dt><dd dir="auto">${esc(about)}</dd></div>`:''}${!HE&&name!==e.title?row('Show',`<span dir="auto">${esc(e.title.replace(/;?[^;()]*per listings/i,''))}</span>`):''}${row(T('Venue','מקום'),esc(place))}${row(T('Info','מידע'),info)}${sold&&/^(sold[ -]?out)?$/i.test(price)?'':row(T('Cost','מחיר'),esc(HE?priceHe(price):price)||T('Not listed','לא פורסם'))}${row(T('Links','קישורים'),go||T('No link yet, check with the venue','עוד אין קישור, כדאי לבדוק מול המקום'))}</dl></details>`;
 }
 const inPlace=e=>loc==='all'||(loc==='rest'?!['Jerusalem','Tel Aviv'].includes(e.city):e.city===loc);
 // Shows that match what is chosen; a menu leaves out its own choice, so it only offers names that have shows
