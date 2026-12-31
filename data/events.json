@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31",
-  "updatedAt": "2026-12-31T12:17:35.679Z",
+  "updatedAt": "2026-12-31T20:20:19.319Z",
   "events": [
     {
       "date": "2026-12-31",
@@ -574,6 +574,25 @@
     },
     {
       "date": "2027-01-02",
+      "time": "21:30",
+      "title": "Blues Messengers — A Tribute to the Electric Light Orchestra",
+      "venue": "Gray Tel Aviv",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪115",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/02/blues-messengers-tribute-electric-light-orchestra-ukNueTigaFKEvZJiaRsbMm",
+      "notes": "",
+      "musician": "Blues Messengers",
+      "about": "Israel's veteran blues-rock band Blues Messengers plays an Electric Light Orchestra tribute with strings and video art.",
+      "image": "",
+      "titleHe": "שליחי הבלוז - מחווה ללהקת Electric Light Orchestra",
+      "aboutHe": "שליחי הבלוז בערב מחווה ללהקת Electric Light Orchestra, עם כלי מיתר ווידאו־ארט.",
+      "status": "",
+      "id": "e725af922b41"
+    },
+    {
+      "date": "2027-01-02",
       "time": "22:30",
       "title": "Dan Glickman × Idan Borovsky",
       "venue": "Amama",
@@ -594,7 +613,7 @@
     {
       "date": "2027-01-03",
       "time": "19:00",
-      "title": "Eran Weitz Trio + secret guest, free",
+      "title": "Eran Weitz Trio with Yuval Cohen, free",
       "venue": "Amama",
       "city": "Tel Aviv",
       "category": "jazz",
@@ -602,12 +621,12 @@
       "postUrl": "https://www.instagram.com/p/DhfPOnaiNr2/",
       "ticketUrl": null,
       "notes": "",
-      "id": "4e3dcb82703e",
+      "id": "5c5d89237f81",
       "musician": "Eran Weitz",
-      "about": "Eran Weitz plays a live jazz set.",
+      "about": "Soprano saxophonist Yuval Cohen joins the Eran Weitz Trio at Amama, including Don McLean's \"Vincent\"; free entry, doors 18:30.",
       "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/985192410_17953728762377512_7907964568625632459_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-F2GRYeWpd8Q7kNvwFtvL_1&_nc_oc=AdofbC1Tinmk46r-WQ66ZkFQLmUOCYO1KnsTowKfHHYQQva0cIwViF9me658ZvNMkPYr6IfzGFzXn0Nca6TaL2I6&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BeBt2faRzSeF-m9OXwmddA&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbTYTZ-QDg5i9J4TO7GtU8v5P3fAGMErikvv5ILZAA-nA&oe=6B39BFAC",
       "titleHe": "Eran Weitz Trio + אורח סודי, חינם",
-      "aboutHe": "Eran Weitz בהופעת ג'אז חיה.",
+      "aboutHe": "נגן הסקסופון סופרן יובל כהן מתארח אצל ערן ויץ טריו באממה, כולל \"Vincent\" של דון מקלין; הכניסה חופשית, דלתות 18:30.",
       "status": ""
     },
     {
@@ -973,6 +992,25 @@
     },
     {
       "date": "2027-01-05",
+      "time": "20:30",
+      "title": "Amir Bresler — Solos",
+      "venue": "Inbal Dance Theatre",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪100",
+      "postUrl": null,
+      "ticketUrl": "https://inbal.smarticket.co.il/event/?id=2376",
+      "notes": "",
+      "musician": "Amir Bresler",
+      "about": "Solo project by drummer and composer Amir Bresler: improvised music, repetitive groove, and electronic and acoustic textures.",
+      "image": "",
+      "titleHe": "יחידים solos - אמיר ברסלר",
+      "aboutHe": "פרויקט סולו של המתופף והמלחין אמיר ברסלר, המשלב מוזיקה מאולתרת, גרוב חזרתי ומרקמים אלקטרוניים ואקוסטיים.",
+      "status": "",
+      "id": "d5af3cbb2988"
+    },
+    {
+      "date": "2027-01-05",
       "time": "21:00",
       "title": "Hot Jazz: New Orleans to New York — Sugar Queen, Michael Varekamp & Alexander Beets Band",
       "venue": "Gray Tel Aviv",
@@ -1220,6 +1258,25 @@
     },
     {
       "date": "2027-01-06",
+      "time": "21:00",
+      "title": "Ishay Ribo — acoustic show",
+      "venue": "Zappa Beer Sheva",
+      "city": "Be'er Sheva",
+      "category": "sacred",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.eventim.co.il/ru/event/ישי-ריבו-מיוזיק-סיטי-באר-שבע-22476619/?inApp=true",
+      "notes": "",
+      "musician": "Ishay Ribo",
+      "about": "Ishay Ribo brings his faith-rooted songs to an intimate acoustic evening in Be'er Sheva.",
+      "image": "",
+      "titleHe": "ישי ריבו",
+      "aboutHe": "ישי ריבו במופע אקוסטי אינטימי בבאר שבע.",
+      "status": "",
+      "id": "c0a59e7ae129"
+    },
+    {
+      "date": "2027-01-06",
       "time": "21:30",
       "title": "Tamir Friedrich — Tongue of Fire",
       "venue": "Mazkeka",
@@ -1388,6 +1445,25 @@
       "aboutHe": "הפסנתרן לאוניד פטשקה מביא ערב בסגנון הארלם של סווינג לוהט, בלוז וג'אז וירטואוזי, עם האורחים מניו יורק אביגייל צ'ארלס וג'יקוב מיימון ותזמורת משטרת ישראל.",
       "id": "b20143bb5a5b",
       "status": ""
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:00",
+      "title": "The Heeby Gee Bees",
+      "venue": "Nocturno Live",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://nocturno.co.il/live/?lang=en",
+      "notes": "",
+      "musician": "The Heeby Gee Bees",
+      "about": "Blues and rhythm-and-blues band The Heeby Gee Bees play Nocturno Live in Jerusalem, doors at 19:00.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "להקת הבלוז והריתם־אנד־בלוז The Heeby Gee Bees בנוקטורנו לייב בירושלים, פתיחת דלתות ב־19:00.",
+      "status": "",
+      "id": "672bc8094c87"
     },
     {
       "date": "2027-01-07",
@@ -2151,6 +2227,25 @@
     },
     {
       "date": "2027-01-12",
+      "time": "21:30",
+      "title": "Shmuel, special guest: Ishay Ribo",
+      "venue": "Zappa Jerusalem",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪115–125",
+      "postUrl": null,
+      "ticketUrl": "https://www.eventim.co.il/ru/event/%D7%A9%D7%9E%D7%95%D7%90%D7%9C-%D7%90%D7%95%D7%A8%D7%97-%D7%9E%D7%99%D7%95%D7%97%D7%93-%D7%99%D7%A9%D7%99-%D7%A8%D7%99%D7%91%D7%95-%D7%96%D7%90%D7%A4%D7%94-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-22485714/",
+      "notes": "",
+      "musician": "Shmuel (Perednik)",
+      "about": "Jewish-music singer Shmuel Perednik hosts Ishay Ribo for a seated evening at Zappa Jerusalem, doors at 19:30.",
+      "image": "",
+      "titleHe": "שמואל , אורח מיוחד: ישי ריבו",
+      "aboutHe": "שמואל מארח את ישי ריבו לערב של מוזיקה יהודית בזאפה ירושלים.",
+      "status": "",
+      "id": "4bf2c796f7b2"
+    },
+    {
+      "date": "2027-01-12",
       "time": null,
       "title": "Hoodna Orchestra",
       "venue": "Hoodna Bar, Abarbanel 13",
@@ -2531,6 +2626,25 @@
     },
     {
       "date": "2027-01-15",
+      "time": "13:00",
+      "title": "Blues Messengers host Dani Shoshan, Uzi Fox and Haimon Algranti",
+      "venue": "Gray Yehud",
+      "city": "Yehud-Monosson",
+      "category": "jazz",
+      "price": "₪115",
+      "postUrl": null,
+      "ticketUrl": "https://muzi.co.il/event/%d7%a9%d7%9c%d7%99%d7%97%d7%99-%d7%94%d7%91%d7%9c%d7%95%d7%96-%d7%9e%d7%90%d7%a8%d7%97%d7%99%d7%9d-%d7%90%d7%aa-%d7%93%d7%a0%d7%99-%d7%a9%d7%95%d7%a9%d7%9f-%d7%a2%d7%95%d7%96%d7%99-%d7%a4/",
+      "notes": "",
+      "musician": "Blues Messengers",
+      "about": "Friday-afternoon blues and classic Israeli rock with Blues Messengers and guests Dani Shoshan, Uzi Fox and Haimon Algranti, doors at 11:00.",
+      "image": "",
+      "titleHe": "שליחי הבלוז – מארחים את דני שושן, עוזי פוקס וחיימון אלגרנטי",
+      "aboutHe": "שליחי הבלוז מארחים את דני שושן, עוזי פוקס וחיימון אלגרנטי למופע צהריים של בלוז ורוק ישראלי קלאסי.",
+      "status": "",
+      "id": "a9ac6e1d20e1"
+    },
+    {
+      "date": "2027-01-15",
       "time": "14:00",
       "title": "Haringman Collective \"DA DA DA\"",
       "venue": "Amama",
@@ -2604,6 +2718,25 @@
       "aboutHe": "הפסנתרן האיטלקי רוברטו אולצר במחווה חד־פעמית לביל אוונס עם עיבודים חדשים, עם אלי מגן, רוי אוליאל והגיטריסט האורח אלון תורג׳מן.",
       "status": "",
       "id": "4f8058dad7e9"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "12:30",
+      "title": "Ari Erev Trio",
+      "venue": "Beit Jamal Monastery",
+      "city": "Beit Jamal",
+      "category": "jazz",
+      "price": "₪106",
+      "postUrl": null,
+      "ticketUrl": "https://kupatbravo.co.il/special/announce/ari-erev-trio",
+      "notes": "",
+      "musician": "Ari Erev",
+      "about": "Pianist Ari Erev's trio plays original music from \"Close to Home\" and earlier albums, plus jazz arrangements of Israeli songs, blending complex jazz harmony with Latin rhythm and a classical piano touch.",
+      "image": "https://katalog.co.il/show/image/360/88299.jpg?v=4",
+      "titleHe": "שלישיית ארי ערב",
+      "aboutHe": "שלישיית הפסנתרן ארי ערב מנגנת מוזיקה מקורית מאלבומו \"Close to Home\" ומאלבומיו הקודמים, וכן עיבודי ג'אז לשירים ישראליים.",
+      "status": "",
+      "id": "0c7cddb9ca8e"
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -3082,6 +3215,25 @@
     },
     {
       "date": "2027-01-19",
+      "time": "20:30",
+      "title": "Yair Dalal — Close to the Eyes, Close to the Heart (Solos)",
+      "venue": "Inbal Dance Theatre",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "₪100",
+      "postUrl": null,
+      "ticketUrl": "https://inbal.smarticket.co.il/event/?id=2385",
+      "notes": "",
+      "musician": "Yair Dalal",
+      "about": "An intimate Yair Dalal solo connecting Iraqi-Jewish traditions and Arabic music: oud, violin and singing, desert love songs and Iraqi-dialect songs.",
+      "image": "",
+      "titleHe": "יחידים solos - יאיר דלאל",
+      "aboutHe": "מופע סולו אינטימי המחבר בין מסורות יהודי עיראק, המוזיקה הערבית והמזרח התיכון: עוד, כינור ושירה.",
+      "status": "",
+      "id": "35bfc2758f3a"
+    },
+    {
+      "date": "2027-01-19",
       "time": "21:30",
       "title": "Djamchid Sisters — full band",
       "musician": "Djamchid Sisters",
@@ -3231,6 +3383,25 @@
       "image": "",
       "id": "658d0e920389",
       "status": ""
+    },
+    {
+      "date": "2027-01-21",
+      "time": "17:00",
+      "title": "Classic Jazz at ANU Museum",
+      "venue": "Klatchkin Auditorium, Eretz Israel Museum (MUZA)",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪140",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2026/12/24/classic-jazz-at-anu-museum-u2dVCY4NYDNtXcm3nHPjMd",
+      "notes": "",
+      "musician": "Classic Jazz (Ha-Katedra)",
+      "about": "A classical jazz show at the Klatchkin Auditorium of the Eretz Israel Museum (MUZA), presented by Ha-Katedra.",
+      "image": "https://media.ogo.co.il/i/cover_13b68c7b83acea1fca4ebe715495469f/1200.webp",
+      "titleHe": "",
+      "aboutHe": "מופע ג'אז קלאסי באודיטוריום קלצ'קין במוזיאון ארץ ישראל (מוז\"א), בהפקת הקתדרה.",
+      "status": "",
+      "id": "bd83dbc232a9"
     },
     {
       "date": "2027-01-21",
@@ -3424,6 +3595,25 @@
     },
     {
       "date": "2027-01-22",
+      "time": "16:30",
+      "title": "Welcoming the Sabbath with song — Sharon Levanon",
+      "venue": "HaGefen",
+      "city": "Nir Yisrael",
+      "category": "sacred",
+      "price": "₪97",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/hodaya/2026/12/25/welcoming-sabbath-with-song-t5WyeKnJT6e7w8R1T2Y9gC",
+      "notes": "",
+      "musician": "Sharon Levanon",
+      "about": "A musical Kabbalat Shabbat gathering with Sharon Levanon and her guitar, held one Friday a month in winter at HaGefen in Nir Yisrael.",
+      "image": "https://media.ogo.co.il/i/cover_fdd0e0b00387894277904a22f24c4015/1200.webp",
+      "titleHe": "",
+      "aboutHe": "קבלת שבת מוזיקלית עם שרון לבנון והגיטרה שלה, פעם בחודש בימי שישי בחורף, בהגפן שבניר ישראל.",
+      "status": "",
+      "id": "23ad6c39ab9d"
+    },
+    {
+      "date": "2027-01-22",
       "time": "20:30",
       "title": "Beatles Forever",
       "venue": "Shablul",
@@ -3439,6 +3629,25 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb687f8e9c8e795822705778.png",
       "titleHe": "",
       "aboutHe": "Beatles Forever מנגנים בהופעה חיה את שירי הביטלס.",
+      "status": ""
+    },
+    {
+      "date": "2027-01-23",
+      "time": "14:00",
+      "title": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron",
+      "venue": "Shablul",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "120 ₪",
+      "postUrl": null,
+      "ticketUrl": "https://shablul.smarticket.co.il/en/QuatRio_4TET/?id=4949",
+      "notes": "",
+      "id": "0a1b27133bdf",
+      "musician": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron",
+      "about": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron plays a live jazz set.",
+      "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b16e059d00be353480675.jpg",
+      "titleHe": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron)",
+      "aboutHe": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron) בהופעת ג'אז חיה.",
       "status": ""
     },
     {
@@ -3458,25 +3667,6 @@
       "aboutHe": "ג'אם סוף שבוע בפרמטה ביפו, חלק משבוע המוזיקה החיה של המקום.",
       "notes": "Recurring weekly Saturday jam; check weekly schedule post",
       "id": "8f31441ab3d2",
-      "status": ""
-    },
-    {
-      "date": "2027-01-23",
-      "time": "20:30",
-      "title": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron",
-      "venue": "Shablul",
-      "city": "Tel Aviv",
-      "category": "jazz",
-      "price": "120 ₪",
-      "postUrl": null,
-      "ticketUrl": "https://shablul.smarticket.co.il/en/QuatRio_4TET/?id=4949",
-      "notes": "",
-      "id": "5d88b53396b0",
-      "musician": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron",
-      "about": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron plays a live jazz set.",
-      "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b16e059d00be353480675.jpg",
-      "titleHe": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron)",
-      "aboutHe": "QuatRio (Zoca Perpignan, Salit Lahav, Marcelo Nami, Yorai Oron) בהופעת ג'אז חיה.",
       "status": ""
     },
     {
@@ -4545,7 +4735,7 @@
     },
     {
       "date": "2027-02-03",
-      "time": "21:30",
+      "time": "21:00",
       "title": "Arkady Duchin + Israeli Andalusian Orchestra — Andalusi Sessions #2",
       "venue": "Gray Tel Aviv",
       "city": "",
@@ -4554,7 +4744,7 @@
       "postUrl": "https://grayclub.co.il/event/237/23085/",
       "ticketUrl": "https://grayclub.co.il/event/237/23085/",
       "notes": "",
-      "id": "99ccafc93261",
+      "id": "cc00ac50e9e9",
       "musician": "Arkady Duchin",
       "about": "Arkady Duchin joins the Israeli Andalusian Orchestra for Andalusi Sessions, reworking his songs in Andalusian and Mediterranean arrangements.",
       "image": "https://andalusit.smarticket.co.il/uploads/thumbs/thmb6b2b9f99ad7d0167459770.jpg",
@@ -4675,6 +4865,25 @@
       "titleHe": "Speak No Evil: מחווה לוויין שורטר, חמישיית אייל חי מארחת את עומרי מור",
       "aboutHe": "חמישיית אייל חי, בהשתתפות עומרי מור, במחווה ל־Speak No Evil של וויין שורטר.",
       "status": ""
+    },
+    {
+      "date": "2027-02-04",
+      "time": "20:30",
+      "title": "Ensemble Yarrot: Forot",
+      "venue": "Confederation House",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪80",
+      "postUrl": null,
+      "ticketUrl": "https://livejlm.com/en/events/%D7%90%D7%A0%D7%A1%D7%9E%D7%91%D7%9C-%D7%99%D7%A2%D7%A8%D7%95%D7%AA-%D7%A4%D7%90%D7%A8%D7%95%D7%AA-fkq5mc",
+      "notes": "",
+      "musician": "Ensemble Yarrot",
+      "about": "Balkan polyphonic women's singing, piyyutim and Mediterranean roots music from Ensemble Yarrot at Confederation House.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "מופע חדש של שירה פוליפונית בלקנית, פיוטים ומוזיקת שורשים מאגן הים התיכון.",
+      "status": "",
+      "id": "5332835e415d"
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -5077,7 +5286,7 @@
     },
     {
       "date": "2027-02-08",
-      "time": "",
+      "time": "21:00",
       "title": "Tatran",
       "musician": "Tatran",
       "venue": "Barby",
@@ -5091,8 +5300,27 @@
       "aboutHe": "טריו הכוח האינסטרומנטלי טטרן משלב ג'אז ניסיוני, רוק ואלקטרוניקה בברבי.",
       "titleHe": "",
       "image": "",
-      "id": "d7c45f09563b",
+      "id": "2ed6d14213a7",
       "status": ""
+    },
+    {
+      "date": "2027-02-09",
+      "time": "11:00",
+      "title": "Shirat HaBakashot — The Rules and Secrets You Didn't Know",
+      "venue": "Monart",
+      "city": "Ashdod",
+      "category": "sacred",
+      "price": "₪69",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%A9%D7%99%D7%A8%D7%AA_%D7%94%D7%91%D7%A7%D7%A9%D7%95%D7%AA-_%D7%94%D7%97%D7%95%D7%A7%D7%99%D7%9D_%D7%95%D7%94%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%A9%D7%9C%D7%90_%D7%99%D7%93%D7%A2%D7%AA%D7%9D/?id=1893",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "A guided morning on Moroccan Shirat HaBakashot, the all-night piyut tradition sung until dawn, hosted by Rabbi Mordechai Azran with paytanim.",
+      "image": "",
+      "titleHe": "שירת הבקשות- החוקים והסודות שלא ידעתם",
+      "aboutHe": "מפגש דעת מוזיקלי על מסורת שירת הבקשות ממרוקו — פיוט ותפילה עד עלות השחר.",
+      "status": "",
+      "id": "363506518dcd"
     },
     {
       "date": "2027-02-09",
@@ -5188,6 +5416,25 @@
       "aboutHe": "חמישיית האחים בריל נפגשת עם רביעיית הא־קפלה The Vocal Circle לערב ג׳אז מגוון עם הרבה אלתור.",
       "id": "b12eb38d5c97",
       "status": ""
+    },
+    {
+      "date": "2027-02-10",
+      "time": "20:30",
+      "title": "Fathers and Sons",
+      "venue": "Confederation House",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪80",
+      "postUrl": null,
+      "ticketUrl": "https://livejlm.com/en/events/%D7%90%D7%91%D7%95%D7%AA-%D7%95%D7%91%D7%A0%D7%99%D7%9D-%D7%90%D7%9C%D7%99%D7%94%D7%95-%D7%93%D7%92%D7%9E%D7%99-%D7%95%D7%A8%D7%95%D7%A0%D7%99-%D7%A2%D7%91%D7%A8%D7%99%D7%9F-%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%9D-%D7%93%D7%95%D7%93-%D7%93%D7%92%D7%9E%D7%99-%D7%95%D7%93%D7%A0%D7%99%D7%90%D7%9C-%D7%A2%D7%91%D7%A8%D7%99%D7%9F-6q8rw3",
+      "notes": "",
+      "musician": "Elihu Degmi, David Degmi, Roni Avrin, Daniel Avrin",
+      "about": "Ethnic-music pioneer Elihu Degmi and his son David meet percussionist Roni Avrin and his son Daniel, building on the maqam tradition.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "אליהו דגמי ובנו דוד נפגשים עם רוני אברין ובנו דניאל, על בסיס מסורת המקאם.",
+      "status": "",
+      "id": "6543a2093118"
     },
     {
       "date": "2027-02-10",
@@ -5532,6 +5779,25 @@
       "status": ""
     },
     {
+      "date": "2027-02-14",
+      "time": "21:00",
+      "title": "Shuli Rand — band show",
+      "venue": "Barby",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "₪129–149",
+      "postUrl": null,
+      "ticketUrl": "https://barby.co.il/show/5644",
+      "notes": "",
+      "musician": "Shuli Rand",
+      "about": "Shuli Rand with a full band led by Asaf Talmudi, a standing show at Barby.",
+      "image": "",
+      "titleHe": "שולי רנד - מופע להקה בבארבי",
+      "aboutHe": "שולי רנד במופע להקה בבארבי, בניהולו המוזיקלי של אסף תלמודי.",
+      "status": "",
+      "id": "b1b4e0ef0b47"
+    },
+    {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
       "city": "Tel Aviv",
       "category": "jazz",
@@ -5587,6 +5853,25 @@
       "titleHe": "",
       "aboutHe": "זמרת הג'אז הבריטית Emma Smith מופיעה עם להקתה בסיבוב ההופעות שלה בישראל.",
       "status": ""
+    },
+    {
+      "date": "2027-02-16",
+      "time": "19:30",
+      "title": "Emunah's Annual Jerusalem In Harmony Concert 2027",
+      "venue": "Jerusalem Theatre, Henry Crown Hall",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪75–220",
+      "postUrl": null,
+      "ticketUrl": "https://tinyurl.com/emunah2027",
+      "notes": "",
+      "musician": "Cantor Simon Cohen, Cantor Avremi Roth, Yisrael Goodman, Kippa Live",
+      "about": "Chazanut, Broadway and classics marking 60 years since the reunification of Jerusalem, with the Jerusalem Symphony Orchestra conducted by Ofir Sobol.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "קונצרט שנתי לציון 60 שנה לאיחוד ירושלים, עם חזנות, ברודוויי וקלאסיקות.",
+      "status": "",
+      "id": "667c0f08baaa"
     },
     {
       "date": "2027-02-16",
@@ -5666,7 +5951,7 @@
     },
     {
       "date": "2027-02-17",
-      "time": "21:30",
+      "time": "21:00",
       "title": "Arkady Duchin + Israeli Andalusian Orchestra — Andalusi Sessions #2",
       "musician": "Israeli Andalusian Orchestra",
       "venue": "Gray Yehud",
@@ -5680,8 +5965,27 @@
       "aboutHe": "שירי ארקדי דוכין בעיבודי התזמורת האנדלוסית, מפגש שני.",
       "titleHe": "",
       "image": "",
-      "id": "7973897f9155",
+      "id": "f2dcab8ebdcb",
       "status": ""
+    },
+    {
+      "date": "2027-02-17",
+      "time": "",
+      "title": "Ishay Ribo — new show",
+      "venue": "Barby",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "₪145",
+      "postUrl": null,
+      "ticketUrl": "https://barby.co.il/show/5646",
+      "notes": "",
+      "musician": "Ishay Ribo",
+      "about": "Ishay Ribo brings his new show to Barby at Jaffa Port.",
+      "image": "",
+      "titleHe": "ישי ריבו במופע חדש",
+      "aboutHe": "ישי ריבו במופע חדש בבארבי, נמל יפו.",
+      "status": "",
+      "id": "0120b75d9e33"
     },
     {
       "date": "2027-02-18",
@@ -5967,6 +6271,25 @@
       "image": "",
       "id": "99c8676852b5",
       "status": ""
+    },
+    {
+      "date": "2027-02-19",
+      "time": "16:30",
+      "title": "Welcoming the Sabbath with song — Sharon Levanon",
+      "venue": "HaGefen",
+      "city": "Nir Yisrael",
+      "category": "sacred",
+      "price": "₪97",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/hodaya/2026/12/25/welcoming-sabbath-with-song-t5WyeKnJT6e7w8R1T2Y9gC",
+      "notes": "",
+      "musician": "Sharon Levanon",
+      "about": "A musical Kabbalat Shabbat gathering with Sharon Levanon and her guitar, held one Friday a month in winter at HaGefen in Nir Yisrael.",
+      "image": "https://media.ogo.co.il/i/cover_fdd0e0b00387894277904a22f24c4015/1200.webp",
+      "titleHe": "",
+      "aboutHe": "קבלת שבת מוזיקלית עם שרון לבנון והגיטרה שלה, פעם בחודש בימי שישי בחורף, בהגפן שבניר ישראל.",
+      "status": "",
+      "id": "a027ce1f0bf8"
     },
     {
       "date": "2027-02-19",
@@ -6425,6 +6748,25 @@
       "status": ""
     },
     {
+      "date": "2027-02-23",
+      "time": "21:00",
+      "title": "Amir Benayoun",
+      "venue": "Barby",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "₪115–139",
+      "postUrl": null,
+      "ticketUrl": "https://barby.co.il/show/5634",
+      "notes": "",
+      "musician": "Amir Benayoun",
+      "about": "Amir Benayoun plays his best-known songs with a band, a standing show at Barby.",
+      "image": "",
+      "titleHe": "עמיר בניון בהופעה",
+      "aboutHe": "עמיר בניון בהופעה עם הרכב נגנים בבארבי.",
+      "status": "",
+      "id": "e4541fe10e10"
+    },
+    {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
       "city": "Tel Aviv",
       "category": "jazz",
@@ -6597,6 +6939,25 @@
     },
     {
       "date": "2027-03-01",
+      "time": "20:30",
+      "title": "Simchat Olam — From Aleppo to Vizhnitz",
+      "venue": "Mishkan for Performing Arts",
+      "city": "Ashdod",
+      "category": "sacred",
+      "price": "₪109",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%A9__%D7%9E_%D7%97_%D7%AA_%D7%A2%D7%95_%D7%9C_%D7%9D/?id=1857",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra brings \"Simchat Olam\" — from Aleppo to Vizhnitz, where Eastern and Maghrebi piyut meets the Hasidic niggun, with Naor Carmi, Erez Lev Ari, Shir David Gadasi and Daniel Saadon, conducted by Roy Azulay.",
+      "image": "",
+      "titleHe": "שִׂמְחַת עוֹלָם",
+      "aboutHe": "התזמורת האנדלוסית הישראלית עם \"שמחת עולם\" — מחאלב לויז'ניץ, מפגש של פיוט יהדות ארצות המזרח והמגרב עם הניגון החסידי, עם נאור כרמי, ארז לב ארי, שיר דוד גדסי ודניאל סעדון, בניצוח רועי אזולאי.",
+      "status": "",
+      "id": "eaf4cb3172fa"
+    },
+    {
+      "date": "2027-03-01",
       "time": "22:00",
       "title": "JAMAMA jam led by Yuval Drabkin",
       "musician": "Yuval Drabkin",
@@ -6654,7 +7015,7 @@
     },
     {
       "date": "2027-03-03",
-      "time": "21:30",
+      "time": "21:00",
       "title": "Arkady Duchin + Israeli Andalusian Orchestra — Andalusi Sessions #2",
       "musician": "Israeli Andalusian Orchestra",
       "venue": "Gray Modi'in",
@@ -6668,8 +7029,27 @@
       "aboutHe": "הפקת \"מפגשים אנדלוסיים\" מגיעה למודיעין.",
       "titleHe": "",
       "image": "",
-      "id": "22357eac43e7",
+      "id": "06c58d46c74a",
       "status": ""
+    },
+    {
+      "date": "2027-03-04",
+      "time": "20:00",
+      "title": "Gabriel Palatchi — Solo Piano: Piano Without Borders, Album Release Concert",
+      "venue": "Studio Annette (Beit HaMusica)",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://fbmc.co.il/show/%d7%92%d7%91%d7%a8%d7%99%d7%90%d7%9c-%d7%a4%d7%90%d7%9c%d7%98%d7%a6%d7%99-%d7%a4%d7%a1%d7%a0%d7%aa%d7%a8-%d7%a1%d7%95%d7%9c%d7%95-%d7%92%d7%90%d7%96-%d7%9c%d7%98%d7%99%d7%9f/",
+      "notes": "",
+      "musician": "Gabriel Palatchi",
+      "about": "Album release for Piano Sin Fronteras, Gabriel Palatchi's first solo piano album, mixing Latin jazz, tango and world music.",
+      "image": "https://fbmc.co.il/wp-content/uploads/2026/12/BeFunky-collage-13-1024x518.jpg",
+      "titleHe": "גבריאל פאלטצ'י – פסנתר סולו – השקת האלבום Piano Without Borders",
+      "aboutHe": "מופע השקת האלבום Piano Sin Fronteras, אלבום הפסנתר סולו הראשון של פלאטצ'י.",
+      "status": "",
+      "id": "5362f55d4fa3"
     },
     {
       "date": "2027-03-04",
@@ -6938,6 +7318,25 @@
       "status": ""
     },
     {
+      "date": "2027-03-10",
+      "time": "20:30",
+      "title": "Simchat Olam — From Aleppo to Vizhnitz",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%A9__%D7%9E_%D7%97_%D7%AA_%D7%A2%D7%95_%D7%9C_%D7%9D/?id=1859",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra brings \"Simchat Olam\" — from Aleppo to Vizhnitz, where Eastern and Maghrebi piyut meets the Hasidic niggun, with Naor Carmi, Erez Lev Ari, Shir David Gadasi and Daniel Saadon, conducted by Roy Azulay.",
+      "image": "",
+      "titleHe": "שִׂמְחַת עוֹלָם",
+      "aboutHe": "התזמורת האנדלוסית הישראלית עם \"שמחת עולם\" — מחאלב לויז'ניץ, מפגש של פיוט יהדות ארצות המזרח והמגרב עם הניגון החסידי, עם נאור כרמי, ארז לב ארי, שיר דוד גדסי ודניאל סעדון, בניצוח רועי אזולאי.",
+      "status": "",
+      "id": "d25d69b2ce6a"
+    },
+    {
       "date": "2027-03-11",
       "time": "17:00",
       "title": "Latino-America Festival opening — Tribute to the Jazz Giants of Cuba and New Orleans",
@@ -7145,6 +7544,25 @@
       "aboutHe": "Harlem Blues של לאוניד פטשקה, מפגש ג׳אז של שישי בצהריים בהרצליה.",
       "status": "",
       "id": "dfe88254cc5c"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "13:30",
+      "title": "Blues Messengers and the Israeli Chamber Ensemble — ROCKESTRA",
+      "venue": "Gray Modi'in",
+      "city": "Modi'in-Maccabim-Re'ut",
+      "category": "jazz",
+      "price": "₪159",
+      "postUrl": null,
+      "ticketUrl": "https://grayclub.co.il/event/295/22983/",
+      "notes": "",
+      "musician": "Blues Messengers",
+      "about": "Blues Messengers and the Israeli Chamber Ensemble play orchestral arrangements of 1960s–70s blues and rock classics, doors at 11:30.",
+      "image": "",
+      "titleHe": "שליחי הבלוז והאנסמבל הקאמרי הישראלי - ROCKESTRA",
+      "aboutHe": "שליחי הבלוז והאנסמבל הקאמרי הישראלי במופע משותף של בלוז ורוק בעיבודים תזמורתיים.",
+      "status": "",
+      "id": "0f7a7a2051b0"
     },
     {
       "date": "2027-03-12",
@@ -7451,6 +7869,25 @@
       "id": "847929a84578"
     },
     {
+      "date": "2027-03-15",
+      "time": "20:30",
+      "title": "Simchat Olam — From Aleppo to Vizhnitz",
+      "venue": "Heichal HaTeatron",
+      "city": "Kiryat Motzkin",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%A9__%D7%9E_%D7%97_%D7%AA_%D7%A2%D7%95_%D7%9C_%D7%9D/?id=1860",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra brings \"Simchat Olam\" — from Aleppo to Vizhnitz, where Eastern and Maghrebi piyut meets the Hasidic niggun, with Naor Carmi, Erez Lev Ari, Shir David Gadasi and Daniel Saadon, conducted by Roy Azulay.",
+      "image": "",
+      "titleHe": "שִׂמְחַת עוֹלָם",
+      "aboutHe": "התזמורת האנדלוסית הישראלית עם \"שמחת עולם\" — מחאלב לויז'ניץ, מפגש של פיוט יהדות ארצות המזרח והמגרב עם הניגון החסידי, עם נאור כרמי, ארז לב ארי, שיר דוד גדסי ודניאל סעדון, בניצוח רועי אזולאי.",
+      "status": "",
+      "id": "54e8672f326e"
+    },
+    {
       "date": "2027-03-16",
       "time": "20:30",
       "title": "Shiran Shahar Burak: Ladino de Mi Casa",
@@ -7468,6 +7905,25 @@
       "image": "",
       "id": "404f70c5b6f6",
       "status": ""
+    },
+    {
+      "date": "2027-03-16",
+      "time": "20:30",
+      "title": "Simchat Olam — From Aleppo to Vizhnitz",
+      "venue": "Heichal HaTarbut Merkaz HaBama",
+      "city": "Ganei Tikva",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%A9__%D7%9E_%D7%97_%D7%AA_%D7%A2%D7%95_%D7%9C_%D7%9D/?id=1861",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra brings \"Simchat Olam\" — from Aleppo to Vizhnitz, where Eastern and Maghrebi piyut meets the Hasidic niggun, with Naor Carmi, Erez Lev Ari, Shir David Gadasi and Daniel Saadon, conducted by Roy Azulay.",
+      "image": "",
+      "titleHe": "שִׂמְחַת עוֹלָם",
+      "aboutHe": "התזמורת האנדלוסית הישראלית עם \"שמחת עולם\" — מחאלב לויז'ניץ, מפגש של פיוט יהדות ארצות המזרח והמגרב עם הניגון החסידי, עם נאור כרמי, ארז לב ארי, שיר דוד גדסי ודניאל סעדון, בניצוח רועי אזולאי.",
+      "status": "",
+      "id": "03c6318f6567"
     },
     {
       "date": "2027-03-18",
@@ -7508,6 +7964,25 @@
       "status": ""
     },
     {
+      "date": "2027-03-19",
+      "time": "16:30",
+      "title": "Welcoming the Sabbath with song — Sharon Levanon",
+      "venue": "HaGefen",
+      "city": "Nir Yisrael",
+      "category": "sacred",
+      "price": "₪97",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/hodaya/2026/12/25/welcoming-sabbath-with-song-t5WyeKnJT6e7w8R1T2Y9gC",
+      "notes": "",
+      "musician": "Sharon Levanon",
+      "about": "A musical Kabbalat Shabbat gathering with Sharon Levanon and her guitar, held one Friday a month in winter at HaGefen in Nir Yisrael.",
+      "image": "https://media.ogo.co.il/i/cover_fdd0e0b00387894277904a22f24c4015/1200.webp",
+      "titleHe": "",
+      "aboutHe": "קבלת שבת מוזיקלית עם שרון לבנון והגיטרה שלה, פעם בחודש בימי שישי בחורף, בהגפן שבניר ישראל.",
+      "status": "",
+      "id": "494c51dc433b"
+    },
+    {
       "date": "2027-03-21",
       "time": "20:00",
       "title": "Guy Mintus — Between Classical and Jazz",
@@ -7525,6 +8000,25 @@
       "aboutHe": "הפסנתרן גיא מינטוס בוחן את הגבול בין מוזיקה קלאסית לג׳אז בסדרת הקתדרה בכפר שמריהו.",
       "status": "",
       "id": "bfa295df2438"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "20:30",
+      "title": "Simchat Olam — From Aleppo to Vizhnitz",
+      "venue": "Heichal HaTarbut",
+      "city": "Ashkelon",
+      "category": "sacred",
+      "price": "₪109",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%A9__%D7%9E_%D7%97_%D7%AA_%D7%A2%D7%95_%D7%9C_%D7%9D/?id=1863",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra brings \"Simchat Olam\" — from Aleppo to Vizhnitz, where Eastern and Maghrebi piyut meets the Hasidic niggun, with Naor Carmi, Erez Lev Ari, Shir David Gadasi and Daniel Saadon, conducted by Roy Azulay.",
+      "image": "",
+      "titleHe": "שִׂמְחַת עוֹלָם",
+      "aboutHe": "התזמורת האנדלוסית הישראלית עם \"שמחת עולם\" — מחאלב לויז'ניץ, מפגש של פיוט יהדות ארצות המזרח והמגרב עם הניגון החסידי, עם נאור כרמי, ארז לב ארי, שיר דוד גדסי ודניאל סעדון, בניצוח רועי אזולאי.",
+      "status": "",
+      "id": "9bd3a354b7af"
     },
     {
       "date": "2027-03-24",
@@ -7620,6 +8114,25 @@
       "image": "",
       "id": "5ba44d3c5093",
       "status": ""
+    },
+    {
+      "date": "2027-04-01",
+      "time": "22:00",
+      "title": "Amir Benayoun",
+      "venue": "Gray Modi'in",
+      "city": "Modi'in-Maccabim-Re'ut",
+      "category": "sacred",
+      "price": "₪169",
+      "postUrl": null,
+      "ticketUrl": "https://grayclub.co.il/event/69/23270/",
+      "notes": "",
+      "musician": "Amir Benayoun",
+      "about": "Amir Benayoun in an intimate seated evening at Gray Modi'in, doors at 20:00.",
+      "image": "",
+      "titleHe": "עמיר בניון",
+      "aboutHe": "עמיר בניון במופע ישיבה אינטימי בגריי מודיעין.",
+      "status": "",
+      "id": "db859c56ae95"
     },
     {
       "date": "2027-04-03",
@@ -7945,6 +8458,25 @@
       "status": ""
     },
     {
+      "date": "2027-05-27",
+      "time": "20:30",
+      "title": "Hed Andalusi — Eco Andalusi",
+      "venue": "Mishkan for Performing Arts",
+      "city": "Ashdod",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%94_%D7%93_%D7%90%D7%A0%D7%93%D7%9C%D7%95%D7%A1%D7%99___Eco_Andalusi/?id=1866",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra's \"Hed Andalusi\" traces the Andalusian tradition between piyut and flamenco, with Golden-Age Hebrew poetry in arrangements by Manuel Casas and Elad Levy, flamenco guitar and cante, piyut singing and dance, conducted by Sivan Albo.",
+      "image": "",
+      "titleHe": "הֵד אנדלוסי – Eco Andalusi",
+      "aboutHe": "\"הד אנדלוסי\" של התזמורת האנדלוסית הישראלית עוקב אחר המסורת האנדלוסית בין פיוט לפלמנקו, עם פיוטי תור הזהב בעיבודי מנואל קאזאס ואלעד לוי, גיטרת פלמנקו, שירת קנטה, שירת פיוט וריקוד, בניצוח סיוון אלבו.",
+      "status": "",
+      "id": "92ebfe40ed76"
+    },
+    {
       "date": "2027-05-28",
       "time": "21:00",
       "title": "The Hot Swing of the 1930s & 1940s — The Hermlins Band",
@@ -7962,6 +8494,101 @@
       "image": "",
       "id": "cc47792abe9b",
       "status": ""
+    },
+    {
+      "date": "2027-05-30",
+      "time": "20:30",
+      "title": "Hed Andalusi — Eco Andalusi",
+      "venue": "Heichal HaTeatron",
+      "city": "Kiryat Motzkin",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%94_%D7%93_%D7%90%D7%A0%D7%93%D7%9C%D7%95%D7%A1%D7%99___Eco_Andalusi/?id=1867",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra's \"Hed Andalusi\" traces the Andalusian tradition between piyut and flamenco, with Golden-Age Hebrew poetry in arrangements by Manuel Casas and Elad Levy, flamenco guitar and cante, piyut singing and dance, conducted by Sivan Albo.",
+      "image": "",
+      "titleHe": "הֵד אנדלוסי – Eco Andalusi",
+      "aboutHe": "\"הד אנדלוסי\" של התזמורת האנדלוסית הישראלית עוקב אחר המסורת האנדלוסית בין פיוט לפלמנקו, עם פיוטי תור הזהב בעיבודי מנואל קאזאס ואלעד לוי, גיטרת פלמנקו, שירת קנטה, שירת פיוט וריקוד, בניצוח סיוון אלבו.",
+      "status": "",
+      "id": "b9826bcae9e8"
+    },
+    {
+      "date": "2027-05-31",
+      "time": "20:30",
+      "title": "Hed Andalusi — Eco Andalusi",
+      "venue": "Tel Aviv Museum, Recanati Hall",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%94_%D7%93_%D7%90%D7%A0%D7%93%D7%9C%D7%95%D7%A1%D7%99___Eco_Andalusi/?id=1868",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra's \"Hed Andalusi\" traces the Andalusian tradition between piyut and flamenco, with Golden-Age Hebrew poetry in arrangements by Manuel Casas and Elad Levy, flamenco guitar and cante, piyut singing and dance, conducted by Sivan Albo.",
+      "image": "",
+      "titleHe": "הֵד אנדלוסי – Eco Andalusi",
+      "aboutHe": "\"הד אנדלוסי\" של התזמורת האנדלוסית הישראלית עוקב אחר המסורת האנדלוסית בין פיוט לפלמנקו, עם פיוטי תור הזהב בעיבודי מנואל קאזאס ואלעד לוי, גיטרת פלמנקו, שירת קנטה, שירת פיוט וריקוד, בניצוח סיוון אלבו.",
+      "status": "",
+      "id": "bd84dc265625"
+    },
+    {
+      "date": "2027-06-01",
+      "time": "20:30",
+      "title": "Hed Andalusi — Eco Andalusi",
+      "venue": "Rebecca Crown Hall, Jerusalem Theatre",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%94_%D7%93_%D7%90%D7%A0%D7%93%D7%9C%D7%95%D7%A1%D7%99___Eco_Andalusi/?id=1869",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra's \"Hed Andalusi\" traces the Andalusian tradition between piyut and flamenco, with Golden-Age Hebrew poetry in arrangements by Manuel Casas and Elad Levy, flamenco guitar and cante, piyut singing and dance, conducted by Sivan Albo.",
+      "image": "",
+      "titleHe": "הֵד אנדלוסי – Eco Andalusi",
+      "aboutHe": "\"הד אנדלוסי\" של התזמורת האנדלוסית הישראלית עוקב אחר המסורת האנדלוסית בין פיוט לפלמנקו, עם פיוטי תור הזהב בעיבודי מנואל קאזאס ואלעד לוי, גיטרת פלמנקו, שירת קנטה, שירת פיוט וריקוד, בניצוח סיוון אלבו.",
+      "status": "",
+      "id": "e94ee10e4c22"
+    },
+    {
+      "date": "2027-06-02",
+      "time": "20:30",
+      "title": "Hed Andalusi — Eco Andalusi",
+      "venue": "Heichal HaTarbut",
+      "city": "Ashkelon",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%94_%D7%93_%D7%90%D7%A0%D7%93%D7%9C%D7%95%D7%A1%D7%99___Eco_Andalusi/?id=1870",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra's \"Hed Andalusi\" traces the Andalusian tradition between piyut and flamenco, with Golden-Age Hebrew poetry in arrangements by Manuel Casas and Elad Levy, flamenco guitar and cante, piyut singing and dance, conducted by Sivan Albo.",
+      "image": "",
+      "titleHe": "הֵד אנדלוסי – Eco Andalusi",
+      "aboutHe": "\"הד אנדלוסי\" של התזמורת האנדלוסית הישראלית עוקב אחר המסורת האנדלוסית בין פיוט לפלמנקו, עם פיוטי תור הזהב בעיבודי מנואל קאזאס ואלעד לוי, גיטרת פלמנקו, שירת קנטה, שירת פיוט וריקוד, בניצוח סיוון אלבו.",
+      "status": "",
+      "id": "596f7bc134c3"
+    },
+    {
+      "date": "2027-06-03",
+      "time": "20:30",
+      "title": "Hed Andalusi — Eco Andalusi",
+      "venue": "Heichal HaTarbut Merkaz HaBama",
+      "city": "Ganei Tikva",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%94_%D7%93_%D7%90%D7%A0%D7%93%D7%9C%D7%95%D7%A1%D7%99___Eco_Andalusi/?id=1871",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra's \"Hed Andalusi\" traces the Andalusian tradition between piyut and flamenco, with Golden-Age Hebrew poetry in arrangements by Manuel Casas and Elad Levy, flamenco guitar and cante, piyut singing and dance, conducted by Sivan Albo.",
+      "image": "",
+      "titleHe": "הֵד אנדלוסי – Eco Andalusi",
+      "aboutHe": "\"הד אנדלוסי\" של התזמורת האנדלוסית הישראלית עוקב אחר המסורת האנדלוסית בין פיוט לפלמנקו, עם פיוטי תור הזהב בעיבודי מנואל קאזאס ואלעד לוי, גיטרת פלמנקו, שירת קנטה, שירת פיוט וריקוד, בניצוח סיוון אלבו.",
+      "status": "",
+      "id": "02440366ab4e"
     },
     {
       "date": "2027-06-06",
@@ -8000,6 +8627,25 @@
       "image": "",
       "id": "1f913e7301a2",
       "status": ""
+    },
+    {
+      "date": "2027-06-08",
+      "time": "20:30",
+      "title": "Hed Andalusi — Eco Andalusi",
+      "venue": "Heichal HaTarbut",
+      "city": "Rishon LeZion",
+      "category": "sacred",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%94_%D7%93_%D7%90%D7%A0%D7%93%D7%9C%D7%95%D7%A1%D7%99___Eco_Andalusi/?id=1874",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra's \"Hed Andalusi\" traces the Andalusian tradition between piyut and flamenco, with Golden-Age Hebrew poetry in arrangements by Manuel Casas and Elad Levy, flamenco guitar and cante, piyut singing and dance, conducted by Sivan Albo.",
+      "image": "",
+      "titleHe": "הֵד אנדלוסי – Eco Andalusi",
+      "aboutHe": "\"הד אנדלוסי\" של התזמורת האנדלוסית הישראלית עוקב אחר המסורת האנדלוסית בין פיוט לפלמנקו, עם פיוטי תור הזהב בעיבודי מנואל קאזאס ואלעד לוי, גיטרת פלמנקו, שירת קנטה, שירת פיוט וריקוד, בניצוח סיוון אלבו.",
+      "status": "",
+      "id": "b45927010ada"
     },
     {
       "date": "2027-06-12",
@@ -8154,6 +8800,25 @@
       "status": ""
     },
     {
+      "date": "2027-06-24",
+      "time": "11:00",
+      "title": "Bein Mikra LeMaqam (Between Scripture and Maqam)",
+      "venue": "Monart",
+      "city": "Ashdod",
+      "category": "sacred",
+      "price": "₪69",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%91%D7%99%D7%9F_%D7%9E%D7%A7%D7%A8%D7%90_%D7%9C%D7%9E%D7%A7%D7%90%D7%9D/?id=1894",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "A guided concert on Karaite and rabbinic Andalusian traditions, from Ibn Gabirol to Yehuda Halevi, in the same maqam.",
+      "image": "",
+      "titleHe": "בין מקרא למקאם",
+      "aboutHe": "קונצרט מונחה על המפגש בין מסורת הקראים למסורת האנדלוסית הרבנית, מאבן גבירול עד יהודה הלוי.",
+      "status": "",
+      "id": "e6ec8b9f6a88"
+    },
+    {
       "date": "2027-07-10",
       "time": "21:00",
       "title": "The Great Divas of Jazz — Dawn Tyler Watson All Stars",
@@ -8285,6 +8950,25 @@
       "image": "",
       "id": "84677d8c370c",
       "status": ""
+    },
+    {
+      "date": "2027-09-05",
+      "time": "11:00",
+      "title": "Shirat Ayelet HaShachar",
+      "venue": "Monart",
+      "city": "Ashdod",
+      "category": "sacred",
+      "price": "₪69",
+      "postUrl": null,
+      "ticketUrl": "https://andalusit.smarticket.co.il/%D7%A9%D7%99%D7%A8%D7%AA_%D7%90%D7%99%D7%99%D7%9C%D7%AA_%D7%94%D7%A9%D7%97%D7%A8/?id=1895",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "A guided concert on the dawn motif in Jewish tradition, with Selichot piyutim and Ofir Ben Shitrit.",
+      "image": "",
+      "titleHe": "שירת איילת השחר",
+      "aboutHe": "קונצרט מונחה על מוטיב השחר במסורת היהודית, עם פיוטי סליחות.",
+      "status": "",
+      "id": "cba728432bed"
     }
   ],
   "musicians": [
@@ -8382,6 +9066,12 @@
       "name": "Amir Benayoun",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/4wIMqGM5IPTDNFLUGxvWkK",
+      "youtube": null
+    },
+    {
+      "name": "Amir Bresler",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -8613,6 +9303,12 @@
       "youtube": null
     },
     {
+      "name": "Cantor Simon Cohen, Cantor Avremi Roth, Yisrael Goodman, Kippa Live",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Cat Stevens tribute",
       "category": "jazz",
       "spotify": null,
@@ -8632,6 +9328,12 @@
     },
     {
       "name": "Chuchito Valdés",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Classic Jazz (Ha-Katedra)",
       "category": "jazz",
       "spotify": null,
       "youtube": null
@@ -8805,6 +9507,12 @@
       "youtube": null
     },
     {
+      "name": "Elihu Degmi, David Degmi, Roni Avrin, Daniel Avrin",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Ella/Louis tribute",
       "category": "jazz",
       "spotify": null,
@@ -8815,6 +9523,12 @@
       "category": "jazz",
       "spotify": "https://open.spotify.com/track/3GRNo0KD97wnAf8osXPtWt",
       "youtube": "https://www.youtube.com/embed/rKuO572lWrc"
+    },
+    {
+      "name": "Ensemble Yarrot",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
     },
     {
       "name": "Eran Weitz",
@@ -9120,6 +9834,12 @@
       "name": "Iris & Ofer Portugali",
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/3oMvAEWH4mmSfXcWfIJMjn",
+      "youtube": null
+    },
+    {
+      "name": "Ishay Ribo",
+      "category": "sacred",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -9753,6 +10473,12 @@
       "youtube": null
     },
     {
+      "name": "Sharon Levanon",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Shay Ben Tzur",
       "category": "sacred",
       "spotify": null,
@@ -9789,8 +10515,20 @@
       "youtube": null
     },
     {
+      "name": "Shmuel (Perednik)",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Shmulik Bodagov",
       "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Shuli Rand",
+      "category": "sacred",
       "spotify": null,
       "youtube": null
     },
@@ -9862,6 +10600,12 @@
     },
     {
       "name": "Tel Aviv Salsa Orchestra",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "The Heeby Gee Bees",
       "category": "jazz",
       "spotify": null,
       "youtube": null
