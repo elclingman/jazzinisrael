@@ -1,6 +1,7 @@
 // Header photos: a few well-known names. Each entry: the act as written in events.json, the Instagram post of
 // its show (loaded at full size, 1080 wide), the part of the picture with no lettering on it [left, top, width,
-// height] as fractions, and the point to keep in view inside that part. A photo shows while the act has a coming show.
+// height] as fractions, and the point to keep in view inside that part. A photo can show while the act has a coming show.
+// One photo a day, in this order; the next one takes over at midnight.
 const FACES=[
   ['Daniel Zamir','DhiB302SHgy',[0,.115,.73,.5],[.66,.3]],
   ['Avishai Cohen','DhcWANOCkNA',[.07,.275,.86,.395],[.5,.38]],
@@ -8,8 +9,8 @@ const FACES=[
   ['Yemen Blues','Dhc5Om0ABeW',[0,.1,1,.56],[.45,.42]],
 ];
 {
-const box=document.getElementById('faces'),hero=box.closest('.hero'),now=document.getElementById('now'),show=now.querySelector('.now-show'),pause=now.querySelector('.now-pause');
-let list=[],at=-1,timer=0,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const box=document.getElementById('faces'),hero=box.closest('.hero'),now=document.getElementById('now'),show=now.querySelector('.now-show');
+let list=[],at=-1;
 const look=new URLSearchParams(location.search).get('look')==='fade'?'fade':'diagonal';document.documentElement.dataset.look=look; // on wide screens; ?look=fade shows the other edge
 const wide=matchMedia('(min-width:761px)');
 // Fill the box with the chosen part of the picture, never showing what is outside it
@@ -30,18 +31,15 @@ const load=f=>f.ready??=new Promise(ok=>{
   f.img.src=src;
 });
 async function go(){
-  clearTimeout(timer);
   while(list.length){
     const n=(at+1)%list.length,f=list[n];
     if(!await load(f)){list.splice(n,1);if(n<=at)at--;continue} // a picture that no longer loads is skipped
     at=n;f.el.offsetWidth;
     list.forEach(o=>o.el?.classList.toggle('on',o===f));
-    hero.dataset.c=['rest','jerusalem','tel-aviv'][n%3]; // the three city colors take turns
+    hero.dataset.c=['rest','jerusalem','tel-aviv'][n%3]; // each photo gets one of the three city colors
     show.innerHTML=`<b dir="auto">${esc(nm(f.name))}</b>`; // just the name; tapping it opens the show
-    show.onclick=()=>open(f.e);
+    show.onclick=box.onclick=()=>open(f.e);
     now.hidden=false;
-    if(list.length>1)load(list[(at+1)%list.length]);
-    if(!still&&list.length>1)timer=setTimeout(go,5000);
     return;
   }
   now.hidden=true;delete hero.dataset.c; // no pictures at all: the headline on gold
@@ -52,20 +50,15 @@ function open(e){
   if(!c)return;
   c.open=true;c.scrollIntoView({block:'center'});c.querySelector('summary').focus({preventScroll:true});
 }
-function setStill(v){still=v;pause.setAttribute('aria-pressed',v);pause.setAttribute('aria-label',v?T('Play pictures','הפעלת התמונות'):T('Pause pictures','עצירת התמונות'))}
-pause.onclick=()=>{setStill(!still);still?clearTimeout(timer):go()};
-box.onclick=()=>pause.click();
-setStill(still);
 new ResizeObserver(()=>list.forEach(f=>f.el&&fit(f))).observe(box);
-document.addEventListener('visibilitychange',()=>{clearTimeout(timer);if(!document.hidden&&!still&&at>=0)timer=setTimeout(go,3000)});
 function start(){
   for(const [m,post,part,keep] of FACES){
     const e=DATA.events.find(e=>e.date>=today()&&e.musician===m);
     if(e)list.push({e,post,part,keep,name:actName(e)});
   }
   const p=new URLSearchParams(location.search).get('face');
-  if(p!==null)setStill(true); // ?face=3 opens on one picture and stays there
-  at=(p!==null?+p:0)-1; // the first name on the list opens
+  const day=Math.round((Date.parse(today())-Date.parse('2026-12-31'))/864e5); // the first name had 31 December 2026
+  at=(p!==null?+p:day%list.length)-1; // ?face=3 shows that picture
   go();
 }
 // The shows may already be in by the time this file loads
