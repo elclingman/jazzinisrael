@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31",
-  "updatedAt": "2026-12-31T04:12:30.341Z",
+  "updatedAt": "2026-12-31T12:17:35.679Z",
   "events": [
     {
       "date": "2026-12-31",
@@ -347,7 +347,7 @@
     {
       "date": "2027-01-01",
       "time": "20:30",
-      "title": "Felder Big Band — Sinatra",
+      "title": "Felder Big Band with Danny Sagi — Sinatra",
       "venue": "Shablul",
       "city": "Tel Aviv",
       "category": "jazz",
@@ -355,12 +355,12 @@
       "postUrl": null,
       "ticketUrl": "https://shablul.smarticket.co.il/",
       "notes": "",
-      "id": "d8fc12dbb248",
+      "id": "46b2b31c8456",
       "musician": "Felder Big Band",
-      "about": "The Felder Big Band plays the songs of Frank Sinatra in big-band arrangements.",
+      "about": "The Felder Big Band plays the songs of Frank Sinatra in big-band arrangements, with guest singer Danny Sagi.",
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6ade5bb2a1a62420440701.png",
-      "titleHe": "הביג בנד של פלדר — סינטרה",
-      "aboutHe": "הביג בנד של פלדר מנגן את שיריו של פרנק סינטרה בעיבודים לביג בנד.",
+      "titleHe": "פלדר ביגבנד ודני שגיא",
+      "aboutHe": "הביג בנד של פלדר מנגן את שיריו של פרנק סינטרה בעיבודים לביג בנד, עם הזמר האורח דני שגיא.",
       "status": "sold_out"
     },
     {
@@ -1220,6 +1220,25 @@
     },
     {
       "date": "2027-01-06",
+      "time": "21:30",
+      "title": "Tamir Friedrich — Tongue of Fire",
+      "venue": "Mazkeka",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪50–60",
+      "postUrl": null,
+      "ticketUrl": "https://mazkeka.com/en/event/4964/",
+      "notes": "",
+      "musician": "Tamir Friedrich",
+      "about": "Pianist and singer Tamir Friedrich launches \"Tongue of Fire,\" a full-band set of original songs drawing on Jewish sources and piyut.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "הפסנתרן והזמר תמיר פרידריך משיק את \"לשון האש\", מופע להקה מלא של שירים מקוריים ממקורות יהודיים ופיוט.",
+      "status": "",
+      "id": "eec09365c819"
+    },
+    {
+      "date": "2027-01-06",
       "time": null,
       "title": "Hallel Project",
       "venue": "National Library",
@@ -1464,6 +1483,25 @@
       "aboutHe": "שי בן צור משלב שירה עברית עם מוזיקה הודית וסופית במופע אקוסטי בפסטיבל החורף של הספרייה הלאומית.",
       "status": "",
       "id": "d42fc1b769f5"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:30",
+      "title": "Liav Baruch Quartet",
+      "venue": "Inbal Dance Theatre",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪120",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/07/liav-baruch-quartet-8ZfHsPuZKaVUvdAsC9KkDg",
+      "notes": "",
+      "musician": "Liav Baruch",
+      "about": "Oud player Liav Baruch leads his quartet in original music between Middle Eastern tradition and contemporary jazz, at the Inbal Dance Theatre.",
+      "image": "https://media.ogo.co.il/i/cover_a737110d3229a4342aeaf0ea39f4c3e3/1200.webp",
+      "titleHe": "",
+      "aboutHe": "נגן העוד ליאב ברוך מוביל את הרביעייה שלו במוזיקה מקורית בין מסורת מזרח־תיכונית לג׳אז עכשווי, בתיאטרון ענבל.",
+      "status": "",
+      "id": "afdce0c0ce1c"
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -2417,6 +2455,25 @@
     },
     {
       "date": "2027-01-14",
+      "time": "21:00",
+      "title": "Menachem Zibziner Trio",
+      "venue": "Hamadregot",
+      "city": "Jerusalem",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://mzmusic.art/",
+      "notes": "",
+      "musician": "Menachem Zibziner Trio",
+      "about": "Guitarist Menachem Zibziner leads his trio through contemporary, spiritually inflected original jazz, including material from his PULSE album.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "הגיטריסט מנחם ציבזינר מוביל את הטריו שלו בג׳אז מקורי עכשווי ורוחני, כולל חומרים מאלבומו PULSE.",
+      "status": "",
+      "id": "a9b983c835ad"
+    },
+    {
+      "date": "2027-01-14",
       "time": null,
       "title": "Omer Chalamish album launch",
       "venue": "HaYesod 4",
@@ -2718,6 +2775,25 @@
       "titleHe": "אדם בן אמיתי וחברים + במה פתוחה",
       "aboutHe": "רזידנסי שבועי בימי ראשון — אדם בן אמיתי ואורחים מתחלפים, מאוחר ומשוחרר.",
       "status": ""
+    },
+    {
+      "date": "2027-01-17",
+      "time": "20:00",
+      "title": "Yonatan Asher Gayer — Solo Trombone Improvisation",
+      "venue": "Studio Annette, Shvil HaMeretz 2",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "Free",
+      "postUrl": null,
+      "ticketUrl": "https://comealone.app/events/tel-aviv/",
+      "notes": "",
+      "musician": "Yonatan Asher Gayer",
+      "about": "Trombonist Yonatan Asher Gayer plays a free improvised solo set at Studio Annette in south Tel Aviv.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "הטרומבוניסט יונתן אשר גאייר במופע סולו מאולתר בכניסה חופשית בסטודיו אנט בדרום תל אביב.",
+      "status": "",
+      "id": "46eee76abff7"
     },
     {
       "date": "2027-01-17",
@@ -4620,6 +4696,25 @@
       "status": ""
     },
     {
+      "date": "2027-02-04",
+      "time": "21:00",
+      "title": "Guy Mintus Trio — Journey Between Worlds",
+      "venue": "Elma Hotel",
+      "city": "Zichron Ya'akov",
+      "category": "jazz",
+      "price": "₪134",
+      "postUrl": null,
+      "ticketUrl": "https://www.to-mix.co.il/product/guymintoselma/",
+      "notes": "",
+      "musician": "Guy Mintus",
+      "about": "Pianist Guy Mintus and his trio travel between Beethoven, Gershwin and the Beatles, mixing classical themes with jazz improvisation.",
+      "image": "",
+      "titleHe": "גיא מינטוס טריו – מסע בין עולמות",
+      "aboutHe": "הפסנתרן גיא מינטוס והטריו שלו נוסעים בין בטהובן, גרשווין והביטלס, ומשלבים נושאים קלאסיים עם אלתור ג׳אז.",
+      "status": "",
+      "id": "42835ef8517b"
+    },
+    {
       "date": "2027-02-05",
       "time": "14:30",
       "title": "Ahrele Kaminsky hosts (Friday tradition)",
@@ -4873,7 +4968,7 @@
       "venue": "Shablul",
       "city": "Tel Aviv",
       "category": "jazz",
-      "price": "199 ₪",
+      "price": "205 ₪",
       "postUrl": null,
       "ticketUrl": "https://shablul.smarticket.co.il/",
       "notes": "",
@@ -4949,7 +5044,7 @@
       "venue": "Shablul",
       "city": "Tel Aviv",
       "category": "jazz",
-      "price": "199 ₪",
+      "price": "205 ₪",
       "postUrl": null,
       "ticketUrl": "https://shablul.smarticket.co.il/",
       "notes": "",
@@ -5120,7 +5215,7 @@
       "venue": "Zappa Haifa",
       "city": "Haifa",
       "category": "jazz",
-      "price": "225 ₪",
+      "price": "231 ₪",
       "postUrl": null,
       "ticketUrl": "https://www.ogo.co.il/en/event/il/haifa/2027/02/10/emma-smith-haifa-981msD1eMz5DkhQfteuHLe",
       "notes": "",
@@ -5424,7 +5519,7 @@
       "venue": "Shablul",
       "city": "Tel Aviv",
       "category": "jazz",
-      "price": "229 ₪",
+      "price": "235 ₪",
       "postUrl": null,
       "ticketUrl": "https://shablul.smarticket.co.il/",
       "notes": "",
@@ -5481,7 +5576,7 @@
       "venue": "Shablul",
       "city": "Tel Aviv",
       "category": "jazz",
-      "price": "229 ₪",
+      "price": "235 ₪",
       "postUrl": null,
       "ticketUrl": "https://shablul.smarticket.co.il/",
       "notes": "",
@@ -5519,7 +5614,7 @@
       "venue": "Zappa Jerusalem",
       "city": "Jerusalem",
       "category": "jazz",
-      "price": "225 ₪",
+      "price": "231 ₪",
       "postUrl": null,
       "ticketUrl": "https://www.ogo.co.il/en/event/il/jerusalem/2027/02/16/emma-smith-at-jerusalem-rXmDksPWChFxNJPQwLQLXf",
       "notes": "",
@@ -5587,6 +5682,25 @@
       "image": "",
       "id": "7973897f9155",
       "status": ""
+    },
+    {
+      "date": "2027-02-18",
+      "time": "17:00",
+      "title": "From Russia with Love | Guy Mintus",
+      "venue": "Eretz Israel Museum, Klatchkin Auditorium",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2026/12/24/classic-jazz-at-anu-museum-nvqupMhcSiJA7UmBMtjPfS",
+      "notes": "",
+      "musician": "Guy Mintus",
+      "about": "Guy Mintus closes the museum's Classic Jazz Thursday series with \"From Russia with Love,\" an early-evening set in the Klatchkin Auditorium.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "גיא מינטוס סוגר את סדרת הג׳אז הקלאסי של המוזיאון עם \"מרוסיה באהבה\", מופע בשעות הערב המוקדמות באודיטוריום קלצ׳קין.",
+      "status": "",
+      "id": "3b338eefc98d"
     },
     {
       "date": "2027-02-18",
@@ -7432,6 +7546,25 @@
       "status": ""
     },
     {
+      "date": "2027-03-25",
+      "time": "20:30",
+      "title": "Simhat Olam — From Aleppo to Vizhnitz: Niggun Meets Piyyut",
+      "venue": "Rebecca Crown Hall, Jerusalem Theatre",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "",
+      "postUrl": null,
+      "ticketUrl": "https://www.jerusalem-theatre.co.il/files/January-March%202027%20Magazine.pdf",
+      "notes": "",
+      "musician": "Israeli Andalusian Orchestra",
+      "about": "The Israeli Andalusian Orchestra brings its \"Simhat Olam\" production to Jerusalem, pairing Aleppo piyyut with Vizhnitz niggunim, with Naor Carmi, Erez Lev Ari, Shir David Gadasi and Daniel Saadon.",
+      "image": "",
+      "titleHe": "שמחת עולם",
+      "aboutHe": "התזמורת האנדלוסית הישראלית מביאה את הפקת \"שמחת עולם\" לירושלים, מפגש של פיוט חלבי עם ניגוני ויז׳ניץ, עם נאור כרמי, ארז לב ארי, שיר דוד גדסי ודניאל סעדון.",
+      "status": "",
+      "id": "7413ec24e2b8"
+    },
+    {
       "date": "2027-03-28",
       "time": "",
       "title": "Israeli Andalusian Orchestra — Simchat Olam",
@@ -9218,6 +9351,12 @@
       "youtube": null
     },
     {
+      "name": "Liav Baruch",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Lihi Am",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/1u6kzEObjhkSTRTRzSyiX3",
@@ -9299,6 +9438,12 @@
       "name": "Meitarai",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/0SMvdea31RR8aP5HNOoRzq",
+      "youtube": null
+    },
+    {
+      "name": "Menachem Zibziner Trio",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
@@ -9837,6 +9982,12 @@
     },
     {
       "name": "Yoav Tauman",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Yonatan Asher Gayer",
       "category": "jazz",
       "spotify": null,
       "youtube": null
