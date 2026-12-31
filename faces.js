@@ -2,8 +2,8 @@
 // its show (loaded at full size, 1080 wide), the part of the picture with no lettering on it [left, top, width,
 // height] as fractions, and the point to keep in view inside that part. A photo shows while the act has a coming show.
 const FACES=[
-  ['Avishai Cohen','DhcWANOCkNA',[.07,.275,.86,.395],[.5,.38]],
   ['Daniel Zamir','DhiB302SHgy',[0,.115,.73,.5],[.66,.3]],
+  ['Avishai Cohen','DhcWANOCkNA',[.07,.275,.86,.395],[.5,.38]],
   ['Maya Belsitzman & Matan Ephrat','DhiN7LYoiW_',[0,.125,1,.42],[.53,.42]],
   ['Yemen Blues','Dhc5Om0ABeW',[0,.1,1,.56],[.45,.42]],
 ];
@@ -41,7 +41,7 @@ async function go(){
     show.onclick=()=>open(f.e);
     now.hidden=false;
     if(list.length>1)load(list[(at+1)%list.length]);
-    if(!still&&list.length>1)timer=setTimeout(go,5500);
+    if(!still&&list.length>1)timer=setTimeout(go,5000);
     return;
   }
   now.hidden=true;delete hero.dataset.c; // no pictures at all: the headline on gold
