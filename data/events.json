@@ -1,6 +1,6 @@
 {
   "updated": "2027-01-01",
-  "updatedAt": "2027-01-01T12:18:41.681516Z",
+  "updatedAt": "2027-01-01T20:13:00.227657Z",
   "events": [
     {
       "date": "2027-01-01",
@@ -153,6 +153,25 @@
       "aboutHe": "הפסנתרן יונתן אבישי מלווה בנגינה חיה את הסרט האילם הקלאסי של באסטר קיטון, ברחובות.",
       "status": "",
       "id": "a825d7e5e142"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:30",
+      "title": "Cohen Trio — Jazz Hip Hop",
+      "venue": "Arzei HaAretz Hall, Royal Beach Hotel",
+      "city": "Eilat",
+      "category": "jazz",
+      "price": "₪149",
+      "postUrl": null,
+      "ticketUrl": "https://www.makore.co.il/event/%D7%9B%D7%94%D7%9F-%D7%98%D7%A8%D7%99%D7%95-%D7%92%D7%B3%D7%90%D7%96-%D7%94%D7%99%D7%A4-%D7%94%D7%95%D7%A4--e98af4f3",
+      "notes": "",
+      "musician": "Cohen Trio",
+      "about": "Rapper-producer Cohen plays a festive jazz-trio show with special arrangements of hits from his last two albums, joined by pianist Yonatan Riklis, bassist Gilad Abro and drummer Aviv Cohen.",
+      "image": "",
+      "titleHe": "כהן טריו ג׳אז היפ הופ",
+      "aboutHe": "הראפר והמפיק כהן מגיע במופע טריו ג׳אז חגיגי עם עיבודים מיוחדים ללהיטים משני אלבומיו האחרונים. על הפסנתר יונתן ריקליס, על הבאס גלעד אברו ועל התופים אביב כהן.",
+      "status": "",
+      "id": "ce409704163a"
     },
     {
       "date": "2027-01-02",
@@ -3519,7 +3538,26 @@
     },
     {
       "date": "2027-01-23",
-      "time": "22:30",
+      "time": "21:30",
+      "title": "Roy Young — Band Show",
+      "venue": "BaBe Bar, HaNagar 8",
+      "city": "Hod Hasharon",
+      "category": "jazz",
+      "price": "₪95",
+      "postUrl": null,
+      "ticketUrl": "https://basalon.co.il/event/%d7%a8%d7%95%d7%99-%d7%99%d7%90%d7%a0%d7%92-roy-young-%d7%9e%d7%95%d7%a4%d7%a2-%d7%9c%d7%94%d7%a7%d7%94/",
+      "notes": "",
+      "musician": "Roy Young",
+      "about": "Soul and rhythm-and-blues singer Roy Young plays his first show at BaBe Bar with a live band.",
+      "image": "",
+      "titleHe": "רוי יאנג Roy Young – מופע להקה",
+      "aboutHe": "רוי יאנג, זמר הנשמה והרית'ם ובלוז, מופיע לראשונה בבא BE בר בהוד השרון במופע להקה. בהרכב: עדי הילל בגיטרה, רון אפרת בבס וליאור יצחקי בתופים.",
+      "status": "",
+      "id": "a04cb843d39a"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "22:00",
       "title": "Oded Rabby album launch",
       "venue": "Levontin 7",
       "city": "Tel Aviv",
@@ -3528,7 +3566,7 @@
       "postUrl": null,
       "ticketUrl": "https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/23/oded-rabi-album-launch-or-yesterday-is-erased-2X8uYvt5d79tyGvPxGKvmS",
       "notes": "",
-      "id": "18816c95b14a",
+      "id": "1ff07b8e9fce",
       "musician": "Oded Rabby",
       "about": "Oded Rabby launches a new album with a live band show.",
       "image": "",
@@ -4203,6 +4241,25 @@
     },
     {
       "date": "2027-01-30",
+      "time": "20:30",
+      "title": "Sinatra — My Way",
+      "venue": "Beit Tzioni America, Meirhoff Hall",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "₪96–136",
+      "postUrl": null,
+      "ticketUrl": "https://2005.kartisim.co.il/announce/84719",
+      "notes": "",
+      "musician": "Rem Fleming & Big Zbang Jazz Orchestra",
+      "about": "A Las Vegas-style tribute to Frank Sinatra with singer-actor Rem Fleming fronting the Big Zbang Jazz Orchestra under Alex Kanzberg, with 20 artists on stage.",
+      "image": "",
+      "titleHe": "מופע - Sinatra — My way",
+      "aboutHe": "מופע מחווה לפרנק סינטרה מתוך סדרת מופעי \"לאס וגאס\", עם הזמר והשחקן רם פלמינג בליווי תזמורת הג'אז BIG ZBANG JAZZ ORCHESTRA בניצוחו של אלכס קנצברג.",
+      "status": "",
+      "id": "f4d719e8336b"
+    },
+    {
+      "date": "2027-01-30",
       "time": "21:00",
       "title": "Barrelhouse Jazzband feat. Caroline Mhlanga — Celebrating 1920s New Orleans",
       "musician": "Barrelhouse Jazzband",
@@ -4588,7 +4645,7 @@
       "venue": "Gray Tel Aviv",
       "city": "",
       "category": "sacred",
-      "price": "",
+      "price": "₪169",
       "postUrl": "https://grayclub.co.il/event/237/23085/",
       "ticketUrl": "https://grayclub.co.il/event/237/23085/",
       "notes": "",
@@ -9339,6 +9396,12 @@
       "youtube": null
     },
     {
+      "name": "Cohen Trio",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Collegium Choir",
       "category": "sacred",
       "spotify": null,
@@ -10407,6 +10470,12 @@
       "youtube": null
     },
     {
+      "name": "Rem Fleming & Big Zbang Jazz Orchestra",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Rimon Jam with Anat Cohen",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/64uVMGwRMxvNbymPIveiZH",
@@ -10434,6 +10503,12 @@
       "name": "Roni Eytan",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/6AQpvrd4EM7xY2dWW0QAn6",
+      "youtube": null
+    },
+    {
+      "name": "Roy Young",
+      "category": "jazz",
+      "spotify": null,
       "youtube": null
     },
     {
