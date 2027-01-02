@@ -1,121 +1,7 @@
 {
-  "updated": "2027-01-01",
-  "updatedAt": "2027-01-01T20:13:00.227657Z",
+  "updated": "2027-01-02",
+  "updatedAt": "2027-01-02T04:14:15.978605Z",
   "events": [
-    {
-      "date": "2027-01-01",
-      "time": "13:30",
-      "title": "Jazz on the Edge day 5",
-      "venue": "Mitzpe Ramon",
-      "city": "Mitzpe Ramon",
-      "category": "sacred",
-      "price": "",
-      "postUrl": "https://www.instagram.com/p/DhC1JsGyP-t/",
-      "ticketUrl": null,
-      "notes": "13:30 Mitzpe Ramon Jazz Orchestra; 15:15 Kabbalat Shabbat on the crater (free); 20:30 Daniel Schwarzwald + Amir Weiss \"Preludes\"; 22:15 jam (free)",
-      "id": "0454665b14aa",
-      "musician": "Jazz on the Edge Festival",
-      "about": "A desert jazz festival in Mitzpe Ramon built around Bach, with concerts, masterclasses and late-night jams across the town.",
-      "image": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/958232035_18420343717091547_1010703759048466846_n.heic?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6i04mn6oalsQ7kNvwFKtuzS&_nc_oc=AdrxtLrOLtbeQA100LRHGwHWzNvjWwG4TKrrjtINTq2IZgUpOXJNkGssIfU8nhoLBjSn0d3xAQoBNrFbbHHfFz2G&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_gid=JGunkENeC8R10P9WPdwSaA&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaMdu-qFksjOlVcuch2cTOsTxRyR1m_GViq36oylPy_tw&oe=6B39A096",
-      "titleHe": "ג'אז על הקצה, יום 5",
-      "aboutHe": "פסטיבל ג'אז מדברי במצפה רמון סביב באך, עם קונצרטים, כיתות אמן וג'אמים עד שעות הלילה המאוחרות ברחבי העיירה.",
-      "status": ""
-    },
-    {
-      "date": "2027-01-01",
-      "time": "14:00",
-      "title": "Djamchid Sisters",
-      "venue": "Amama",
-      "city": "Tel Aviv",
-      "category": "jazz",
-      "price": "70 ₪",
-      "postUrl": null,
-      "ticketUrl": "https://amamajazzroom.com/show/djamchid-sisters.html",
-      "notes": "",
-      "id": "d219f56a23ee",
-      "musician": "Djamchid Sisters",
-      "about": "The Djamchid Sisters open a winter tour at AMAMA with a moving full-band show, featuring songs from their first and second albums and, of course, the new…",
-      "image": "https://amamajazzroom.com/share/djamchid-sisters-cc0a680a07.jpg",
-      "titleHe": "האחיות ג׳משיד",
-      "aboutHe": "האחיות ג׳משיד פותחות סיבוב חורף באממה במופע להקה מרגש, עם שירים מהאלבום הראשון והשני וכמובן החדש…",
-      "status": ""
-    },
-    {
-      "date": "2027-01-01",
-      "time": "14:30",
-      "title": "Ahrele Kaminsky hosts — Ella/Louis tribute",
-      "venue": "Shablul",
-      "city": "Tel Aviv",
-      "category": "jazz",
-      "price": "60–110 ₪",
-      "postUrl": null,
-      "ticketUrl": "https://shablul.smarticket.co.il/",
-      "notes": "",
-      "id": "f8261b979188",
-      "musician": "Ahrele Kaminsky",
-      "about": "Drummer Ahrele Kaminsky hosts a Friday-afternoon tribute to Ella Fitzgerald and Louis Armstrong, with Dvora Deri and Nissim Yemini.",
-      "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b19063a31f1a920641391.png",
-      "titleHe": "אהרלה קמינסקי מארח — מחווה לאלה ולואי",
-      "aboutHe": "המתופף אהרלה קמינסקי מארח מחווה של שישי בצהריים לאלה פיצג'רלד ולואי ארמסטרונג, עם דבורה דרעי וניסים ימיני.",
-      "status": "sold_out"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "20:00",
-      "title": "Jazz Kissa Friday Service: Ofer Landsberg + Yonatan Bernstein; 22:00 Late Night Hang w/ Lil Samana",
-      "venue": "Jazz Kissa",
-      "city": "Tel Aviv",
-      "category": "jazz",
-      "price": "",
-      "postUrl": "https://www.instagram.com/p/Dhc_mp9iv9r/",
-      "ticketUrl": null,
-      "notes": "",
-      "id": "a958ab09033b",
-      "musician": "Ofer Landsberg + Yonatan Bernstein; 22:00 Late Night Hang w/ Lil Samana",
-      "about": "Ofer Landsberg + Yonatan Bernstein; 22:00 Late Night Hang w/ Lil Samana plays a live jazz set.",
-      "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/960724905_18040005092916844_3835288388892879568_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2dw4OAi0OVkQ7kNvwHjcPn8&_nc_oc=Adr8fIGMAddJeSD9nyezCd0UCvjAQUibzUrWQkQVPY8ofV346igKeLhA1V7vpIKOrvNjS_JQiRfd-C-BSNkP_ils&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=u9wJzfeJ2vToqExHBkl5sg&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQanXWE0-_fhjOY7OW4QnD8b3mKP5U-A81cVcUjBf5Ozyg&oe=6B39A2D5",
-      "titleHe": "Jazz Kissa Friday Service: Ofer Landsberg + Yonatan Bernstein; 22:00 Late Night Hang עם Lil Samana",
-      "aboutHe": "Ofer Landsberg + Yonatan Bernstein; בשעה 22:00 Late Night Hang עם Lil Samana בהופעת ג'אז חיה.",
-      "status": ""
-    },
-    {
-      "date": "2027-01-01",
-      "time": "20:30",
-      "title": "Felder Big Band with Danny Sagi — Sinatra",
-      "venue": "Shablul",
-      "city": "Tel Aviv",
-      "category": "jazz",
-      "price": "151 ₪",
-      "postUrl": null,
-      "ticketUrl": "https://shablul.smarticket.co.il/",
-      "notes": "",
-      "id": "46b2b31c8456",
-      "musician": "Felder Big Band",
-      "about": "The Felder Big Band plays the songs of Frank Sinatra in big-band arrangements, with guest singer Danny Sagi.",
-      "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6ade5bb2a1a62420440701.png",
-      "titleHe": "פלדר ביגבנד ודני שגיא",
-      "aboutHe": "הביג בנד של פלדר מנגן את שיריו של פרנק סינטרה בעיבודים לביג בנד, עם הזמר האורח דני שגיא.",
-      "status": "sold_out"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "21:00",
-      "title": "The Heeby Gee Bees — New Year Rock'n'Roll Party",
-      "venue": "Bella Ciao Bar",
-      "city": "Rishon LeZion",
-      "category": "jazz",
-      "price": "₪125",
-      "postUrl": null,
-      "ticketUrl": "https://basalon.co.il/event/%d7%9e%d7%a1%d7%99%d7%91%d7%aa-%d7%a8%d7%95%d7%a7%d7%a0%d7%a8%d7%95%d7%9c-%d7%97%d7%92%d7%99%d7%92%d7%99%d7%95%d7%aa-%d7%a2%d7%9d-%d7%94%d7%94%d7%99%d7%91%d7%99%d7%92%d7%b3%d7%99%d7%91%d7%99%d7%96/",
-      "notes": "",
-      "musician": "The Heeby Gee Bees",
-      "about": "Israel's leading blues and rock'n'roll band opens 2027 with blues, rock and soul classics. A high-energy guitar night in an intimate live-music bar.",
-      "image": "",
-      "titleHe": "מסיבת רוקנרול חגיגית עם ההיביג׳יביז – The Heeby Gee Bees",
-      "aboutHe": "להקת הבלוז והרוקנרול המובילה בישראל פותחת את 2027 עם קלאסיקות בלוז, רוק וסול. ערב גיטרות אנרגטי בבר מוזיקה חי ואינטימי.",
-      "status": "",
-      "id": "3a5515ad8d89"
-    },
     {
       "date": "2027-01-02",
       "time": "11:00",
@@ -247,7 +133,7 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb66b8763a4156d192941909.jpg",
       "titleHe": "Shmulik Bodagov",
       "aboutHe": "Shmulik Bodagov בהופעה עם להקה מלאה ב־Shablul.",
-      "status": ""
+      "status": "low"
     },
     {
       "date": "2027-01-02",
@@ -460,6 +346,25 @@
     },
     {
       "date": "2027-01-03",
+      "time": "20:00",
+      "title": "SUNDAY YUNG KLEZMER BAR",
+      "venue": "YUNG YiDiSH",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "suggested donation ₪50",
+      "postUrl": null,
+      "ticketUrl": "https://www.makore.co.il/event/sunday-yung-klezmer-bar--1af482bb",
+      "notes": "",
+      "musician": "Jerusalem Klezmorim",
+      "about": "A joint YUNG YiDiSH and Jerusalem Klezmorim night turning the Yiddish library into a traditional klezmer pub, with a klezmer concert led by Avrum Burstein followed by an open jam. Jewish food and a bar are available, with entry by suggested donation.",
+      "image": "",
+      "titleHe": "",
+      "aboutHe": "",
+      "status": "",
+      "id": "8c662ec8e6f1"
+    },
+    {
+      "date": "2027-01-03",
       "time": "20:30",
       "title": "Hot Jazz: New Orleans to New York — Sugar Queen",
       "venue": "Mishkan for Performing Arts",
@@ -484,7 +389,7 @@
       "venue": "Shablul",
       "city": "Tel Aviv",
       "category": "jazz",
-      "price": "~130 ₪",
+      "price": "₪136",
       "postUrl": null,
       "ticketUrl": "https://shablul.smarticket.co.il/",
       "notes": "",
@@ -494,7 +399,7 @@
       "image": "https://shablul.smarticket.co.il/uploads/thumbs/thmb6b1ad0293d29f873713962.png",
       "titleHe": "Israel Jazz Orchestra",
       "aboutHe": "תזמורת הג'אז הלאומית של ישראל מנגנת ביג־בנד ג'אז ב־Shablul.",
-      "status": ""
+      "status": "low"
     },
     {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
@@ -1426,6 +1331,25 @@
       "notes": "Recurring weekly Thursday jam; check weekly schedule post",
       "id": "dcd2ba54aef1",
       "status": ""
+    },
+    {
+      "date": "2027-01-07",
+      "time": "22:00",
+      "title": "Maroc'n'Roll — Haim Uliel & Sfatayim celebrate 40 years",
+      "venue": "Gray Tel Aviv",
+      "city": "Tel Aviv",
+      "category": "sacred",
+      "price": "from ₪120",
+      "postUrl": null,
+      "ticketUrl": "https://soldouttlv.com/en/venues/gray",
+      "notes": "",
+      "musician": "Haim Uliel & Sfatayim",
+      "about": "Moroccan roots and rhythm meet Israeli rock guitars as Haim Uliel and Sfatayim celebrate 40 years.",
+      "image": "",
+      "titleHe": "מרוקנ'רול – חיים אוליאל ולהקת שפתיים חוגגים 40 שנה",
+      "aboutHe": "",
+      "status": "",
+      "id": "c123fb199185"
     },
     {
       "date": "2027-01-08",
@@ -2834,6 +2758,25 @@
       "id": "062e74ad9c50"
     },
     {
+      "date": "2027-01-17",
+      "time": "20:30",
+      "title": "Yiftach Kria Sextet",
+      "venue": "Shablul",
+      "city": "Tel Aviv",
+      "category": "jazz",
+      "price": "from ₪116",
+      "postUrl": null,
+      "ticketUrl": "https://shablul.smarticket.co.il/",
+      "notes": "",
+      "musician": "Yiftach Kria",
+      "about": "Pianist and composer Yiftach Kria comes from New York leading a sextet with three horns. The program is original music in a hard-bop spirit, full of swing and soul.",
+      "image": "",
+      "titleHe": "שישיית יפתח קריא",
+      "aboutHe": "הפסנתרן והמלחין יפתח קריא מגיע מניו יורק בראש סקסטט משובח, עם שלושה כלי נשיפה, עיבודים עשירים ומוזיקה מקורית ברוח ההארד בופ, מלאת סווינג ונשמה.",
+      "status": "",
+      "id": "39403f73504d"
+    },
+    {
       "venue": "Fermata, Pinkhas Ben Ya'ir 10, Jaffa",
       "city": "Tel Aviv",
       "category": "jazz",
@@ -3345,6 +3288,25 @@
       "aboutHe": "מוזיקה יהודית בלבוש ג׳אז — שירים בעברית, יידיש, אנגלית ורוסית, ניגונים וכליזמר, בהובלת האחים בריל.",
       "id": "76022afd4984",
       "status": ""
+    },
+    {
+      "date": "2027-01-21",
+      "time": "20:00",
+      "title": "On the Edge of the Moon — tribute to the poet Zelda",
+      "venue": "Beit Avi Chai",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪40",
+      "postUrl": null,
+      "ticketUrl": "https://livejlm.com/en/events/bac-zelda-tribute-2027-01-21",
+      "notes": "",
+      "musician": "Gon Ben Ari, Salome, Oded Carmeli, Shahar Mario Mordechai, Odeya Roznak, Bat-El Coleman",
+      "about": "Contemporary and electronic settings of Zelda's poems, with her original words set to electronic beats.",
+      "image": "",
+      "titleHe": "על שפת הירח",
+      "aboutHe": "",
+      "status": "",
+      "id": "e96c05dfe4de"
     },
     {
       "date": "2027-01-21",
@@ -4428,6 +4390,25 @@
       "titleHe": "שישיית קובי ארד (ניו יורק): פיוטים, ניגונים יהודיים ומוזיקה אנדלוסית × אלתור ג׳אז",
       "aboutHe": "שישיית הפסנתרן קובי ארד מערבבת פיוטים, ניגונים יהודיים ומוזיקה אנדלוסית עם אלתור ג׳אז.",
       "status": ""
+    },
+    {
+      "date": "2027-02-01",
+      "time": "21:30",
+      "title": "Aviel Sultan",
+      "venue": "Zappa Jerusalem",
+      "city": "Jerusalem",
+      "category": "sacred",
+      "price": "₪135",
+      "postUrl": null,
+      "ticketUrl": "https://www.eventim.co.il/ru/event/אביאל-סולטן-זאפה-ירושלים-22410013/",
+      "notes": "",
+      "musician": "Aviel Sultan",
+      "about": "",
+      "image": "",
+      "titleHe": "אביאל סולטן",
+      "aboutHe": "",
+      "status": "",
+      "id": "4f9aec3142d8"
     },
     {
       "date": "2027-02-01",
@@ -9210,6 +9191,12 @@
       "youtube": null
     },
     {
+      "name": "Aviel Sultan",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Avishai Cohen",
       "category": "jazz",
       "spotify": "https://open.spotify.com/album/5QMqH0QTpU5kQqGIZSmPpL",
@@ -9720,6 +9707,12 @@
       "youtube": "https://www.youtube.com/watch?v=L2pA4Wz60L8"
     },
     {
+      "name": "Gon Ben Ari, Salome, Oded Carmeli, Shahar Mario Mordechai, Odeya Roznak, Bat-El Coleman",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
       "name": "Gon Halevi",
       "category": "jazz",
       "spotify": "https://open.spotify.com/artist/6jlPLmtgpPzHZyOWwMvBwW",
@@ -9788,6 +9781,12 @@
     {
       "name": "Hagai Bilitzky Quartet",
       "category": "jazz",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Haim Uliel & Sfatayim",
+      "category": "sacred",
       "spotify": null,
       "youtube": null
     },
@@ -10027,6 +10026,12 @@
     },
     {
       "name": "Jerusalem East and West Orchestra",
+      "category": "sacred",
+      "spotify": null,
+      "youtube": null
+    },
+    {
+      "name": "Jerusalem Klezmorim",
       "category": "sacred",
       "spotify": null,
       "youtube": null
@@ -10816,6 +10821,12 @@
       "category": "sacred",
       "spotify": "https://open.spotify.com/artist/30IksGORAVMJvLNppXg64b",
       "youtube": "https://www.youtube.com/yemenblues"
+    },
+    {
+      "name": "Yiftach Kria",
+      "category": "jazz",
+      "spotify": null,
+      "youtube": null
     },
     {
       "name": "Yiftah Karia Sextet",
